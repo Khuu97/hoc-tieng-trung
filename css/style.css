@@ -91,3 +91,9 @@ textarea{width:100%;font:inherit;font-size:14px;border:1px solid var(--line);bor
 #tabs a.on{color:var(--red);font-weight:600}
 #toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%) translateY(20px);background:#333;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;max-width:90%;text-align:center;z-index:20}
 #toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.guide{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.gr{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.gl{min-width:52px;font-size:22px;font-weight:700;color:var(--red);line-height:1.2}
+.gt{flex:1;font-size:14px}
+.gb{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}

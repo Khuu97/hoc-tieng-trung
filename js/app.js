@@ -86,6 +86,14 @@
       var h = "<div class='tw'><table><thead><tr>" + b.head.map(function (x) { return "<th>" + x + "</th>"; }).join("") + "</tr></thead><tbody>";
       b.rows.forEach(function (r) { h += "<tr>" + r.map(function (x) { return "<td>" + x + "</td>"; }).join("") + "</tr>"; });
       el.innerHTML = h + "</tbody></table></div>";
+    } else if (b.t === "guide") {
+      var gh = "<div class='guide'>";
+      b.rows.forEach(function (r) {
+        gh += "<div class='gr'><div class='gl'>" + r[0] + "</div><div class='gt'>" + r[1] + "<div class='gb'>" +
+          r[2].map(function (x) { return "<button class='btn sm' data-play='" + x[0] + "'>▶ " + esc(x[1]) + "</button><button class='btn sm ghost' data-say='" + esc(x[1].split(" ")[0]) + "' title='Giọng của thiết bị'>🗣</button>"; }).join("") +
+          "</div></div></div>";
+      });
+      el.innerHTML = gh + "</div>";
     } else if (b.t === "audio") {
       var g = "<h3>" + esc(b.title || "Nghe") + "</h3><div class='agrid'>";
       b.items.forEach(function (it, i) {
