@@ -90,13 +90,13 @@
       var g = "<h3>" + esc(b.title || "Nghe") + "</h3><div class='agrid'>";
       b.items.forEach(function (it, i) {
         g += "<div class='acard'><div class='han'>" + esc(it.han) + "</div><div class='py'>" + esc(it.py) + "</div><div class='vi'>" + esc(it.vi) + "</div><div class='boi'>" + esc(it.boi) + "</div>" +
-          "<div class='arow'><button class='btn sm' data-play='" + it.mp3 + "'>▶ Nghe</button><a class='lnk' target='_blank' rel='noopener' href='" + forvo(it.han) + "'>Forvo</a></div></div>";
+          "<div class='arow'><button class='btn sm' data-play='" + it.mp3 + "'>▶ Nghe</button><button class='btn sm ghost' data-say='" + esc(it.han) + "' title='Giọng đọc của điện thoại/máy tính'>🗣</button><a class='lnk' target='_blank' rel='noopener' href='" + forvo(it.han) + "'>Forvo</a></div></div>";
       });
       el.innerHTML = g + "</div>";
     } else if (b.t === "dialog") {
       var d = "<h3>" + esc(b.title || "Hội thoại") + "</h3><div class='dlg'>";
       b.lines.forEach(function (l) {
-        d += "<div class='line'><div class='lt'>" + (l.who ? "<span class='who'>" + esc(l.who) + "</span>" : "") + "<span class='han'>" + esc(l.han) + "</span></div><div class='py'>" + esc(l.py) + "</div><div class='vi'>" + esc(l.vi) + "</div><button class='btn sm' data-play='" + l.mp3 + "'>▶</button></div>";
+        d += "<div class='line'><div class='lt'>" + (l.who ? "<span class='who'>" + esc(l.who) + "</span>" : "") + "<span class='han'>" + esc(l.han) + "</span></div><div class='py'>" + esc(l.py) + "</div><div class='vi'>" + esc(l.vi) + "</div><span class='lb'><button class='btn sm' data-play='" + l.mp3 + "'>▶</button><button class='btn sm ghost' data-say='" + esc(l.han) + "'>🗣</button></span></div>";
       });
       d += "</div><button class='btn ghost' data-playall='" + b.lines.map(function (l) { return l.mp3; }).join(",") + "'>▶ Nghe cả bài</button>";
       el.innerHTML = d;
@@ -216,7 +216,11 @@
   function pageTrack(tk) {
     var tr = C.tracks[tk], list = C.steps.filter(function (s) { return s.track === tk; });
     var dn = list.filter(function (s) { return stepStatus(s.id); }).length;
-    view.innerHTML = "<h1>" + tr.icon + " " + tr.name + "</h1><p class='sub'>" + esc(tr.desc) + " · Đã học " + dn + "/" + list.length + "</p><div class='list'>" + list.map(stepRow).join("") + "</div>";
+    var groups = {}, order = [];
+    list.forEach(function (st) { var b = st.bai || 1; if (!groups[b]) { groups[b] = []; order.push(b); } groups[b].push(st); });
+    var hh = "<h1>" + tr.icon + " " + tr.name + "</h1><p class='sub'>" + esc(tr.desc) + " · Đã học " + dn + "/" + list.length + "</p>";
+    order.forEach(function (b) { hh += "<h2>" + esc((C.lessons && C.lessons[b]) || ("Bài " + b)) + "</h2><div class='list'>" + groups[b].map(stepRow).join("") + "</div>"; });
+    view.innerHTML = hh;
   }
 
   function pageStep(id) {
@@ -334,7 +338,7 @@
     h += "<h2>Sao lưu tiến độ</h2><p class='sub'>Tiến độ được lưu ngay trên máy này, không gửi đi đâu. Muốn chuyển sang máy khác, hãy sao chép mã bên dưới và dán vào máy mới.</p>" +
       "<button class='btn ghost' id='exp'>Tạo mã sao lưu</button> <button class='btn ghost' id='imp'>Khôi phục từ mã</button><textarea id='code' rows='4' placeholder='Mã sao lưu hiện ở đây. Để khôi phục, dán mã vào rồi bấm \"Khôi phục từ mã\".'></textarea>" +
       "<h2>Xóa tiến độ</h2><button class='btn danger' id='rst'>Xóa toàn bộ tiến độ trên máy này</button>" +
-      "<h2>Giới thiệu</h2><p class='sub'>Web học tiếng Trung từng bước, dành cho người mới bắt đầu. Âm thanh do máy tạo sẵn nên có thể chưa hoàn hảo, hãy đối chiếu thêm với thầy cô hoặc <a href='https://forvo.com' target='_blank' rel='noopener'>Forvo</a>.</p>" +
+      "<h2>Giới thiệu</h2><p class='sub'>Web học tiếng Trung từng bước, dành cho người mới bắt đầu. Âm thanh do máy tạo (giọng Kokoro) và đã được kiểm tra bằng máy nhận dạng giọng nói, nhưng vẫn chưa bằng người thật. Bấm 🗣 để nghe giọng của điện thoại/máy tính, hãy đối chiếu thêm với thầy cô hoặc <a href='https://forvo.com' target='_blank' rel='noopener'>Forvo</a>.</p>" +
       "<p class='sub'>Dữ liệu thứ tự nét: Hanzi Writer (MIT) và Hanzi Writer Data, theo giấy phép Arphic Public License (<a href='data/hanzi/ARPHICPL.TXT' target='_blank'>xem giấy phép</a>).</p>";
     view.innerHTML = h;
     view.querySelectorAll("input[name=rh]").forEach(function (r) { r.onchange = function () { S.rhythm = r.value; save(); toast("Đã đổi nhịp học: " + RHYTHMS[r.value].name); }; });
@@ -362,8 +366,9 @@
   }
 
   document.addEventListener("click", function (e) {
-    var t = e.target.closest ? e.target.closest("[data-play],[data-playall],[data-done],[data-mood],[data-rhythm],[data-mode]") : null; if (!t) return;
+    var t = e.target.closest ? e.target.closest("[data-play],[data-say],[data-playall],[data-done],[data-mood],[data-rhythm],[data-mode]") : null; if (!t) return;
     if (t.hasAttribute("data-play")) { play(t.getAttribute("data-play")); }
+    else if (t.hasAttribute("data-say")) { speak(t.getAttribute("data-say")); }
     else if (t.hasAttribute("data-playall")) { playList(t.getAttribute("data-playall").split(",")); }
     else if (t.hasAttribute("data-done")) { var m = location.hash.match(/step\/(\w+)/); if (m) markStep(m[1], t.getAttribute("data-done")); }
     else if (t.hasAttribute("data-mood")) { var d = today(); S.mood[d] = S.mood[d] || {}; S.mood[d].m = +t.getAttribute("data-mood"); save(); document.querySelectorAll(".mbtn").forEach(function (b) { b.classList.toggle("on", b === t); }); toast("Đã ghi lại cảm nhận hôm nay."); }

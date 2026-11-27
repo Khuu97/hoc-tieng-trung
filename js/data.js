@@ -139,7 +139,7 @@ window.CONTENT = (function () {
           A("饿了", "è le", "đói rồi", "ưa lơ", "f_e"),
           A("衣服", "yīfu", "quần áo", "i-phu", "f_i"),
           A("乌龟", "wūguī", "con rùa", "u-quây", "f_u"),
-          A("金鱼", "jīnyú", "cá vàng", "chin-ü", "f_v")
+          A("绿色", "lǜsè", "màu xanh lá", "l + ü, sưa", "f_v")
         ] },
         { t: "tip", html: "<b>Cách đọc ü:</b> chu môi tròn nhỏ như ngậm ống hút, rồi đọc \"i\" qua đôi môi đó và giữ yên. Âm này cần luyện nhiều lần, nên nhờ thầy cô nghe và sửa." },
         { t: "tip", html: "<b>Phân biệt u và ü:</b> môi cả hai đều tròn. u thì lưỡi lùi sau, ü thì lưỡi ở phía trước như i." }
@@ -156,10 +156,10 @@ window.CONTENT = (function () {
           ["ou", "âu", "狗 gǒu"]
         ] },
         { t: "audio", title: "Nghe vần trong từ", items: [
-          A("爱你", "àinǐ", "yêu bạn", "ai-nỉ", "f_ai"),
-          A("杯子", "bēizi", "cái cốc", "pây-chư", "f_ei"),
-          A("包子", "bāozi", "bánh bao", "pao-chư", "f_ao"),
-          A("欧洲", "ōuzhōu", "châu Âu", "âu-châu", "f_ou")
+          A("来了", "lái le", "đến rồi", "lái lơ", "f_ai"),
+          A("内容", "nèiróng", "nội dung", "nây-rúng", "f_ei"),
+          A("宝贝", "bǎobèi", "bảo bối", "pảo-pây", "f_ao"),
+          A("小狗", "xiǎogǒu", "con chó nhỏ", "xiáo-cẩu", "f_ou")
         ] },
         { t: "tip", html: "Vần kép có chuyển khẩu hình (ví dụ a rồi trượt sang i). Khác với vần đơn như e hoặc ü, phải giữ yên." }
       ]
@@ -297,16 +297,16 @@ window.CONTENT = (function () {
           ["üan, ün", "ü + an, ü + n", "权 quán, 俊 jùn"]
         ] },
         { t: "audio", title: "Nghe vần trong từ", items: [
-          A("见面", "jiànmiàn", "gặp mặt", "chiên-miên", "f_ian"),
+          A("时间", "shíjiān", "thời gian", "sứ-chiên", "f_ian"),
           A("今天", "jīntiān", "hôm nay", "chin-thiên", "f_in"),
           A("江水", "jiāngshuǐ", "nước sông", "chiang-sủây", "f_iang"),
           A("听说", "tīngshuō", "nghe nói", "thinh-sua", "f_ing"),
-          A("熊猫", "xióngmāo", "gấu trúc", "xiúng-mao", "f_iong"),
+          A("英雄", "yīngxióng", "anh hùng", "inh-xiúng", "f_iong"),
           A("关门", "guānmén", "đóng cửa", "quan-mấn", "f_uan"),
           A("婚礼", "hūnlǐ", "đám cưới", "huân-lỉ", "f_un"),
           A("光明", "guāngmíng", "ánh sáng", "quang-mính", "f_uang"),
-          A("全部", "quánbù", "toàn bộ", "chuén-pu", "f_van"),
-          A("军人", "jūnrén", "quân nhân", "chuyn-rấn", "f_vn")
+          A("权利", "quánlì", "quyền lợi", "chuén-li", "f_van"),
+          A("英俊", "yīngjùn", "đẹp trai", "inh-chuyn", "f_vn")
         ] },
         { t: "tip", html: "Sau j q x y, chữ u thật ra là <b>ü</b>: quán, jūn, yuán đều đọc với môi tròn của ü. Học xong bài này là bạn đã đi hết <b>36 vận mẫu</b>." }
       ]
@@ -553,5 +553,5 @@ window.CONTENT = (function () {
     gt: { name: "Giao tiếp", icon: "💬", desc: "Câu chào và tự giới thiệu đơn giản." }
   };
 
-  return { title: "Bài 1 – 你好 (Xin chào)", steps: steps, toneBank: toneBank, chars: chars, tracks: tracks };
+  return { title: "Bài 1 – 你好 (Xin chào)", lessons: { 1: "Bài 1 – 你好 (Xin chào)" }, steps: steps, toneBank: toneBank, chars: chars, tracks: tracks };
 })();
