@@ -12,6 +12,22 @@ window.CONTENT = (function () {
   var steps = [
     /* ================= PHÁT ÂM ================= */
     {
+      id: "pa0", track: "pa", title: "Tiếng Hán gồm những gì?", minutes: 4,
+      summary: "Ngữ âm (thanh mẫu, vận mẫu, thanh điệu) và chữ viết (giản thể, phồn thể).",
+      blocks: [
+        { t: "table", head: ["Phần", "Gồm", "Giống gì trong tiếng Việt"], rows: [
+          ["<b>Ngữ âm</b> (cách đọc)", "<b>Thanh mẫu</b> (21 phụ âm đầu), <b>vận mẫu</b> (36 vần), <b>thanh điệu</b> (4 thanh + thanh nhẹ)", "phụ âm đầu + vần + dấu"],
+          ["<b>Chữ viết</b>", "<b>Giản thể</b> 妈妈 (Trung Quốc đại lục, Singapore), <b>phồn thể</b> 媽媽 (Đài Loan, Hồng Kông, Ma Cao)", "cách đọc không đổi, chỉ khác cách viết"]
+        ] },
+        { t: "p", html: "Ví dụ ghép âm: <b>nǐ</b> = n (thanh mẫu) + i (vận mẫu) + thanh 3. <b>hǎo</b> = h + ao + thanh 3." },
+        { t: "audio", title: "Nghe", items: [
+          A("你好", "nǐ hǎo", "xin chào", "ní hảo", "nihao"),
+          A("妈妈", "māma", "mẹ", "ma-ma", "mama")
+        ] },
+        { t: "tip", html: "Trang này học chữ <b>giản thể</b>, loại đang dùng phổ biến nhất." }
+      ]
+    },
+    {
       id: "pa1", track: "pa", title: "Bốn thanh điệu", minutes: 5,
       summary: "Giọng cao bằng, lên, xuống rồi lên, rơi mạnh.",
       blocks: [
@@ -177,6 +193,143 @@ window.CONTENT = (function () {
 
     /* ================= VIẾT CHỮ ================= */
     {
+      id: "pa9", track: "pa", title: "Thanh mẫu: z c s", minutes: 5,
+      summary: "Nhóm đầu lưỡi trước. Phân biệt z (nhẹ) và c (bật hơi).",
+      blocks: [
+        { t: "table", head: ["Âm", "Cách đọc bồi gần đúng", "Ghi chú"], rows: [
+          ["z", "tz (nhẹ)", "đầu lưỡi chạm sau răng trên, không bật hơi"],
+          ["c", "ts (bật hơi mạnh)", "như z nhưng phì hơi mạnh"],
+          ["s", "s", "đầu lưỡi gần răng, hơi xát ra"]
+        ] },
+        { t: "audio", title: "Nghe âm đầu của mỗi từ", items: [
+          A("自己", "zìjǐ", "bản thân", "tzư-chỉ", "i_z"),
+          A("草莓", "cǎoméi", "dâu tây", "tsảo-mấy", "i_c"),
+          A("四个", "sì ge", "bốn cái", "sư-cơ", "i_s")
+        ] },
+        { t: "tip", html: "Sau z c s, chữ <b>i</b> không đọc là \"i\" mà đọc gần như <b>\"ư\"</b>: zì ≈ tzư, sì ≈ sư." }
+      ]
+    },
+    {
+      id: "pa10", track: "pa", title: "Thanh mẫu cong lưỡi: zh ch sh r", minutes: 6,
+      summary: "Nhóm khó nhất: uốn đầu lưỡi lên vòm miệng.",
+      blocks: [
+        { t: "p", html: "Uốn đầu lưỡi lên chạm (hoặc gần) vòm miệng phía trên, sau chân răng." },
+        { t: "table", head: ["Âm", "Cách đọc bồi gần đúng", "Ghi chú"], rows: [
+          ["zh", "chơ (nhẹ)", "lưỡi cong, không bật hơi"],
+          ["ch", "chơ (bật hơi)", "lưỡi cong, phì hơi mạnh"],
+          ["sh", "sơ", "lưỡi cong, hơi xát ra"],
+          ["r", "rơ (nhẹ)", "lưỡi cong, gần \"r\" nhẹ, không rung"]
+        ] },
+        { t: "audio", title: "Nghe âm đầu của mỗi từ", items: [
+          A("知道", "zhīdào", "biết", "chư-tao", "i_zh"),
+          A("吃饭", "chīfàn", "ăn cơm", "chư-phan", "i_ch"),
+          A("是的", "shì de", "đúng vậy", "sừ-tơ", "i_sh"),
+          A("热水", "rèshuǐ", "nước nóng", "rưa-sủây", "i_r")
+        ] },
+        { t: "tip", html: "Sau zh ch sh r, chữ <b>i</b> cũng đọc gần như <b>\"ư\"</b> với lưỡi cong: shì ≈ sư, chī ≈ chư." }
+      ]
+    },
+    {
+      id: "pa11", track: "pa", title: "Thanh mẫu: j q x", minutes: 5,
+      summary: "Nhóm mặt lưỡi. Luôn đi với i hoặc ü.",
+      blocks: [
+        { t: "table", head: ["Âm", "Cách đọc bồi gần đúng", "Ghi chú"], rows: [
+          ["j", "chi (nhẹ)", "mặt lưỡi áp vòm miệng, không bật hơi"],
+          ["q", "chi (bật hơi mạnh)", "như j nhưng phì hơi mạnh"],
+          ["x", "xi (nhẹ)", "môi bẹt, hơi xát ra"]
+        ] },
+        { t: "audio", title: "Nghe âm đầu của mỗi từ", items: [
+          A("家人", "jiārén", "người nhà", "chia-rấn", "i_j"),
+          A("七个", "qī ge", "bảy cái", "chi-cơ", "i_q"),
+          A("西瓜", "xīguā", "dưa hấu", "xi-qua", "i_x")
+        ] },
+        { t: "tip", html: "<b>Sáu cặp bật hơi</b> đã học đủ: b/p, d/t, g/k, z/c, zh/ch, j/q. Âm đầu nhẹ, âm sau bật hơi. Thử đặt tờ giấy trước miệng: âm bật hơi làm giấy bay." }
+      ]
+    },
+    {
+      id: "pa12", track: "pa", title: "Vận mẫu kép với i, u, ü", minutes: 6,
+      summary: "ia ie iao iu, ua uo uai ui, üe.",
+      blocks: [
+        { t: "table", head: ["Vần", "Đọc", "Ví dụ"], rows: [
+          ["ia, ie, iao, iu", "ia, iê, iao, iêu", "家 jiā, 铁 tiě, 小 xiǎo, 球 qiú"],
+          ["ua, uo, uai, ui", "oa, ua, oai, uây", "花 huā, 活 huó, 怪 guài, 回 huí"],
+          ["üe", "ü + ê (liền một hơi)", "月 yuè"]
+        ] },
+        { t: "audio", title: "Nghe vần trong từ", items: [
+          A("铁路", "tiělù", "đường sắt", "thiể-lu", "f_ie"),
+          A("小猫", "xiǎomāo", "mèo con", "xiảo-mao", "f_iao"),
+          A("球场", "qiúchǎng", "sân bóng", "chiếu-chảng", "f_iu"),
+          A("花园", "huāyuán", "vườn hoa", "hoa-doén", "f_ua"),
+          A("活动", "huódòng", "hoạt động", "húa-tung", "f_uo"),
+          A("怪物", "guàiwu", "quái vật", "quai-u", "f_uai"),
+          A("回家", "huíjiā", "về nhà", "huấy-chia", "f_ui"),
+          A("月亮", "yuèliang", "mặt trăng", "duê-liang", "f_ve")
+        ] },
+        { t: "tip", html: "<b>iu</b> thật ra là iou viết gọn, <b>ui</b> là uei viết gọn. Vì vậy iu đọc gần \"iêu\", ui đọc gần \"uây\"." }
+      ]
+    },
+    {
+      id: "pa13", track: "pa", title: "Vận mẫu mũi: an en ang eng ong", minutes: 5,
+      summary: "Phân biệt đuôi -n và -ng.",
+      blocks: [
+        { t: "table", head: ["Vần", "Đọc", "Ví dụ"], rows: [
+          ["an, ang", "an, ang", "按 àn, 当 dāng"],
+          ["en, eng", "ân, âng", "门 mén, 疼 téng"],
+          ["ong", "ung", "东 dōng"]
+        ] },
+        { t: "audio", title: "Nghe vần trong từ", items: [
+          A("按时", "ànshí", "đúng giờ", "an-sứ", "f_an"),
+          A("当然", "dāngrán", "đương nhiên", "tang-rán", "f_ang"),
+          A("门口", "ménkǒu", "cửa ra vào", "mấn-khẩu", "f_en"),
+          A("疼痛", "téngtòng", "đau nhức", "thấng-thung", "f_eng"),
+          A("东方", "dōngfāng", "phương đông", "tung-phang", "f_ong")
+        ] },
+        { t: "tip", html: "Tiếng Việt cũng có cặp an/ang nên bạn có lợi thế. Với <b>-n</b> đầu lưỡi chạm răng trên, với <b>-ng</b> miệng để mở, cuống lưỡi nâng lên." }
+      ]
+    },
+    {
+      id: "pa14", track: "pa", title: "Vận mẫu mũi với i, u, ü", minutes: 6,
+      summary: "ian in iang ing iong, uan un uang, üan ün.",
+      blocks: [
+        { t: "table", head: ["Vần", "Đọc", "Ví dụ"], rows: [
+          ["ian, in, iang, ing, iong", "iên, in, iang, inh, iung", "间 jiān, 今 jīn, 江 jiāng, 听 tīng, 雄 xióng"],
+          ["uan, un, uang", "oan, uân, oang", "关 guān, 婚 hūn, 光 guāng"],
+          ["üan, ün", "ü + an, ü + n", "权 quán, 俊 jùn"]
+        ] },
+        { t: "audio", title: "Nghe vần trong từ", items: [
+          A("见面", "jiànmiàn", "gặp mặt", "chiên-miên", "f_ian"),
+          A("今天", "jīntiān", "hôm nay", "chin-thiên", "f_in"),
+          A("江水", "jiāngshuǐ", "nước sông", "chiang-sủây", "f_iang"),
+          A("听说", "tīngshuō", "nghe nói", "thinh-sua", "f_ing"),
+          A("熊猫", "xióngmāo", "gấu trúc", "xiúng-mao", "f_iong"),
+          A("关门", "guānmén", "đóng cửa", "quan-mấn", "f_uan"),
+          A("婚礼", "hūnlǐ", "đám cưới", "huân-lỉ", "f_un"),
+          A("光明", "guāngmíng", "ánh sáng", "quang-mính", "f_uang"),
+          A("全部", "quánbù", "toàn bộ", "chuén-pu", "f_van"),
+          A("军人", "jūnrén", "quân nhân", "chuyn-rấn", "f_vn")
+        ] },
+        { t: "tip", html: "Sau j q x y, chữ u thật ra là <b>ü</b>: quán, jūn, yuán đều đọc với môi tròn của ü. Học xong bài này là bạn đã đi hết <b>36 vận mẫu</b>." }
+      ]
+    },
+    {
+      id: "pa15", track: "pa", title: "Ôn: các quy tắc đổi thanh", minutes: 5,
+      summary: "Hai thanh 3, chữ 不, nửa thanh 3, chữ lặp.",
+      blocks: [
+        { t: "table", head: ["Quy tắc", "Ví dụ"], rows: [
+          ["<b>Hai thanh 3 liền nhau</b>: chữ đầu đổi thành thanh 2", "你好 viết nǐ hǎo, đọc <b>ní hǎo</b>"],
+          ["<b>不</b> gốc là bù (thanh 4). Đứng trước thanh 4 thì đọc <b>bú</b>", "不是 bú shì, 不客气 bú kèqi"],
+          ["<b>Thanh 3 đứng trước chữ khác</b>: chỉ đọc nửa đầu (xuống thấp, không nhích lên)", "好吃 hǎochī, 我们 wǒmen"],
+          ["<b>Chữ lặp</b>: chữ sau thành thanh nhẹ", "妈妈 māma, 弟弟 dìdi"]
+        ] },
+        { t: "audio", title: "Nghe và đọc theo", items: [
+          A("你好", "ní hǎo", "xin chào", "ní hảo", "nihao"),
+          A("不是", "bú shì", "không phải", "pú sư", "c_bushi"),
+          A("好吃", "hǎochī", "ngon", "hảo-chư", "c_haochi"),
+          A("弟弟", "dìdi", "em trai", "ti-tơ", "didi")
+        ] }
+      ]
+    },
+    {
       id: "vi1", track: "vi", title: "Tám nét cơ bản và quy tắc viết", minutes: 6,
       summary: "Các nét ngang, sổ, chấm, hất, phẩy, mác, gập, móc.",
       blocks: [
@@ -259,6 +412,20 @@ window.CONTENT = (function () {
 
     /* ================= GIAO TIẾP ================= */
     {
+      id: "vi6", track: "vi", title: "Cấu tạo chữ 你", minutes: 4,
+      summary: "你 = bộ nhân đứng 亻 + 尔. Phân biệt 你, 您, 你们.",
+      blocks: [
+        { t: "p", html: "<span style='font-size:22px'>你 = 亻 + 尔</span>: bộ <b>nhân đứng</b> (chỉ người) + chữ <b>ěr</b> (Hán Việt: nhĩ) gợi âm." },
+        { t: "table", head: ["Chữ", "Pinyin", "Dùng khi"], rows: [
+          ["你", "nǐ", "bạn, anh, chị... (ngôi 2 số ít)"],
+          ["您", "nín", "người cần kính trọng (thầy cô, người lớn tuổi)"],
+          ["你们", "nǐmen", "các bạn (số nhiều)"]
+        ] },
+        { t: "writer", chars: ["你"] },
+        { t: "tip", html: "Nhiều chữ có bộ 亻 đều liên quan đến người, ví dụ 他 tā (anh ấy), 们 men (đuôi số nhiều chỉ người)." }
+      ]
+    },
+    {
       id: "gt1", track: "gt", title: "Chào hỏi: 你好, 您好, 老师好", minutes: 5,
       summary: "Câu chào đầu tiên.",
       blocks: [
@@ -327,6 +494,26 @@ window.CONTENT = (function () {
         { id: "k_wojiao", front: "我叫…", py: "Wǒ jiào…", vi: "tôi tên là…", boi: "ủa chiào…", mp3: "wojiao" },
         { id: "k_wovn", front: "我是越南人", py: "Wǒ shì Yuènán rén", vi: "tôi là người Việt Nam", boi: "ủa sừ duê-nán rấn", mp3: "woshi_vn" },
         { id: "k_woxs", front: "我是学生", py: "Wǒ shì xuésheng", vi: "tôi là học sinh", boi: "ủa sừ xuế-sâng", mp3: "woshi_xs" }
+      ]
+    },
+    {
+      id: "gt4", track: "gt", title: "Nói về nghề và nơi làm việc", minutes: 5,
+      summary: "我是老师, 我在胡志明市工作.",
+      blocks: [
+        { t: "dialog", title: "Câu mẫu", lines: [
+          { who: "", han: "我是老师。", py: "Wǒ shì lǎoshī.", vi: "Tôi là giáo viên.", mp3: "laoshi" },
+          { who: "", han: "我在胡志明市工作。", py: "Wǒ zài Húzhìmíng Shì gōngzuò.", vi: "Tôi làm việc ở TP. Hồ Chí Minh.", mp3: "gongzuo" },
+          { who: "", han: "我是学生。", py: "Wǒ shì xuésheng.", vi: "Tôi là học sinh.", mp3: "woshi_xs" }
+        ] },
+        { t: "table", head: ["Mẫu câu", "Nghĩa"], rows: [
+          ["我是 + nghề", "Tôi là ..."],
+          ["我在 + nơi chốn + 工作", "Tôi làm việc ở ..."]
+        ] },
+        { t: "tip", html: "Ghép với bài Tự giới thiệu: 大家好! 我叫... 我是越南人。我是学生。我在学习汉语。请多关照!" }
+      ],
+      cards: [
+        { id: "k_laoshi2", front: "我是老师", py: "Wǒ shì lǎoshī", vi: "tôi là giáo viên", boi: "ủa sừ láo-sư", mp3: "laoshi" },
+        { id: "k_gongzuo", front: "我在胡志明市工作", py: "Wǒ zài Húzhìmíng Shì gōngzuò", vi: "tôi làm việc ở TP.HCM", boi: "ủa chai hú-chư-mính sư cung-chua", mp3: "gongzuo" }
       ]
     }
   ];
