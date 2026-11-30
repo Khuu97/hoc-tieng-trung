@@ -95,7 +95,7 @@ window.CONTENT = (function () {
         { t: "audio", title: "Nghe âm đầu của mỗi từ", items: [
           A("大家", "dàjiā", "mọi người", "ta-chia", "i_d"),
           A("他们", "tāmen", "họ", "tha-mân", "i_t"),
-          A("哪里", "nǎlǐ", "ở đâu", "nả-lỉ", "i_n"),
+          A("哪里", "nǎlǐ", "ở đâu", "ná-lỉ", "i_n"),
           A("垃圾", "lājī", "rác", "la-chi", "i_l")
         ] },
         { t: "tip", html: "Cặp <b>d / t</b> giống cặp b / p: âm đầu nhẹ, âm sau bật hơi mạnh. n và l thì giống tiếng Việt nên không cần luyện nhiều." }
@@ -113,7 +113,7 @@ window.CONTENT = (function () {
         ] },
         { t: "audio", title: "Nghe âm đầu của mỗi từ", items: [
           A("哥哥", "gēge", "anh trai", "cơ-cơ", "i_g"),
-          A("可以", "kěyǐ", "có thể", "khở-ỉ", "i_k"),
+          A("可以", "kěyǐ", "có thể", "khớ-ỉ", "i_k"),
           A("喝水", "hēshuǐ", "uống nước", "hơ-sủy", "i_h"),
           A("衣服", "yīfu", "quần áo", "i-phu", "i_y"),
           A("袜子", "wàzi", "tất", "oa-chư", "i_w")
@@ -177,7 +177,7 @@ window.CONTENT = (function () {
         ] },
         { t: "audio", title: "Hàng i (yī – yí – yǐ – yì)", items: [
           A("衣服", "yīfu", "quần áo", "thanh 1", "yi1"),
-          A("姨妈", "yímā", "dì", "thanh 2", "yi2"),
+          A("移动", "yídòng", "di chuyển", "thanh 2", "yi2"),
           A("椅子", "yǐzi", "cái ghế", "thanh 3", "yi3"),
           A("意思", "yìsi", "ý nghĩa", "thanh 4", "yi4")
         ] },
@@ -259,11 +259,11 @@ window.CONTENT = (function () {
           A("铁路", "tiělù", "đường sắt", "thiể-lu", "f_ie"),
           A("小猫", "xiǎomāo", "mèo con", "xiảo-mao", "f_iao"),
           A("球场", "qiúchǎng", "sân bóng", "chiếu-chảng", "f_iu"),
-          A("花园", "huāyuán", "vườn hoa", "hoa-doén", "f_ua"),
+          A("花园", "huāyuán", "vườn hoa", "hoa-yüén", "f_ua"),
           A("活动", "huódòng", "hoạt động", "húa-tung", "f_uo"),
           A("怪物", "guàiwu", "quái vật", "quai-u", "f_uai"),
           A("回家", "huíjiā", "về nhà", "huấy-chia", "f_ui"),
-          A("月亮", "yuèliang", "mặt trăng", "duê-liang", "f_ve")
+          A("月亮", "yuèliang", "mặt trăng", "yüê-liang", "f_ve")
         ] },
         { t: "tip", html: "<b>iu</b> thật ra là iou viết gọn, <b>ui</b> là uei viết gọn. Vì vậy iu đọc gần \"iêu\", ui đọc gần \"uây\"." }
       ]
@@ -305,8 +305,8 @@ window.CONTENT = (function () {
           A("关门", "guānmén", "đóng cửa", "quan-mấn", "f_uan"),
           A("婚礼", "hūnlǐ", "đám cưới", "huân-lỉ", "f_un"),
           A("光明", "guāngmíng", "ánh sáng", "quang-mính", "f_uang"),
-          A("权利", "quánlì", "quyền lợi", "chuén-li", "f_van"),
-          A("英俊", "yīngjùn", "đẹp trai", "inh-chuyn", "f_vn")
+          A("权利", "quánlì", "quyền lợi", "chüén-li", "f_van"),
+          A("英俊", "yīngjùn", "đẹp trai", "inh-chün", "f_vn")
         ] },
         { t: "tip", html: "Sau j q x y, chữ u thật ra là <b>ü</b>: quán, jūn, yuán đều đọc với môi tròn của ü. Học xong bài này là bạn đã đi hết <b>36 vận mẫu</b>." }
       ]
@@ -437,14 +437,14 @@ window.CONTENT = (function () {
           A("你好", "ní hǎo", "xin chào", "ní hảo", "nihao"),
           A("你们好", "nǐmen hǎo", "chào các bạn", "ní mân hảo", "nimenhao"),
           A("您好", "nín hǎo", "chào ông/bà/thầy/cô (kính trọng)", "nín hảo", "ninhao"),
-          A("老师好", "lǎoshī hǎo", "em chào thầy/cô", "láo sư hảo", "laoshihao")
+          A("老师好", "lǎoshī hǎo", "em chào thầy/cô", "lảo sư hảo", "laoshihao")
         ] },
         { t: "tip", html: "你好 dùng được mọi lúc trong ngày. Với thầy cô, người lớn tuổi thì dùng <b>您好</b> hoặc <b>老师好</b>. Nhớ đọc 你好 là <b>ní hǎo</b>." }
       ],
       cards: [
         { id: "k_nimen", front: "你们好", py: "nǐmen hǎo", vi: "chào các bạn", boi: "ní mân hảo", mp3: "nimenhao" },
         { id: "k_nin", front: "您好", py: "nín hǎo", vi: "chào (kính trọng)", boi: "nín hảo", mp3: "ninhao" },
-        { id: "k_laoshi", front: "老师好", py: "lǎoshī hǎo", vi: "em chào thầy/cô", boi: "láo sư hảo", mp3: "laoshihao" }
+        { id: "k_laoshi", front: "老师好", py: "lǎoshī hǎo", vi: "em chào thầy/cô", boi: "lảo sư hảo", mp3: "laoshihao" }
       ]
     },
     {
@@ -492,7 +492,7 @@ window.CONTENT = (function () {
       cards: [
         { id: "k_dajia", front: "大家好", py: "Dàjiā hǎo", vi: "chào mọi người", boi: "ta-chia hảo", mp3: "dajiahao" },
         { id: "k_wojiao", front: "我叫…", py: "Wǒ jiào…", vi: "tôi tên là…", boi: "ủa chiào…", mp3: "wojiao" },
-        { id: "k_wovn", front: "我是越南人", py: "Wǒ shì Yuènán rén", vi: "tôi là người Việt Nam", boi: "ủa sừ duê-nán rấn", mp3: "woshi_vn" },
+        { id: "k_wovn", front: "我是越南人", py: "Wǒ shì Yuènán rén", vi: "tôi là người Việt Nam", boi: "ủa sừ yüê-nán rấn", mp3: "woshi_vn" },
         { id: "k_woxs", front: "我是学生", py: "Wǒ shì xuésheng", vi: "tôi là học sinh", boi: "ủa sừ xuế-sâng", mp3: "woshi_xs" }
       ]
     },
@@ -512,7 +512,7 @@ window.CONTENT = (function () {
         { t: "tip", html: "Ghép với bài Tự giới thiệu: 大家好! 我叫... 我是越南人。我是学生。我在学习汉语。请多关照!" }
       ],
       cards: [
-        { id: "k_laoshi2", front: "我是老师", py: "Wǒ shì lǎoshī", vi: "tôi là giáo viên", boi: "ủa sừ láo-sư", mp3: "laoshi" },
+        { id: "k_laoshi2", front: "我是老师", py: "Wǒ shì lǎoshī", vi: "tôi là giáo viên", boi: "ủa sừ lảo-sư", mp3: "laoshi" },
         { id: "k_gongzuo", front: "我在胡志明市工作", py: "Wǒ zài Húzhìmíng Shì gōngzuò", vi: "tôi làm việc ở TP.HCM", boi: "ủa chai hú-chư-mính sư cung-chua", mp3: "gongzuo" }
       ]
     }
@@ -531,7 +531,7 @@ window.CONTENT = (function () {
     { mp3: "ma3", tone: 3, han: "马上", py: "mǎshàng" }, { mp3: "ma4", tone: 4, han: "骂人", py: "màrén" },
     { mp3: "ba1", tone: 1, han: "八个", py: "bā ge" }, { mp3: "ba2", tone: 2, han: "拔河", py: "báhé" },
     { mp3: "ba3", tone: 3, han: "把握", py: "bǎwò" }, { mp3: "ba4", tone: 4, han: "爸爸", py: "bàba" },
-    { mp3: "yi1", tone: 1, han: "衣服", py: "yīfu" }, { mp3: "yi2", tone: 2, han: "姨妈", py: "yímā" },
+    { mp3: "yi1", tone: 1, han: "衣服", py: "yīfu" }, { mp3: "yi2", tone: 2, han: "移动", py: "yídòng" },
     { mp3: "yi3", tone: 3, han: "椅子", py: "yǐzi" }, { mp3: "yi4", tone: 4, han: "意思", py: "yìsi" },
     { mp3: "wu1", tone: 1, han: "乌龟", py: "wūguī" }, { mp3: "wu2", tone: 2, han: "无论", py: "wúlùn" },
     { mp3: "wu3", tone: 3, han: "五个", py: "wǔ ge" }, { mp3: "wu4", tone: 4, han: "物品", py: "wùpǐn" }
@@ -539,7 +539,7 @@ window.CONTENT = (function () {
 
   /* Thông tin từng chữ cho phần Viết chữ */
   var chars = {
-    "永": { py: "yǒng", vi: "vĩnh viễn (chữ mẫu 8 nét)", n: 5, order: "chấm → ngang gập móc → hất → phẩy → mác" },
+    "永": { py: "yǒng", vi: "vĩnh viễn (chữ mẫu 8 nét)", n: 5, order: "chấm → ngang gập móc → ngang phẩy → phẩy → mác" },
     "一": { py: "yī", vi: "số 1", n: 1, order: "một nét ngang, từ trái sang phải" },
     "八": { py: "bā", vi: "số 8", n: 2, order: "phẩy → mác" },
     "大": { py: "dà", vi: "to, lớn", n: 3, order: "ngang → phẩy → mác" },

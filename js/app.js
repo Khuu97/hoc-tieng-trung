@@ -69,7 +69,10 @@
     try {
       speechSynthesis.cancel();
       var u = new SpeechSynthesisUtterance(text); u.lang = "zh-CN"; u.rate = 0.75;
-      var v = speechSynthesis.getVoices().filter(function (x) { return /^zh/i.test(x.lang); })[0]; if (v) u.voice = v;
+      var all = speechSynthesis.getVoices();
+      var zh = all.filter(function (x) { return /^zh/i.test(x.lang); });
+      var v = zh.filter(function (x) { return /^zh[-_](CN|Hans)/i.test(x.lang); })[0] || zh.filter(function (x) { return !/HK|yue/i.test(x.lang); })[0];
+      if (v) u.voice = v; else if (all.length) toast("Máy chưa cài giọng tiếng Trung phổ thông nên có thể đọc sai. Hãy nghe thêm trên Forvo.");
       speechSynthesis.speak(u);
     } catch (e) { toast("Không đọc được bằng giọng của thiết bị."); }
   }
@@ -339,6 +342,147 @@
     })();
   }
 
+  /* ---------- Tra từ điển ---------- */
+  var DICT_V = "1";
+  var dict = { q: "", rows: [], core: null, full: null, limit: 30 };
+  var HANRE = /[\u3400-\u9fff]/;
+  function plain(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d"); }
+  var MARKS = { a: "āáǎà", e: "ēéěè", i: "īíǐì", o: "ōóǒò", u: "ūúǔù", "ü": "ǖǘǚǜ" };
+  function pyMark(num) {
+    return num.split(" ").map(function (s) {
+      s = s.replace(/u:/g, "ü").replace(/U:/g, "Ü");
+      var m = s.match(/^([A-Za-zÜü]+)([1-5])$/); if (!m) return s;
+      var b = m[1], t = +m[2]; if (t === 5) return b;
+      var low = b.toLowerCase(), i = low.indexOf("a");
+      if (i < 0) i = low.indexOf("e");
+      if (i < 0) i = low.indexOf("ou");
+      if (i < 0) for (var j = low.length - 1; j >= 0; j--) if (MARKS[low[j]]) { i = j; break; }
+      if (i < 0) return b;
+      var c = MARKS[low[i]][t - 1]; if (b[i] !== low[i]) c = c.toUpperCase();
+      return b.slice(0, i) + c + b.slice(i + 1);
+    }).join(" ");
+  }
+  /* "ni3 hao3", "nǐ hǎo", "nihao", "lv", "lü" -> { k: "nihao", t: "33" hoặc "" } */
+  function pyKey(s) {
+    var tones = "", d = s.toLowerCase().replace(/u:/g, "v").normalize("NFD").replace(/u\u0308/g, "v");
+    d = d.replace(/[\u0304\u0301\u030c\u0300]|[1-5]/g, function (c) { var n = { "\u0304": "1", "\u0301": "2", "\u030c": "3", "\u0300": "4" }[c] || c; if (n !== "5") tones += n; return ""; });
+    return { k: d.replace(/[^a-z]/g, ""), t: tones };
+  }
+  var LESSON = {};
+  (function () {
+    function add(han, py, vi, mp3) { var h = han.replace(/[！。，？…!?.,]/g, ""); if (h && !LESSON[h]) LESSON[h] = { py: py.replace(/[!?.…]/g, ""), vi: vi, mp3: mp3 }; }
+    C.steps.forEach(function (s) {
+      (s.blocks || []).forEach(function (b) { if (b.t === "audio") b.items.forEach(function (x) { add(x.han, x.py, x.vi, x.mp3); }); if (b.t === "dialog") b.lines.forEach(function (x) { add(x.han, x.py, x.vi, x.mp3); }); });
+      (s.cards || []).forEach(function (c) { if (c.mp3) add(c.front, c.py, c.vi, c.mp3); });
+    });
+  })();
+  function parseDict(txt) {
+    return txt.split("\n").map(function (l) { var p = l.split("\t"); return { s: p[0], t: p[1], p: p[2], d: p[3] || "", h: +p[4] || 0 }; });
+  }
+  function lessonRows(have) {
+    return Object.keys(LESSON).filter(function (h) { return !have[h]; }).map(function (h) { return { s: h, t: "", p: LESSON[h].py, d: LESSON[h].vi, h: 0, marked: true }; });
+  }
+  function loadDict(name) {
+    if (dict[name]) return dict[name];
+    dict[name] = fetch("data/dict/" + name + ".txt?v=" + DICT_V).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (txt) {
+      var rows = parseDict(txt);
+      if (name === "core") { var have = {}; rows.forEach(function (r) { have[r.s] = 1; }); rows = lessonRows(have).concat(rows); }
+      dict.rows = dict.rows.concat(rows);
+      if (name === "full") dict.hasFull = true; else dict.hasCore = true;
+    }).catch(function (e) { dict[name] = null; throw e; });
+    return dict[name];
+  }
+  function prep(r) {
+    if (r.k !== undefined) return r;
+    var pk = pyKey(r.p); r.k = pk.k; r.kt = pk.t;
+    r.segs = r.d.toLowerCase().normalize("NFC").split(/\s*[;,]\s*/).map(function (x) { return x.replace(/^\([^)]*\)\s*/, ""); });
+    r.flat = " " + r.segs.join(" ; ") + " "; r.bare = plain(r.flat);
+    return r;
+  }
+  function searchDict(q) {
+    q = q.trim().normalize("NFC"); if (!q) return [];
+    var out = [], han = HANRE.test(q), low = q.toLowerCase().replace(/\s+/g, " "), pk = pyKey(q), bareQ = plain(low), accented = bareQ !== low;
+    var hq = q.replace(/[^\u3400-\u9fffA-Za-z0-9]/g, "");
+    /* có dấu tiếng Việt không dùng trong pinyin thì không tìm theo pinyin */
+    var asPy = !han && pk.k && !/[ăâêôơưđạảãắằẳẵặấầẩẫậẹẻẽếềểễệỉĩịọỏốồổỗộớờởỡợụủũứừửữựỳỵỷỹ]/.test(low);
+    dict.rows.forEach(function (r) {
+      var sc = 0;
+      if (han) {
+        if (r.s === hq || r.t === hq) sc = 200; else if (r.s.indexOf(hq) === 0 || (r.t && r.t.indexOf(hq) === 0)) sc = 100; else if (r.s.indexOf(hq) > 0 || (r.t && r.t.indexOf(hq) > 0)) sc = 60;
+      } else {
+        prep(r);
+        if (asPy && r.k.indexOf(pk.k) === 0 && (!pk.t || r.kt.indexOf(pk.t) === 0)) sc = r.k === pk.k ? 130 : (pk.k.length > 1 ? 55 : 0);
+        var v = 0, pos = r.segs.indexOf(low);
+        if (pos >= 0) v = 150 - Math.min(pos, 8) * 5;
+        else if (r.flat.indexOf(" " + low + " ") >= 0) v = r.segs.some(function (x) { return x.indexOf(low + " ") === 0; }) ? 80 : 50;
+        else if (!accented && low.length > 1 && r.bare.indexOf(" " + bareQ + " ") >= 0) v = 35;
+        sc = Math.max(sc, v);
+      }
+      if (!sc) return;
+      if (r.h) sc += 40 - r.h * 4;
+      if (LESSON[r.s]) sc += 30;
+      if (/^[A-Z]/.test(r.p) && !LESSON[r.s]) sc -= 20;
+      if (/^(biến thể|dạng cổ|xem |dùng trong )/.test(r.d)) sc -= 30;
+      out.push([sc - r.s.length, r]);
+    });
+    out.sort(function (a, b) { return b[0] - a[0]; });
+    return out.map(function (x) { return x[1]; });
+  }
+  /* tách câu chữ Hán thành các từ có trong từ điển (khớp dài nhất) */
+  function splitHan(q) {
+    var s = q.replace(/[^\u3400-\u9fff]/g, ""); if (s.length < 2) return [];
+    var map = {}; dict.rows.forEach(function (r) { var old = map[r.s]; if (!old || (/^[A-Z]/.test(old.p) && !/^[A-Z]/.test(r.p))) map[r.s] = r; });
+    var out = [], i = 0;
+    while (i < s.length) { var n = Math.min(8, s.length - i); while (n > 0 && !map[s.substr(i, n)]) n--; if (n) { out.push(map[s.substr(i, n)]); i += n; } else i++; }
+    return out;
+  }
+  function dictItem(r) {
+    var L = LESSON[r.s], py = r.marked ? r.p : pyMark(r.p);
+    /* chỉ dùng file âm thanh của bài khi đúng cách đọc */
+    var same = L && pyKey(L.py).k === pyKey(r.p).k;
+    var h = "<div class='dit'><div class='dh'><span class='han'>" + esc(r.s) + "</span>" + (r.t ? "<small>phồn thể: " + esc(r.t) + "</small>" : "") +
+      (same ? "<span class='chip ok'>Trong bài học</span>" : "") + (r.h ? "<span class='chip'>HSK " + (r.h === 7 ? "7–9" : r.h) + "</span>" : "") + "</div>" +
+      "<div class='py'>" + esc(py) + "</div>";
+    if (same && !r.marked) h += "<div class='dl'>Trong bài: " + esc(L.vi) + "</div>";
+    h += "<div class='dd'>" + esc(r.d.replace(/\[([A-Za-z:1-5 ]+)\]/g, function (m, p) { return " [" + pyMark(p) + "]"; }).replace(/LT:\s*/g, "Lượng từ: ")) + "</div><div class='arow'>";
+    if (same) h += "<button class='btn sm' data-play='" + L.mp3 + "'>▶ Nghe</button>";
+    h += "<button class='btn sm ghost' data-say='" + esc(r.s) + "'>🗣 Giọng máy</button><a class='lnk' target='_blank' rel='noopener' href='" + forvo(r.s) + "'>Người thật (Forvo)</a></div></div>";
+    return h;
+  }
+  function showResults() {
+    var box = $("#dres"); if (!box) return;
+    var q = dict.q.trim();
+    if (!dict.hasCore) return;
+    if (!q) { box.innerHTML = "<p class='sub'>Gõ một từ để tra. Ví dụ:</p><div class='eg'>" + ["谢谢", "xuexi", "lǎoshī", "quả táo", "trường học"].map(function (x) { return "<button class='btn sm ghost' data-eg='" + x + "'>" + x + "</button>"; }).join("") + "</div>"; return; }
+    var res = searchDict(q), h = "", short = q.replace(/^(con|cái|quả|trái|chiếc|cây|quyển|cuốn|bức|ngôi) /i, "");
+    if (!res.length && short !== q) { res = searchDict(short); if (res.length) h += "<p class='sub'>Kết quả cho \"" + esc(short) + "\"</p>"; }
+    var exact = HANRE.test(q) && res.some(function (r) { var c = q.replace(/[^\u3400-\u9fff]/g, ""); return r.s === c || r.t === c; });
+    if (HANRE.test(q) && !exact) { var parts = splitHan(q); if (parts.length > 1) h += "<h2>Tách từng từ</h2>" + parts.map(dictItem).join("") + (res.length ? "<h2>Kết quả khác</h2>" : ""); }
+    h += res.slice(0, dict.limit).map(dictItem).join("");
+    if (!h) h = "<div class='card'>Chưa tìm thấy \"" + esc(q) + "\"" + (dict.hasFull ? ". Thử gõ ngắn hơn, bỏ dấu thanh pinyin, hoặc gõ chữ Hán." : " trong danh sách từ thông dụng.") + "</div>";
+    if (res.length > dict.limit) h += "<p><button class='btn ghost' id='dmore'>Xem thêm (" + (res.length - dict.limit) + ")</button></p>";
+    if (!dict.hasFull) h += "<p><button class='btn ghost' id='dfull'>Tìm trong từ điển lớn (tải khoảng 3,5 MB)</button></p>";
+    box.innerHTML = h;
+    var m = $("#dmore"); if (m) m.onclick = function () { dict.limit += 30; showResults(); };
+    var f = $("#dfull"); if (f) f.onclick = function () {
+      f.disabled = true; f.textContent = "Đang tải từ điển lớn...";
+      loadDict("full").then(showResults).catch(function () { f.disabled = false; f.textContent = "Tải lỗi, bấm để thử lại"; });
+    };
+  }
+  function pageDict() {
+    view.innerHTML = "<h1>🔎 Tra từ</h1><p class='sub'>Gõ chữ Hán, pinyin (có hoặc không dấu) hoặc tiếng Việt.</p>" +
+      "<form id='dform' role='search'><input id='dq' type='search' autocomplete='off' autocapitalize='off' spellcheck='false' aria-label='Từ cần tra' placeholder='Ví dụ: 你好, nihao, xin chào'></form>" +
+      "<div id='dres' aria-live='polite'><p>Đang tải từ điển...</p></div>" +
+      "<p class='sub dnote'>Nghĩa tiếng Việt lấy từ <a target='_blank' rel='noopener' href='https://github.com/ph0ngp/CVDICT'>CVDICT</a> (dịch máy từ CC-CEDICT, giấy phép <a target='_blank' rel='noopener' href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>) nên có thể còn lỗi, đã lược bớt một số mục không phù hợp với học sinh. Pinyin trong từ điển ghi thanh gốc, chưa đổi thanh. Khi chưa chắc, hãy hỏi thầy cô.</p>";
+    var input = $("#dq"), timer = null; input.value = dict.q;
+    input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { dict.q = input.value.slice(0, 60); dict.limit = 30; showResults(); }, 250); });
+    $("#dform").onsubmit = function (e) { e.preventDefault(); clearTimeout(timer); dict.q = input.value.slice(0, 60); dict.limit = 30; showResults(); input.blur(); };
+    $("#dres").onclick = function (e) { var x = e.target.getAttribute("data-eg"); if (x) { input.value = dict.q = x; dict.limit = 30; showResults(); } };
+    (function go() {
+      loadDict("core").then(showResults).catch(function () { var b = $("#dres"); if (b) { b.innerHTML = "<div class='card'>Không tải được từ điển. Kiểm tra mạng. <button class='btn sm' id='dretry'>Thử lại</button></div>"; $("#dretry").onclick = go; } });
+    })();
+  }
+
   /* ---------- Cài đặt ---------- */
   function pageSettings() {
     var h = "<a class='back' href='#/'>← Trang chủ</a><h1>⚙️ Cài đặt</h1><h2>Nhịp học</h2><p class='sub'>Chọn nhịp hợp với bạn. Có thể đổi bất cứ lúc nào.</p>";
@@ -347,7 +491,8 @@
       "<button class='btn ghost' id='exp'>Tạo mã sao lưu</button> <button class='btn ghost' id='imp'>Khôi phục từ mã</button><textarea id='code' rows='4' placeholder='Mã sao lưu hiện ở đây. Để khôi phục, dán mã vào rồi bấm \"Khôi phục từ mã\".'></textarea>" +
       "<h2>Xóa tiến độ</h2><button class='btn danger' id='rst'>Xóa toàn bộ tiến độ trên máy này</button>" +
       "<h2>Giới thiệu</h2><p class='sub'>Web học tiếng Trung từng bước, dành cho người mới bắt đầu. Âm thanh do máy tạo (giọng Kokoro) và đã được kiểm tra bằng máy nhận dạng giọng nói, nhưng vẫn chưa bằng người thật. Bấm 🗣 để nghe giọng của điện thoại/máy tính, hãy đối chiếu thêm với thầy cô hoặc <a href='https://forvo.com' target='_blank' rel='noopener'>Forvo</a>.</p>" +
-      "<p class='sub'>Dữ liệu thứ tự nét: Hanzi Writer (MIT) và Hanzi Writer Data, theo giấy phép Arphic Public License (<a href='data/hanzi/ARPHICPL.TXT' target='_blank'>xem giấy phép</a>).</p>";
+      "<p class='sub'>Dữ liệu thứ tự nét: Hanzi Writer (MIT) và Hanzi Writer Data, theo giấy phép Arphic Public License (<a href='data/hanzi/ARPHICPL.TXT' target='_blank'>xem giấy phép</a>).</p>" +
+      "<p class='sub'>Từ điển: CVDICT của Phong Phan, dựa trên CC-CEDICT (CC BY-SA 4.0). Cấp HSK: complete-hsk-vocabulary (MIT).</p>";
     view.innerHTML = h;
     view.querySelectorAll("input[name=rh]").forEach(function (r) { r.onchange = function () { S.rhythm = r.value; save(); toast("Đã đổi nhịp học: " + RHYTHMS[r.value].name); }; });
     $("#exp").onclick = function () { $("#code").value = btoa(unescape(encodeURIComponent(JSON.stringify(S)))); $("#code").select(); toast("Đã tạo mã. Hãy sao chép lại."); };
@@ -362,12 +507,13 @@
   function route() {
     stopAudio();
     var h = location.hash.replace(/^#\/?/, ""), parts = h.split("/"), p = parts[0] || "";
-    var nav = { "": "home", pa: "pa", vi: "vi", gt: "gt", on: "on", step: null, cd: null };
+    var nav = { "": "home", pa: "pa", vi: "vi", gt: "gt", on: "on", tu: "tu", step: null, cd: null };
     if (p === "step") { var s = STEPS[parts[1]]; nav.step = s ? s.track : "home"; }
     document.querySelectorAll("#tabs a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-t") === (p === "step" ? nav.step : nav[p])); });
     if (p === "pa" || p === "vi" || p === "gt") pageTrack(p);
     else if (p === "step") pageStep(parts[1]);
     else if (p === "on") pageReview();
+    else if (p === "tu") pageDict();
     else if (p === "cd") pageSettings();
     else pageHome();
     window.scrollTo(0, 0);
