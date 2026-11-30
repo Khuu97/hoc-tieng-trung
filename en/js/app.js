@@ -149,7 +149,7 @@
   /* ---------- hiển thị khối ---------- */
   function pbtn(text) { return "<span class='pb'><button class='ib' data-say=\"" + esc(text) + "\" aria-label='Nghe'>▶</button><button class='ib' data-slow=\"" + esc(text) + "\" aria-label='Nghe chậm'>🐢</button></span>"; }
   function wordify(text) { return esc(text).replace(/[A-Za-z][A-Za-z'’-]*/g, function (m) { return "<span class='wd' data-w=\"" + m + "\">" + m + "</span>"; }); }
-  function ipaLine(it) { var h = ""; if (it.ipa) h += "<div class='ip'>🔊 <span class='ipa'>" + esc(it.ipa) + "</span></div>"; if (it.boi) h += "<div class='bo'>Ghép âm: " + esc(it.boi) + "</div>"; return h; }
+  function ipaLine(it) { var h = ""; if (it.ipa) h += "<div class='ip'>🔊 <span class='ipa'>" + esc(it.ipa) + "</span></div>"; return h; }
   function normWords(t) { return String(t).toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9' ]+/g, " ").split(/\s+/).filter(Boolean); }
   function normAns(t) { return String(t).toLowerCase().replace(/[’]/g, "'").replace(/\s+/g, " ").trim().replace(/[.!?]+$/, ""); }
   function sameAns(inp, ans) { var a = normAns(inp), b = normAns(ans); return a === b || a.replace(/,/g, "") === b.replace(/,/g, ""); }
@@ -432,7 +432,7 @@
       function draw() {
         var h = "<div class='fc'><small>Còn " + q.length + " thẻ</small><div class='en' style='font-size:34px;color:var(--red);margin:10px 0'>" + esc(c.front) + "</div><button class='btn sm ghost' id='sd'>🔊 Nghe</button> <button class='btn sm ghost' id='sl'>🐢</button>";
         if (!revealed) h += "<p class='sub'>Nhớ cách đọc và nghĩa rồi bấm xem đáp án.</p><button class='btn' id='rev'>Xem đáp án</button>";
-        else { h += "<div class='ipa' style='font-size:17px'>" + esc(c.ipa || "") + "</div><div class='vi' style='font-size:16px'>" + esc(c.vi) + "</div>" + (c.boi ? "<div class='boi'>Ghép âm: " + esc(c.boi) + "</div>" : "") + "<div class='dbtn' style='justify-content:center'><button class='btn' id='yes'>Đã nhớ</button><button class='btn ghost' id='no'>Chưa nhớ</button></div>"; }
+        else { h += "<div class='ipa' style='font-size:17px'>" + esc(c.ipa || "") + "</div><div class='vi' style='font-size:16px'>" + esc(c.vi) + "</div>" + "<div class='dbtn' style='justify-content:center'><button class='btn' id='yes'>Đã nhớ</button><button class='btn ghost' id='no'>Chưa nhớ</button></div>"; }
         body.innerHTML = h + "</div>";
         $("#sd").onclick = function () { say(c.say || c.front); }; $("#sl").onclick = function () { say(c.say || c.front, true); };
         if (!revealed) $("#rev").onclick = function () { revealed = true; draw(); }; else { $("#yes").onclick = function () { grade(true); }; $("#no").onclick = function () { grade(false); }; }
