@@ -4,26 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#faf6ee">
-<title>Học tiếng Trung từng bước</title>
-<meta name="description" content="Web học tiếng Trung cơ bản cho người mới: phát âm có nghe, cách viết chữ Hán, giao tiếp đơn giản, ôn tập nhẹ nhàng.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23c8281e'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' fill='white'%3E汉%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css?v=5">
+<title>Học ngoại ngữ từng bước</title>
+<meta name="description" content="Học tiếng Trung và tiếng Anh từng bước: nghe, nói, đọc, viết và tra từ điển.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23c8281e'/%3E%3Ctext x='50' y='70' font-size='56' text-anchor='middle' fill='white'%3E学%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#faf6ee;--card:#fff;--ink:#2b2b2b;--mute:#6b6b6b;--red:#c8281e;--blue:#1f5fa8;--line:#e8dfcf}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;line-height:1.55;font-size:16px;min-height:100vh}
+main{max-width:620px;margin:0 auto;padding:36px 16px 40px}
+h1{font-size:26px;margin:0 0 6px;text-align:center}
+.sub{color:var(--mute);text-align:center;margin:0 0 26px}
+.pick{display:flex;flex-direction:column;gap:14px}
+.lang{display:flex;align-items:center;gap:16px;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:20px;text-decoration:none;color:var(--ink);transition:transform .1s}
+.lang:active{transform:scale(.98)}
+.lang .big{font-size:44px;line-height:1;font-weight:700;min-width:84px;text-align:center}
+.lang.zh{border-color:#ecc5c0}.lang.zh .big{color:var(--red);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.lang.en{border-color:#bcd2ea}.lang.en .big{color:var(--blue)}
+.lang b{font-size:20px;display:block}
+.lang small{color:var(--mute);display:block}
+.lang .prog{margin-top:8px;font-size:13px;color:var(--mute)}
+.bar{height:8px;background:#eadfca;border-radius:999px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;border-radius:999px}
+.zh .bar i{background:var(--red)}.en .bar i{background:var(--blue)}
+.last{font-size:12px;background:#fff3d6;border:1px solid #ecd08a;border-radius:999px;padding:2px 10px;display:inline-block;margin-top:6px}
+footer{margin-top:30px;text-align:center;font-size:12px;color:var(--mute)}
+</style>
 </head>
 <body>
-<header class="top"><div class="in"><a class="logo" href="#/">汉语 <small>Học tiếng Trung từng bước</small></a><a class="gear" href="#/cd" aria-label="Cài đặt">⚙️</a></div></header>
-<main id="view"><p>Đang tải...</p></main>
-<nav id="tabs"><div class="in">
-<a href="#/" data-t="home"><span>🏠</span>Hôm nay</a>
-<a href="#/pa" data-t="pa"><span>🔊</span>Phát âm</a>
-<a href="#/vi" data-t="vi"><span>✍️</span>Viết chữ</a>
-<a href="#/gt" data-t="gt"><span>💬</span>Giao tiếp</a>
-<a href="#/tu" data-t="tu"><span>🔎</span>Tra từ</a>
-<a href="#/on" data-t="on"><span>🔁</span>Ôn tập</a>
-</div></nav>
-<div id="toast" role="status"></div>
-<noscript><p style="padding:16px">Trang này cần bật JavaScript để hoạt động.</p></noscript>
-<script src="vendor/hanzi-writer.min.js"></script>
-<script src="js/data.js?v=5"></script>
-<script src="js/app.js?v=5"></script>
+<main>
+<h1>Học ngoại ngữ từng bước 🌱</h1>
+<p class="sub">Chọn ngôn ngữ muốn học hôm nay</p>
+<div class="pick">
+<a class="lang zh" href="zh/" data-l="zh"><span class="big">汉语</span><span><b>Tiếng Trung</b><small>Phát âm, viết chữ Hán, giao tiếp, tra từ</small><span class="prog" id="pz"></span></span></a>
+<a class="lang en" href="en/" data-l="en"><span class="big">Aa</span><span><b>Tiếng Anh</b><small>Nghe, nói, đọc, viết và tra từ điển</small><span class="prog" id="pe"></span></span></a>
+</div>
+<footer>Tiến độ lưu trên máy của bạn, không gửi đi đâu.</footer>
+</main>
+<script>
+(function(){
+  /* giữ link cũ của web tiếng Trung: #/pa, #/step/... chuyển sang /zh/ */
+  var h=location.hash;
+  if(h && !/^#\/?$/.test(h)){ location.replace("zh/"+h); return; }
+  function get(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } }
+  function show(id,s,total,lbl){
+    var el=document.getElementById(id); if(!s||!s.steps) return;
+    var n=Object.keys(s.steps).length;
+    el.innerHTML=n?("Đã học "+n+(total?"/"+total:"")+" bài nhỏ<div class='bar'><i style='width:"+(total?Math.min(100,Math.round(n*100/total)):30)+"%'></i></div>"):"";
+  }
+  show("pz",get("htt.v1"),0);
+  show("pe",get("hte.v1"),0);
+  var last=null; try{ last=localStorage.getItem("hoc.lastLang"); }catch(e){}
+  if(last){ var a=document.querySelector(".lang[data-l="+last+"]"); if(a){ var s=document.createElement("span"); s.className="last"; s.textContent="Lần trước bạn học ở đây"; a.querySelector("span:last-child").appendChild(s); } }
+  document.querySelectorAll(".lang").forEach(function(a){ a.addEventListener("click",function(){ try{ localStorage.setItem("hoc.lastLang",a.getAttribute("data-l")); }catch(e){} }); });
+})();
+</script>
 </body>
 </html>
