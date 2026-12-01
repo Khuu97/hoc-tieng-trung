@@ -2,7 +2,8 @@
 window.CONTENT = {
  "title": "Unit 2 – Keith Haring",
  "lessons": {
-  "2": "Unit 2 – Keith Haring"
+  "2": "Unit 2 – Keith Haring",
+  "3": "Unit 3 – Collections (Antiques Roadshow)"
  },
  "tracks": {
   "do": {
@@ -3163,6 +3164,2346 @@ window.CONTENT = {
     }
    ],
    "unit": 2
+  },
+  {
+   "id": "do12",
+   "track": "do",
+   "bai": 4,
+   "title": "Quy tắc đọc năm, ngày, thập niên",
+   "minutes": 7,
+   "summary": "Năm 1000–1999 đọc hai cặp số, 2000–2009 đọc đầy đủ, từ 2010 hai cách; thập niên thêm s.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Ba quy tắc ở slide: <b>1000–1999</b> đọc thành <b>hai cặp số</b>; <b>2000–2009</b> đọc như <b>số đầy đủ</b>; <b>từ 2010</b> đọc được <b>hai cách</b>. <b>Thập niên</b> đọc có âm s ở cuối."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dạng",
+      "Cách đọc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "1000–1999",
+       "hai cặp số",
+       "1991 → nineteen ninety-one · 1066 → ten sixty-six"
+      ],
+      [
+       "2000–2009",
+       "số đầy đủ",
+       "2000 → two thousand · 2008 → two thousand eight"
+      ],
+      [
+       "Từ 2010",
+       "đầy đủ hoặc hai cặp",
+       "2010 → two thousand ten / twenty ten · 2023 → two thousand twenty-three / twenty twenty-three"
+      ],
+      [
+       "Ngày",
+       "tháng + số thứ tự + năm",
+       "November 2nd, 2018 → November second, twenty eighteen"
+      ],
+      [
+       "Thập niên",
+       "the + số + s",
+       "the 1980s → the nineteen eighties · the 2000s → the two thousands"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Nghe và đọc theo",
+     "items": [
+      {
+       "en": "nineteen ninety-one",
+       "ipa": "/ˌnaɪnˈtiːn ˈnaɪn.t̬i ˈwʌn/",
+       "vi": "Năm 1991 (19 | 91)"
+      },
+      {
+       "en": "ten sixty-six",
+       "ipa": "/ˌten ˈsɪk.sti ˈsɪks/",
+       "vi": "Năm 1066 (10 | 66)"
+      },
+      {
+       "en": "two thousand eight",
+       "ipa": "/ˌtuː ˈθaʊ.zənd ˈeɪt/",
+       "vi": "Năm 2008"
+      },
+      {
+       "en": "twenty twenty-three",
+       "ipa": "/ˌtwen.t̬i ˌtwen.t̬i ˈθriː/",
+       "vi": "Năm 2023 (cách đọc hai cặp số)"
+      },
+      {
+       "en": "two thousand twenty-three",
+       "ipa": "/ˌtuː ˈθaʊ.zənd ˌtwen.t̬i ˈθriː/",
+       "vi": "Năm 2023 (cách đọc đầy đủ)"
+      },
+      {
+       "en": "November second, twenty eighteen",
+       "ipa": "/noʊˈvem.bɚ ˈsek.ənd | ˌtwen.t̬i eɪˈtiːn/",
+       "vi": "Ngày 2 tháng 11 năm 2018"
+      },
+      {
+       "en": "the nineteen eighties",
+       "ipa": "/ðə ˌnaɪnˈtiːn ˈeɪ.t̬iz/",
+       "vi": "Thập niên 1980"
+      },
+      {
+       "en": "the two thousands",
+       "ipa": "/ðə ˌtuː ˈθaʊ.zəndz/",
+       "vi": "Những năm 2000"
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Mẹo: <b>-teen</b> nhấn cuối (nineTEEN, fifTEEN), <b>-ty</b> nhấn đầu (NINEty, FIFty). Viết <b>1980s</b>, không viết 1980's."
+    }
+   ],
+   "unit": 2
+  },
+  {
+   "id": "do13",
+   "track": "do",
+   "bai": 3,
+   "title": "Câu đố khởi động (Puzzle game)",
+   "minutes": 8,
+   "summary": "Năm câu đố mở bài: envelope, oxygen, secret, short, snake.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Trò chơi ghép hình ở đầu buổi. Mỗi câu đố có một đáp án; bấm <b>Xem đáp án</b> sau khi tự đoán."
+    },
+    {
+     "t": "qa",
+     "title": "Puzzle game",
+     "items": [
+      {
+       "q": "What starts with \"e\" and ends with \"e\" but only contains one letter?",
+       "qipa": "/wʌt stɑːrts wɪð ˈiː ənd endz wɪð ˈiː bʌt ˈoʊn.li kənˈteɪnz wʌn ˈlet̬.ɚ/",
+       "qvi": "Cái gì bắt đầu và kết thúc bằng \"e\" nhưng chỉ chứa một \"letter\"?",
+       "a": "An envelope.",
+       "aipa": "/æn ˈen.və.loʊp/",
+       "avi": "Một cái phong bì.",
+       "why": "Chơi chữ: envelope bắt đầu và kết thúc bằng e, và chỉ chứa một lá thư (letter vừa là chữ cái vừa là lá thư)."
+      },
+      {
+       "q": "In Milan's Vertical Forest, what do the plants produce that helps people breathe?",
+       "qipa": "/ɪn mɪˈlænz ˈvɝː.t̬ɪ.kəl ˈfɔːr.ɪst | wʌt duː ðə plænts prəˈduːs ðæt helps ˈpiː.pəl briːð/",
+       "qvi": "Ở Rừng thẳng đứng Milan, cây tạo ra thứ gì giúp con người thở?",
+       "a": "They produce oxygen.",
+       "aipa": "/ðeɪ prəˈduːs ˈɑːk.sɪ.dʒən/",
+       "avi": "Chúng tạo ra khí oxy.",
+       "why": "Cây quang hợp: hấp thụ carbon dioxide và thải ra oxygen. (Kiến thức chung, bài Vertical Forest không nằm trong tài liệu.)"
+      },
+      {
+       "q": "If I have it, I don't share it. If I share it, I don't have it. What is it?",
+       "qipa": "/ɪf aɪ hæv ɪt | aɪ doʊnt ʃer ɪt | ɪf aɪ ʃer ɪt | aɪ doʊnt hæv ɪt | wʌt ɪz ɪt/",
+       "qvi": "Nếu tôi có nó thì tôi không chia sẻ nó. Nếu tôi chia sẻ nó thì tôi không có nó. Nó là gì?",
+       "a": "A secret.",
+       "aipa": "/ə ˈsiː.krət/",
+       "avi": "Một bí mật.",
+       "why": "Bí mật đã kể cho người khác thì không còn là bí mật nữa."
+      },
+      {
+       "q": "Which five-letter word becomes shorter when you add two letters to it?",
+       "qipa": "/wɪtʃ ˈfaɪv ˌlet̬.ɚ wɝːd bɪˈkʌmz ˈʃɔːr.t̬ɚ wen juː æd tuː ˈlet̬.ɚz tə ɪt/",
+       "qvi": "Từ năm chữ cái nào trở nên ngắn hơn khi thêm hai chữ cái?",
+       "a": "Short. Short plus er is shorter.",
+       "aipa": "/ʃɔːrt | ʃɔːrt plʌs ɝː ɪz ˈʃɔːr.t̬ɚ/",
+       "avi": "Từ short. Thêm er thành shorter (ngắn hơn).",
+       "why": "Chơi chữ: shorter có nghĩa là ngắn hơn nhưng dài hơn về số chữ cái."
+      },
+      {
+       "q": "In Haring's Stop AIDS, which animal represents AIDS?",
+       "qipa": "/ɪn ˈher.ɪŋz stɑːp eɪdz | wɪtʃ ˈæn.ə.məl ˌrep.rɪˈzents eɪdz/",
+       "qvi": "Trong tranh Stop AIDS của Haring, con vật nào tượng trưng cho AIDS?",
+       "a": "The snake represents AIDS.",
+       "aipa": "/ðə sneɪk ˌrep.rɪˈzents eɪdz/",
+       "avi": "Con rắn tượng trưng cho AIDS.",
+       "why": "Reading 2 (Unit 2): the snake is a symbol of AIDS; the scissors are people working together to stop AIDS."
+      }
+     ]
+    }
+   ],
+   "unit": 2
+  },
+  {
+   "id": "do14",
+   "track": "do",
+   "bai": 1,
+   "title": "Mục tiêu bài học Unit 3",
+   "minutes": 4,
+   "summary": "Năm mục tiêu và nội dung của Unit 3.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Unit 3 học ba phần: <b>Vocabulary</b> (từ vựng), <b>Reading comprehension</b> (đọc hiểu), <b>Identify suggestions in a reading</b> (nhận biết lời gợi ý). Có <b>5 mục tiêu</b>."
+    },
+    {
+     "t": "lines",
+     "title": "5 mục tiêu",
+     "items": [
+      {
+       "en": "Use vocabulary related to possessions, collections, and value.",
+       "ipa": "/juːz voʊˈkæb.jə.ler.i rɪˈleɪ.t̬ɪd tə pəˈzeʃ.ənz | kəˈlek.ʃənz | ənd ˈvæl.juː/",
+       "vi": "Dùng từ vựng về đồ sở hữu, bộ sưu tập và giá trị."
+      },
+      {
+       "en": "Identify main ideas and supporting details.",
+       "ipa": "/aɪˈden.t̬ə.faɪ meɪn aɪˈdiː.əz ənd səˈpɔːr.t̬ɪŋ dɪˈteɪlz/",
+       "vi": "Xác định ý chính và các chi tiết bổ trợ."
+      },
+      {
+       "en": "Infer likely outcomes using evidence from a text.",
+       "ipa": "/ɪnˈfɝː ˈlaɪk.li ˈaʊt.kʌmz ˈjuː.zɪŋ ˈev.ə.dəns frəm ə tekst/",
+       "vi": "Suy ra kết quả có thể xảy ra dựa vào bằng chứng trong bài."
+      },
+      {
+       "en": "Identify suggestions and explain their purposes.",
+       "ipa": "/aɪˈden.t̬ə.faɪ səɡˈdʒes.tʃənz ənd ɪkˈspleɪn ðer ˈpɝː.pə.səz/",
+       "vi": "Nhận biết lời gợi ý và giải thích mục đích của chúng."
+      },
+      {
+       "en": "Organise notes using topics, main ideas, and details.",
+       "ipa": "/ˈɔːr.ɡə.naɪz noʊts ˈjuː.zɪŋ ˈtɑː.pɪks | meɪn aɪˈdiː.əz | ənd dɪˈteɪlz/",
+       "vi": "Sắp xếp ghi chú theo chủ đề, ý chính và chi tiết."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "<b>Organise</b> là cách viết kiểu Anh; kiểu Mỹ là <b>organize</b>. Slide dùng kiểu Anh (cũng như <b>favourite</b>, <b>programme</b>)."
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "do15",
+   "track": "do",
+   "bai": 1,
+   "title": "Từ vựng Antiques Roadshow (1)",
+   "minutes": 6,
+   "summary": "guest, collect, collection, jewelry, antique, painting.",
+   "blocks": [
+    {
+     "t": "vocab",
+     "title": "Antiques Roadshow: từ vựng",
+     "items": [
+      {
+       "w": "guest",
+       "pos": "n",
+       "ipa": "/ɡest/",
+       "vi": "Khách (người được mời, người đến chương trình).",
+       "ex": "The guests on the show are real people."
+      },
+      {
+       "w": "collect",
+       "pos": "v",
+       "ipa": "/kəˈlekt/",
+       "vi": "Sưu tầm, thu thập. Dùng cho động từ (hành động)."
+      },
+      {
+       "w": "collection",
+       "pos": "n",
+       "ipa": "/kəˈlek.ʃən/",
+       "vi": "Bộ sưu tập. Collect (v) → collection (n); đuôi -tion đọc /ʃən/."
+      },
+      {
+       "w": "jewelry",
+       "pos": "n",
+       "ipa": "/ˈdʒuː.əl.ri/",
+       "vi": "Đồ trang sức. Không đếm được, không thêm s. Kiểu Anh: jewellery."
+      },
+      {
+       "w": "antique",
+       "pos": "n / adj",
+       "ipa": "/ænˈtiːk/",
+       "vi": "Đồ cổ (n); cổ, cổ điển (adj). Ví dụ: an antique toy.",
+       "ex": "An antique toy in perfect condition will be valuable in the future."
+      },
+      {
+       "w": "painting",
+       "pos": "n",
+       "ipa": "/ˈpeɪn.t̬ɪŋ/ · động từ paint /peɪnt/",
+       "vi": "Bức tranh vẽ bằng màu.",
+       "ex": "Veronica had an old painting."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Mẹo: <b>collect</b> nhấn âm 2 (kơ-LEKT), <b>antique</b> nhấn âm 2 (en-TIK)."
+    }
+   ],
+   "unit": 3,
+   "cards": [
+    {
+     "id": "c_guest",
+     "front": "guest",
+     "ipa": "/ɡest/",
+     "vi": "Khách"
+    },
+    {
+     "id": "c_collect",
+     "front": "collect",
+     "ipa": "/kəˈlekt/",
+     "vi": "Sưu tầm"
+    },
+    {
+     "id": "c_collection",
+     "front": "collection",
+     "ipa": "/kəˈlek.ʃən/",
+     "vi": "Bộ sưu tập"
+    },
+    {
+     "id": "c_jewelry",
+     "front": "jewelry",
+     "ipa": "/ˈdʒuː.əl.ri/",
+     "vi": "Đồ trang sức"
+    },
+    {
+     "id": "c_antique",
+     "front": "antique",
+     "ipa": "/ænˈtiːk/",
+     "vi": "Đồ cổ; cổ"
+    },
+    {
+     "id": "c_painting",
+     "front": "painting",
+     "ipa": "/ˈpeɪn.t̬ɪŋ/",
+     "vi": "Bức tranh"
+    }
+   ]
+  },
+  {
+   "id": "do16",
+   "track": "do",
+   "bai": 1,
+   "title": "Từ vựng Antiques Roadshow (2)",
+   "minutes": 6,
+   "summary": "item, worth, expert, sentimental, condition, mint condition.",
+   "blocks": [
+    {
+     "t": "vocab",
+     "title": "Giá trị và tình trạng",
+     "items": [
+      {
+       "w": "item",
+       "pos": "n",
+       "ipa": "/ˈaɪ.t̬əm/",
+       "vi": "Món đồ, vật (an object, a thing).",
+       "ex": "The guests tell the experts about their items."
+      },
+      {
+       "w": "worth",
+       "pos": "adj",
+       "ipa": "/wɝːθ/",
+       "vi": "Đáng giá (to be worth sth: có giá trị bao nhiêu tiền). Sau worth là số tiền.",
+       "ex": "Our car is worth £200,000."
+      },
+      {
+       "w": "expert",
+       "pos": "n",
+       "ipa": "/ˈek.spɝːt/",
+       "vi": "Chuyên gia.",
+       "ex": "The expert looked at Veronica's picture carefully."
+      },
+      {
+       "w": "sentimental",
+       "pos": "adj",
+       "ipa": "/ˌsen.t̬əˈmen.t̬əl/",
+       "vi": "Mang giá trị tình cảm, kỷ niệm (không đo bằng tiền).",
+       "ex": "The ring has sentimental value."
+      },
+      {
+       "w": "condition",
+       "pos": "n",
+       "ipa": "/kənˈdɪʃ.ən/",
+       "vi": "Tình trạng của đồ vật.",
+       "ex": "The boots are in good condition."
+      },
+      {
+       "w": "mint condition",
+       "pos": "phr",
+       "ipa": "/mɪnt kənˈdɪʃ.ən/",
+       "vi": "Tình trạng như mới, hoàn hảo (perfect condition)."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "<b>Sentimental value</b> = giá trị tình cảm; <b>valuable</b> = đáng giá nhiều tiền. Veronica: tranh đáng $125,000 nhưng cô quan tâm đến <b>sentimental value</b>."
+    }
+   ],
+   "unit": 3,
+   "cards": [
+    {
+     "id": "c_item",
+     "front": "item",
+     "ipa": "/ˈaɪ.t̬əm/",
+     "vi": "Món đồ"
+    },
+    {
+     "id": "c_worth",
+     "front": "worth",
+     "ipa": "/wɝːθ/",
+     "vi": "Đáng giá"
+    },
+    {
+     "id": "c_expert",
+     "front": "expert",
+     "ipa": "/ˈek.spɝːt/",
+     "vi": "Chuyên gia"
+    },
+    {
+     "id": "c_sentimental",
+     "front": "sentimental",
+     "ipa": "/ˌsen.t̬əˈmen.t̬əl/",
+     "vi": "Mang giá trị tình cảm"
+    },
+    {
+     "id": "c_condition",
+     "front": "condition",
+     "ipa": "/kənˈdɪʃ.ən/",
+     "vi": "Tình trạng"
+    },
+    {
+     "id": "c_mint_condition",
+     "front": "mint condition",
+     "ipa": "/mɪnt kənˈdɪʃ.ən/",
+     "vi": "Tình trạng như mới"
+    }
+   ]
+  },
+  {
+   "id": "do17",
+   "track": "do",
+   "bai": 1,
+   "title": "Từ vựng Antiques Roadshow (3) và họ từ",
+   "minutes": 7,
+   "summary": "valuable, value, possession, similar, rare; từ loại của từng từ.",
+   "blocks": [
+    {
+     "t": "vocab",
+     "title": "Giá trị, sở hữu, so sánh",
+     "items": [
+      {
+       "w": "valuable",
+       "pos": "adj",
+       "ipa": "/ˈvæl.jə.bəl/",
+       "vi": "Có giá trị, đáng giá nhiều tiền (worth a lot of money)."
+      },
+      {
+       "w": "value",
+       "pos": "v / n",
+       "ipa": "/ˈvæl.juː/",
+       "vi": "Định giá (v), giá trị (n). Cấu trúc: value sth at + số tiền.",
+       "ex": "He valued the painting at $2,000."
+      },
+      {
+       "w": "possession",
+       "pos": "n",
+       "ipa": "/pəˈzeʃ.ən/",
+       "vi": "Đồ sở hữu, tài sản. Động từ: possess /pəˈzes/ = có, sở hữu."
+      },
+      {
+       "w": "be interested in",
+       "pos": "phr",
+       "ipa": "/bi ˈɪn.trə.stɪd ɪn/",
+       "vi": "Quan tâm, thích thú với (enjoy sth). Sau in là danh từ hoặc V-ing."
+      },
+      {
+       "w": "similar",
+       "pos": "adj",
+       "ipa": "/ˈsɪm.ə.lɚ/",
+       "vi": "Giống, tương tự (almost the same).",
+       "ex": "A similar toy in bad condition will not be as valuable."
+      },
+      {
+       "w": "rare",
+       "pos": "adj",
+       "ipa": "/rer/",
+       "vi": "Hiếm, không thường thấy (not frequent; very unusual).",
+       "ex": "Rare things are more valuable than common things."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Động từ",
+      "Danh từ",
+      "Tính từ"
+     ],
+     "rows": [
+      [
+       "collect",
+       "collection",
+       "—"
+      ],
+      [
+       "value",
+       "value",
+       "valuable"
+      ],
+      [
+       "possess",
+       "possession",
+       "—"
+      ],
+      [
+       "paint",
+       "painting",
+       "—"
+      ],
+      [
+       "—",
+       "antique",
+       "antique"
+      ]
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "<b>Value</b> có hai nghĩa: <i>He valued the painting at $2,000</i> (định giá) và <i>The ring has sentimental value</i> (giá trị)."
+    }
+   ],
+   "unit": 3,
+   "cards": [
+    {
+     "id": "c_valuable",
+     "front": "valuable",
+     "ipa": "/ˈvæl.jə.bəl/",
+     "vi": "Có giá trị"
+    },
+    {
+     "id": "c_value",
+     "front": "value",
+     "ipa": "/ˈvæl.juː/",
+     "vi": "Định giá; giá trị"
+    },
+    {
+     "id": "c_possession",
+     "front": "possession",
+     "ipa": "/pəˈzeʃ.ən/",
+     "vi": "Đồ sở hữu"
+    },
+    {
+     "id": "c_similar",
+     "front": "similar",
+     "ipa": "/ˈsɪm.ə.lɚ/",
+     "vi": "Giống, tương tự"
+    },
+    {
+     "id": "c_rare",
+     "front": "rare",
+     "ipa": "/rer/",
+     "vi": "Hiếm"
+    },
+    {
+     "id": "c_be_interested_in",
+     "front": "be interested in",
+     "ipa": "/bi ˈɪn.trə.stɪd ɪn/",
+     "vi": "Quan tâm đến"
+    }
+   ]
+  },
+  {
+   "id": "do18",
+   "track": "do",
+   "bai": 2,
+   "title": "Reading 1: My Secret (bài đọc)",
+   "minutes": 9,
+   "summary": "Bài báo của Dan Stone: nhà báo thể thao có một bí mật; chọn ý chính của bài.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<b>My Secret</b> (Dan Stone) là bài báo ngắn. Dan là nhà báo thể thao nhưng có <b>một bí mật</b>. Đọc cả bài, bấm câu để nghe, rồi chọn ý chính."
+    },
+    {
+     "t": "reading",
+     "title": "My Secret – by Dan Stone",
+     "sents": [
+      {
+       "en": "I am a sports writer, and I love my job because I love sports.",
+       "vi": "Tôi là một nhà báo thể thao, và tôi yêu công việc vì tôi yêu thể thao."
+      },
+      {
+       "en": "But I have a little secret.",
+       "vi": "Nhưng tôi có một bí mật nhỏ."
+      },
+      {
+       "en": "Every Monday night I watch my favorite TV show.",
+       "vi": "Mỗi tối thứ Hai, tôi xem chương trình TV yêu thích của mình."
+      },
+      {
+       "en": "If the telephone rings, I don't answer it.",
+       "vi": "Nếu điện thoại reo, tôi không nghe máy."
+      },
+      {
+       "en": "I tell my friends that I am watching Monday Night Football, but that isn't true.",
+       "vi": "Tôi nói với bạn bè rằng tôi đang xem Monday Night Football, nhưng điều đó không đúng."
+      },
+      {
+       "en": "Sometimes my favorite show is more exciting than Monday Night Football.",
+       "vi": "Đôi khi chương trình yêu thích của tôi hấp dẫn hơn Monday Night Football."
+      },
+      {
+       "en": "Here is my secret: On Monday nights I watch Antiques Roadshow.",
+       "vi": "Đây là bí mật của tôi: tối thứ Hai tôi xem Antiques Roadshow."
+      },
+      {
+       "en": "It is a show about antiques and collections.",
+       "vi": "Đó là chương trình về đồ cổ và bộ sưu tập."
+      },
+      {
+       "en": "Fourteen million people watch it every week.",
+       "vi": "Mười bốn triệu người xem nó mỗi tuần."
+      },
+      {
+       "en": "The show is simple.",
+       "vi": "Chương trình rất đơn giản."
+      },
+      {
+       "en": "The guests on the show are real people.",
+       "vi": "Khách trong chương trình là người thật."
+      },
+      {
+       "en": "The guests bring in old art, furniture, books, toys, and more.",
+       "vi": "Khách mang đến tranh cũ, đồ nội thất, sách, đồ chơi và nhiều thứ khác."
+      },
+      {
+       "en": "First, the guests tell the experts about their items.",
+       "vi": "Đầu tiên, khách kể cho chuyên gia nghe về món đồ của họ."
+      },
+      {
+       "en": "Then the experts talk about the items.",
+       "vi": "Sau đó chuyên gia nói về các món đồ."
+      },
+      {
+       "en": "Finally, the experts say how much the items are worth.",
+       "vi": "Cuối cùng, chuyên gia cho biết các món đồ đáng giá bao nhiêu."
+      },
+      {
+       "en": "You get a lot of information.",
+       "vi": "Bạn nhận được rất nhiều thông tin."
+      },
+      {
+       "en": "One woman, Veronica, had an old painting.",
+       "vi": "Một người phụ nữ tên Veronica có một bức tranh cũ."
+      },
+      {
+       "en": "Veronica's grandmother got the picture for free in 1925.",
+       "vi": "Bà của Veronica nhận bức tranh miễn phí vào năm 1925."
+      },
+      {
+       "en": "The expert looked at Veronica's picture carefully and said, \"Thomas Cole is the artist. Cole painted this around 1835. Your painting is worth about $125,000.\"",
+       "vi": "Chuyên gia xem kỹ bức tranh của Veronica và nói: \"Họa sĩ là Thomas Cole. Cole vẽ bức này khoảng năm 1835. Bức tranh của cô đáng giá khoảng 125.000 đô la.\""
+      },
+      {
+       "en": "Veronica was very surprised.",
+       "vi": "Veronica rất ngạc nhiên."
+      },
+      {
+       "en": "She told the expert, \"Wow! That's a lot of money! But I don't care about the money. The painting has a lot of sentimental value.\"",
+       "vi": "Cô nói với chuyên gia: \"Ồ! Nhiều tiền quá! Nhưng tôi không quan tâm đến tiền. Bức tranh có giá trị tình cảm rất lớn.\""
+      },
+      {
+       "en": "I want Antiques Roadshow to visit my city.",
+       "vi": "Tôi muốn Antiques Roadshow đến thành phố của tôi."
+      },
+      {
+       "en": "I can't wait!",
+       "vi": "Tôi không thể chờ được!"
+      },
+      {
+       "en": "I have a baseball signed by Babe Ruth and Jackie Robinson in the 1940s.",
+       "vi": "Tôi có một quả bóng chày có chữ ký của Babe Ruth và Jackie Robinson từ thập niên 1940."
+      },
+      {
+       "en": "It's in perfect condition.",
+       "vi": "Nó còn trong tình trạng hoàn hảo."
+      },
+      {
+       "en": "I also have a baseball card collection.",
+       "vi": "Tôi cũng có một bộ sưu tập thẻ bóng chày."
+      },
+      {
+       "en": "I keep it in a box under my bed.",
+       "vi": "Tôi cất nó trong một cái hộp dưới giường."
+      },
+      {
+       "en": "The ball and the cards have sentimental value.",
+       "vi": "Quả bóng và các thẻ có giá trị tình cảm."
+      },
+      {
+       "en": "My father gave them to me.",
+       "vi": "Bố tôi tặng chúng cho tôi."
+      },
+      {
+       "en": "But I don't really like to play or watch baseball.",
+       "vi": "Nhưng tôi không thật sự thích chơi hay xem bóng chày."
+      },
+      {
+       "en": "Maybe they're worth a lot of money!",
+       "vi": "Biết đâu chúng đáng giá rất nhiều tiền!"
+      },
+      {
+       "en": "And you?",
+       "vi": "Còn bạn thì sao?"
+      },
+      {
+       "en": "Are you ready?",
+       "vi": "Bạn đã sẵn sàng chưa?"
+      },
+      {
+       "en": "Look carefully around your home!",
+       "vi": "Hãy nhìn kỹ quanh nhà bạn!"
+      },
+      {
+       "en": "You might have something very valuable.",
+       "vi": "Bạn có thể có thứ rất giá trị."
+      }
+     ]
+    },
+    {
+     "t": "quiz",
+     "title": "Read the whole text silently. What is the text mainly about?",
+     "items": [
+      {
+       "q": "What is the text mainly about?",
+       "opts": [
+        "A sports writer describes his favourite programme and the possessions he values.",
+        "A sports writer explains his training routine and his success in baseball.",
+        "An antiques expert describes his repair methods and his work with museums.",
+        "An art collector explains his selling methods and his profits from paintings."
+       ],
+       "ans": 0,
+       "why": "A: Dan là nhà báo thể thao, kể chương trình yêu thích (Antiques Roadshow) và đồ anh trân trọng (bóng chày, thẻ). B: không nói lịch tập hay thành công bóng chày. C: Dan không phải chuyên gia đồ cổ. D: Dan không bán tranh. (Đáp án A suy từ nội dung bài; thầy đối chiếu đáp án của sách.)"
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "do19",
+   "track": "do",
+   "bai": 2,
+   "title": "Reading 1: hỏi đáp về Dan (đoạn 1–3)",
+   "minutes": 7,
+   "summary": "Dan yêu gì ở công việc, bạn bè nghĩ anh xem gì, so sánh hai chương trình, 14 triệu người xem.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Mỗi câu hỏi có <b>chữ khóa</b> để tìm trong bài. Tự trả lời trước, rồi bấm <b>Xem đáp án</b>."
+    },
+    {
+     "t": "qa",
+     "title": "Paragraphs 1–3",
+     "items": [
+      {
+       "q": "What does Dan do?",
+       "qipa": "/wʌt dʌz dæn duː/",
+       "qvi": "Dan làm nghề gì?",
+       "a": "He is a sports writer.",
+       "aipa": "/hi ɪz ə spɔːrts ˈraɪ.t̬ɚ/",
+       "avi": "Anh ấy là nhà báo thể thao.",
+       "why": "Bài: \"I am a sports writer.\""
+      },
+      {
+       "q": "What does Dan love about his job?",
+       "qipa": "/wʌt dʌz dæn lʌv əˈbaʊt hɪz dʒɑːb/",
+       "qvi": "Dan yêu điều gì ở công việc?",
+       "a": "He loves sports.",
+       "aipa": "/hi lʌvz spɔːrts/",
+       "avi": "Anh ấy yêu thể thao.",
+       "why": "Bài: \"I love my job because I love sports.\""
+      },
+      {
+       "q": "What do his friends think he watches?",
+       "qipa": "/wʌt duː hɪz frendz θɪŋk hi ˈwɑː.tʃɪz/",
+       "qvi": "Bạn bè anh nghĩ anh xem gì?",
+       "a": "They think he watches Monday Night Football.",
+       "aipa": "/ðeɪ θɪŋk hi ˈwɑː.tʃɪz ˈmʌn.deɪ naɪt ˈfʊt.bɑːl/",
+       "avi": "Họ nghĩ anh xem Monday Night Football.",
+       "why": "Bài: \"I tell my friends that I am watching Monday Night Football, but that isn't true.\""
+      },
+      {
+       "q": "How does he compare the two programmes?",
+       "qipa": "/haʊ dʌz hi kəmˈper ðə tuː ˈproʊ.ɡræmz/",
+       "qvi": "Anh so sánh hai chương trình như thế nào?",
+       "a": "He says his favourite show is sometimes more exciting than Monday Night Football.",
+       "aipa": "/hi sez hɪz ˈfeɪ.vər.ɪt ʃoʊ ɪz ˈsʌm.taɪmz mɔːr ɪkˈsaɪ.t̬ɪŋ ðæn ˈmʌn.deɪ naɪt ˈfʊt.bɑːl/",
+       "avi": "Anh nói chương trình yêu thích đôi khi hấp dẫn hơn Monday Night Football.",
+       "why": "Bài: \"Sometimes my favorite show is more exciting than Monday Night Football.\""
+      },
+      {
+       "q": "How many people watch the show each week?",
+       "qipa": "/haʊ ˈmen.i ˈpiː.pəl wɑːtʃ ðə ʃoʊ iːtʃ wiːk/",
+       "qvi": "Mỗi tuần có bao nhiêu người xem chương trình?",
+       "a": "Fourteen million people watch it every week.",
+       "aipa": "/ˌfɔːrˈtiːn ˈmɪl.jən ˈpiː.pəl wɑːtʃ ɪt ˈev.ri wiːk/",
+       "avi": "14 triệu người xem mỗi tuần.",
+       "why": "Bài: \"Fourteen million people watch it every week.\""
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Bài <b>không nói lý do</b> Dan nói dối bạn bè. Nếu cô hỏi \"vì sao\", đó là câu <b>suy luận</b> (dựa vào việc anh giấu và không nghe điện thoại), không phải thông tin có sẵn."
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "do20",
+   "track": "do",
+   "bai": 2,
+   "title": "Reading 1: chương trình, bức tranh, bộ sưu tập (đoạn 4–6)",
+   "minutes": 9,
+   "summary": "Chương trình hoạt động ra sao, bức tranh của Veronica, bộ sưu tập của Dan, lời khuyên cho người đọc.",
+   "blocks": [
+    {
+     "t": "qa",
+     "title": "How the programme works",
+     "items": [
+      {
+       "q": "How does the programme work?",
+       "qipa": "/haʊ dʌz ðə ˈproʊ.ɡræm wɝːk/",
+       "qvi": "Chương trình hoạt động như thế nào?",
+       "a": "First, the guests tell the experts about their items. Then the experts talk about the items. Finally, the experts say how much the items are worth.",
+       "aipa": "/fɝːst | ðə ɡests tel ði ˈek.spɝːts əˈbaʊt ðer ˈaɪ.t̬əmz | ðen ði ˈek.spɝːts tɑːk əˈbaʊt ði ˈaɪ.t̬əmz | ˈfaɪ.nəl.i | ði ˈek.spɝːts seɪ haʊ mʌtʃ ði ˈaɪ.t̬əmz ɑːr wɝːθ/",
+       "avi": "Đầu tiên khách kể về món đồ. Sau đó chuyên gia nói về món đồ. Cuối cùng chuyên gia cho biết giá trị.",
+       "why": "Ba bước theo từ nối: First, Then, Finally."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "title": "Veronica's painting",
+     "items": [
+      {
+       "q": "Who originally obtained the painting?",
+       "qipa": "/huː əˈrɪdʒ.ən.əl.i əbˈteɪnd ðə ˈpeɪn.t̬ɪŋ/",
+       "qvi": "Ai là người đầu tiên có bức tranh?",
+       "a": "Veronica's grandmother.",
+       "aipa": "/vəˈrɑː.nɪ.kəz ˈɡræn.mʌð.ɚ/",
+       "avi": "Bà của Veronica.",
+       "why": "Bài: \"Veronica's grandmother got the picture for free in 1925.\""
+      },
+      {
+       "q": "How much did she pay?",
+       "qipa": "/haʊ mʌtʃ dɪd ʃi peɪ/",
+       "qvi": "Bà đã trả bao nhiêu?",
+       "a": "Nothing. She got it for free.",
+       "aipa": "/ˈnʌθ.ɪŋ | ʃi ɡɑːt ɪt fɔːr friː/",
+       "avi": "Không trả gì cả, bà nhận miễn phí.",
+       "why": "for free = miễn phí."
+      },
+      {
+       "q": "When did she get it?",
+       "qipa": "/wen dɪd ʃi ɡet ɪt/",
+       "qvi": "Bà có nó khi nào?",
+       "a": "In nineteen twenty-five.",
+       "aipa": "/ɪn ˌnaɪnˈtiːn ˈtwen.t̬i ˈfaɪv/",
+       "avi": "Năm 1925.",
+       "why": "1925 đọc hai cặp số: nineteen | twenty-five."
+      },
+      {
+       "q": "Who painted it?",
+       "qipa": "/huː ˈpeɪn.t̬ɪd ɪt/",
+       "qvi": "Ai vẽ nó?",
+       "a": "Thomas Cole painted it.",
+       "aipa": "/ˈtɑː.məs koʊl ˈpeɪn.t̬ɪd ɪt/",
+       "avi": "Thomas Cole vẽ.",
+       "why": "Bài: \"Thomas Cole is the artist.\""
+      },
+      {
+       "q": "When was it painted?",
+       "qipa": "/wen wəz ɪt ˈpeɪn.t̬ɪd/",
+       "qvi": "Nó được vẽ khi nào?",
+       "a": "Around eighteen thirty-five.",
+       "aipa": "/əˈraʊnd ˌeɪˈtiːn ˈθɝː.t̬i ˈfaɪv/",
+       "avi": "Khoảng năm 1835.",
+       "why": "Bài: \"Cole painted this around 1835.\""
+      },
+      {
+       "q": "How much was it worth, according to the expert?",
+       "qipa": "/haʊ mʌtʃ wəz ɪt wɝːθ | əˈkɔːr.dɪŋ tə ði ˈek.spɝːt/",
+       "qvi": "Theo chuyên gia, nó đáng giá bao nhiêu?",
+       "a": "It was worth about one hundred twenty-five thousand dollars.",
+       "aipa": "/ɪt wəz wɝːθ əˈbaʊt wʌn ˈhʌn.drəd ˌtwen.t̬i ˈfaɪv ˈθaʊ.zənd ˈdɑː.lɚz/",
+       "avi": "Khoảng 125.000 đô la.",
+       "why": "Bài: \"Your painting is worth about $125,000.\""
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "title": "Dan's collection",
+     "items": [
+      {
+       "q": "What did he have?",
+       "qipa": "/wʌt dɪd hi hæv/",
+       "qvi": "Anh ấy có gì?",
+       "a": "He has a baseball signed by Babe Ruth and Jackie Robinson, and a baseball card collection.",
+       "aipa": "/hi hæz ə ˈbeɪs.bɑːl saɪnd baɪ beɪb ruːθ ənd ˈdʒæk.i ˈrɑː.bɪn.sən | ənd ə ˈbeɪs.bɑːl kɑːrd kəˈlek.ʃən/",
+       "avi": "Anh có quả bóng chày có chữ ký của Babe Ruth và Jackie Robinson, và bộ thẻ bóng chày.",
+       "why": "Bài: \"I have a baseball signed by Babe Ruth and Jackie Robinson... I also have a baseball card collection.\""
+      },
+      {
+       "q": "Why does he keep them carefully? (infer)",
+       "qipa": "/waɪ dʌz hi kiːp ðem ˈker.fəl.i/",
+       "qvi": "Vì sao anh giữ chúng cẩn thận? (suy luận)",
+       "a": "Because they have sentimental value. His father gave them to him.",
+       "aipa": "/bɪˈkɑːz ðeɪ hæv ˌsen.t̬əˈmen.t̬əl ˈvæl.juː | hɪz ˈfɑː.ðɚ ɡeɪv ðem tə hɪm/",
+       "avi": "Vì chúng có giá trị tình cảm. Bố anh tặng.",
+       "why": "Chi tiết: cất trong hộp dưới giường, đồ còn perfect condition, bố tặng."
+      },
+      {
+       "q": "What does he encourage readers to do?",
+       "qipa": "/wʌt dʌz hi ɪnˈkɝː.ɪdʒ ˈriː.dɚz tə duː/",
+       "qvi": "Anh khuyến khích người đọc làm gì?",
+       "a": "He encourages readers to look carefully around their homes, because they might have something very valuable.",
+       "aipa": "/hi ɪnˈkɝː.ɪ.dʒɪz ˈriː.dɚz tə lʊk ˈker.fəl.i əˈraʊnd ðer hoʊmz | bɪˈkɑːz ðeɪ maɪt hæv ˈsʌm.θɪŋ ˈver.i ˈvæl.jə.bəl/",
+       "avi": "Anh khuyên người đọc nhìn kỹ quanh nhà vì có thể có thứ rất giá trị.",
+       "why": "Câu cuối bài: \"Look carefully around your home! You might have something very valuable.\" Lời khuyên là look carefully; mục đích là tìm ra đồ giá trị."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "<b>Audience</b> = khán giả (người xem, 14 triệu người). <b>Participants</b> = người tham gia (khách mang đồ đến, như Veronica)."
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "do21",
+   "track": "do",
+   "bai": 2,
+   "title": "Reading 1: ghi chú ý chính và chi tiết",
+   "minutes": 8,
+   "summary": "Bảng Main ideas – Details; đúng/sai; nối câu hỏi với đáp án.",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Main ideas",
+      "Details"
+     ],
+     "rows": [
+      [
+       "Antiques Roadshow",
+       "TV show về đồ cổ và bộ sưu tập · 14 triệu người xem mỗi tuần"
+      ],
+      [
+       "How the show works",
+       "First: khách kể về món đồ · Then: chuyên gia nói về món đồ · Finally: chuyên gia nói giá trị"
+      ],
+      [
+       "Veronica's painting",
+       "Bà nhận miễn phí 1925 · Thomas Cole vẽ khoảng 1835 · đáng giá $125,000 · có sentimental value"
+      ],
+      [
+       "Dan Stone",
+       "Nhà báo thể thao · nói với bạn bè xem Monday Night Football nhưng không đúng · thật ra xem Antiques Roadshow"
+      ],
+      [
+       "Dan's collection",
+       "Bóng chày có chữ ký (1940s, perfect condition) · thẻ bóng chày · hộp dưới giường · bố tặng · sentimental value"
+      ]
+     ]
+    },
+    {
+     "t": "quiz",
+     "title": "Part 2: True or False",
+     "items": [
+      {
+       "q": "People who watch Antiques Roadshow can learn a lot.",
+       "opts": [
+        "True (đúng)",
+        "False (sai)"
+       ],
+       "ans": 0,
+       "why": "\"You get a lot of information.\""
+      },
+      {
+       "q": "Dan Stone watches football on Monday nights.",
+       "opts": [
+        "True (đúng)",
+        "False (sai)"
+       ],
+       "ans": 1,
+       "why": "Anh nói vậy với bạn bè, \"but that isn't true\". Thật ra anh xem Antiques Roadshow."
+      },
+      {
+       "q": "Antiques Roadshow is a sports show.",
+       "opts": [
+        "True (đúng)",
+        "False (sai)"
+       ],
+       "ans": 1,
+       "why": "\"It is a show about antiques and collections.\""
+      }
+     ]
+    },
+    {
+     "t": "quiz",
+     "title": "Part 3: Match the question with the answer",
+     "items": [
+      {
+       "q": "How many people watch Antiques Roadshow every week?",
+       "opts": [
+        "$125,000",
+        "A signed baseball and his baseball cards",
+        "14 million",
+        "Items from home"
+       ],
+       "ans": 2,
+       "why": "Fourteen million people watch it every week."
+      },
+      {
+       "q": "What do people bring to Antiques Roadshow?",
+       "opts": [
+        "$125,000",
+        "A signed baseball and his baseball cards",
+        "14 million",
+        "Items from home"
+       ],
+       "ans": 3,
+       "why": "Khách mang đồ cũ (art, furniture, books, toys) từ nhà."
+      },
+      {
+       "q": "How much is the woman's painting worth?",
+       "opts": [
+        "$125,000",
+        "A signed baseball and his baseball cards",
+        "14 million",
+        "Items from home"
+       ],
+       "ans": 0,
+       "why": "\"Your painting is worth about $125,000.\""
+      },
+      {
+       "q": "What items does Stone have from his father?",
+       "opts": [
+        "$125,000",
+        "A signed baseball and his baseball cards",
+        "14 million",
+        "Items from home"
+       ],
+       "ans": 1,
+       "why": "\"My father gave them to me\" (the ball and the cards)."
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "do22",
+   "track": "do",
+   "bai": 5,
+   "title": "Suy luận kết quả: Inferring outcomes",
+   "minutes": 9,
+   "summary": "Inference là phỏng đoán có cơ sở; dùng manh mối để dự đoán điều có thể xảy ra tiếp.",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": "Make inference: Inferring outcomes",
+     "items": [
+      {
+       "en": "An inference is an educated guess.",
+       "ipa": "/ən ˈɪn.fɚ.əns ɪz ən ˈedʒ.ə.keɪ.t̬ɪd ɡes/",
+       "vi": "Suy luận là một phỏng đoán có cơ sở."
+      },
+      {
+       "en": "An outcome is what happens as a result of a situation.",
+       "ipa": "/ən ˈaʊt.kʌm ɪz wʌt ˈhæp.ənz æz ə rɪˈzʌlt əv ə ˌsɪtʃ.uˈeɪ.ʃən/",
+       "vi": "Kết quả là điều xảy ra do một tình huống."
+      },
+      {
+       "en": "Infer an outcome: use clues to predict what will probably happen next.",
+       "ipa": "/ɪnˈfɝː ən ˈaʊt.kʌm | juːz kluːz tə prɪˈdɪkt wʌt wɪl ˈprɑː.bə.bli ˈhæp.ən nekst/",
+       "vi": "Suy luận kết quả: dùng manh mối để dự đoán điều có thể xảy ra tiếp."
+      },
+      {
+       "en": "A prediction is supported by evidence.",
+       "ipa": "/ə prɪˈdɪk.ʃən ɪz səˈpɔːr.t̬ɪd baɪ ˈev.ə.dəns/",
+       "vi": "Một dự đoán cần được hỗ trợ bằng bằng chứng."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Bước",
+      "Nội dung"
+     ],
+     "rows": [
+      [
+       "1. What the text tells us",
+       "Bài nói gì (câu có thật trong bài)"
+      ],
+      [
+       "2. What it suggests",
+       "Điều đó gợi ý gì"
+      ],
+      [
+       "3. What may happen next",
+       "Điều gì có thể xảy ra: probably yes hoặc probably no"
+      ]
+     ]
+    },
+    {
+     "t": "quiz",
+     "title": "Probably yes or probably no?",
+     "items": [
+      {
+       "q": "Veronica will sell her painting.",
+       "opts": [
+        "probably yes",
+        "probably no"
+       ],
+       "ans": 1,
+       "why": "Bài nói: \"I don't care about the money. The painting has a lot of sentimental value.\" Tiền không quan trọng với cô, nên probably no."
+      },
+      {
+       "q": "Dan will take his baseball and cards to the show.",
+       "opts": [
+        "probably yes",
+        "probably no"
+       ],
+       "ans": 0,
+       "why": "Bài nói: \"I want Antiques Roadshow to visit my city. I can't wait!\" Anh rất háo hức, nên probably yes."
+      },
+      {
+       "q": "Dan will sell his baseball and cards.",
+       "opts": [
+        "probably yes",
+        "probably no"
+       ],
+       "ans": 1,
+       "why": "Bài nói: \"The ball and the cards have sentimental value. My father gave them to me.\" Là kỷ vật bố tặng, nên probably no. (Dan có nói \"Maybe they're worth a lot of money!\" nhưng chỉ tò mò giá trị.)"
+      },
+      {
+       "q": "Dan's friends will laugh if they learn his secret.",
+       "opts": [
+        "probably yes",
+        "probably no"
+       ],
+       "ans": 0,
+       "why": "Dan nói dối bạn bè và không nghe điện thoại khi chương trình đang chiếu, gợi ý anh ngại họ biết. Đây là suy luận, bài không nói thẳng."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Dùng <b>probably</b>, <b>may</b>, <b>might</b> vì chưa chắc chắn. Dự đoán phải có <b>bằng chứng</b> từ bài."
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "do23",
+   "track": "do",
+   "bai": 3,
+   "title": "Reading 2: Be a Smart Collector (bài đọc)",
+   "minutes": 9,
+   "summary": "Bốn quy tắc: Enjoy, Learn, Look for the best, Collect rare items.",
+   "blocks": [
+    {
+     "t": "quiz",
+     "title": "Pre-reading: What does 'smart' mean here?",
+     "items": [
+      {
+       "q": "What does 'smart' mean here?",
+       "opts": [
+        "fashionable",
+        "sensible and well-informed"
+       ],
+       "ans": 1,
+       "why": "Smart collector = nhà sưu tầm khôn ngoan và am hiểu (Rule 2: become an expert). Không liên quan đến thời trang."
+      }
+     ]
+    },
+    {
+     "t": "reading",
+     "title": "Be a Smart Collector",
+     "sents": [
+      {
+       "en": "Starting a collection is easy, but be a smart collector.",
+       "vi": "Bắt đầu một bộ sưu tập thì dễ, nhưng hãy là nhà sưu tầm thông minh."
+      },
+      {
+       "en": "Here are four rules:",
+       "vi": "Đây là bốn quy tắc:"
+      },
+      {
+       "en": "Rule 1: Enjoy.",
+       "vi": "Quy tắc 1: Hãy thích thú."
+      },
+      {
+       "en": "Collect things that you are interested in.",
+       "vi": "Hãy sưu tầm những thứ bạn quan tâm."
+      },
+      {
+       "en": "Collect things that you want to keep for a long time.",
+       "vi": "Hãy sưu tầm những thứ bạn muốn giữ lâu dài."
+      },
+      {
+       "en": "Rule 2: Learn.",
+       "vi": "Quy tắc 2: Hãy học hỏi."
+      },
+      {
+       "en": "Become an expert.",
+       "vi": "Hãy trở thành chuyên gia."
+      },
+      {
+       "en": "Read a lot.",
+       "vi": "Đọc thật nhiều."
+      },
+      {
+       "en": "Talk to antiques experts.",
+       "vi": "Trò chuyện với các chuyên gia đồ cổ."
+      },
+      {
+       "en": "Ask a lot of questions.",
+       "vi": "Hỏi thật nhiều câu hỏi."
+      },
+      {
+       "en": "Don't worry! Experts love to talk.",
+       "vi": "Đừng lo! Chuyên gia thích nói chuyện."
+      },
+      {
+       "en": "Rule 3: Look for the best.",
+       "vi": "Quy tắc 3: Tìm thứ tốt nhất."
+      },
+      {
+       "en": "Collect things in good condition.",
+       "vi": "Hãy sưu tầm đồ còn tình trạng tốt."
+      },
+      {
+       "en": "For example, an antique toy in \"mint,\" or perfect, condition will be valuable in the future.",
+       "vi": "Ví dụ, một món đồ chơi cổ ở tình trạng \"mint\", tức hoàn hảo, sẽ có giá trị trong tương lai."
+      },
+      {
+       "en": "A similar toy in bad condition will not be as valuable.",
+       "vi": "Một món đồ chơi giống vậy nhưng tình trạng xấu sẽ không giá trị bằng."
+      },
+      {
+       "en": "Rule 4: Collect rare items.",
+       "vi": "Quy tắc 4: Sưu tầm đồ hiếm."
+      },
+      {
+       "en": "Rare things are more valuable than common things.",
+       "vi": "Đồ hiếm giá trị hơn đồ phổ biến."
+      },
+      {
+       "en": "If the items you collect are rare today, they will be more valuable in the future.",
+       "vi": "Nếu đồ bạn sưu tầm hôm nay hiếm, sau này chúng sẽ giá trị hơn."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Rule",
+      "Main idea",
+      "Bằng chứng"
+     ],
+     "rows": [
+      [
+       "1. Enjoy",
+       "Sưu tầm thứ bạn thích, muốn giữ lâu",
+       "Collect things that you are interested in."
+      ],
+      [
+       "2. Learn",
+       "Học hỏi, hỏi chuyên gia",
+       "Become an expert. Read a lot."
+      ],
+      [
+       "3. Look for the best",
+       "Chọn đồ tình trạng tốt",
+       "Collect things in good condition."
+      ],
+      [
+       "4. Collect rare items",
+       "Đồ hiếm giá trị hơn",
+       "Rare things are more valuable than common things."
+      ]
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "do24",
+   "track": "do",
+   "bai": 3,
+   "title": "Reading 2: đọc hiểu, gợi ý, trò chơi 'Which rule?'",
+   "minutes": 9,
+   "summary": "Đúng/sai, mục đích bài, lời gợi ý tốt, bốn tình huống chọn quy tắc.",
+   "blocks": [
+    {
+     "t": "quiz",
+     "title": "While-reading: What is the purpose of this reading?",
+     "items": [
+      {
+       "q": "What is the purpose of this reading?",
+       "opts": [
+        "To tell the history of a famous collection",
+        "To compare two television programmes",
+        "To advise people on starting a collection",
+        "To explain how to become a sports writer"
+       ],
+       "ans": 2,
+       "why": "C: bài mở đầu \"Starting a collection is easy, but be a smart collector. Here are four rules\" rồi đưa 4 lời khuyên. A, B, D không có trong bài này (B và D thuộc bài My Secret)."
+      }
+     ]
+    },
+    {
+     "t": "quiz",
+     "title": "Part 4: True or False",
+     "items": [
+      {
+       "q": "You should collect things that you want to keep for a long time.",
+       "opts": [
+        "True (đúng)",
+        "False (sai)"
+       ],
+       "ans": 0,
+       "why": "Rule 1."
+      },
+      {
+       "q": "It's not important to talk to experts because they don't like to share information.",
+       "opts": [
+        "True (đúng)",
+        "False (sai)"
+       ],
+       "ans": 1,
+       "why": "Rule 2: \"Don't worry! Experts love to talk.\""
+      },
+      {
+       "q": "A toy in bad condition will be more valuable than a similar toy in perfect condition.",
+       "opts": [
+        "True (đúng)",
+        "False (sai)"
+       ],
+       "ans": 1,
+       "why": "Rule 3: \"A similar toy in bad condition will not be as valuable.\""
+      },
+      {
+       "q": "Common items are usually more valuable than rare items.",
+       "opts": [
+        "True (đúng)",
+        "False (sai)"
+       ],
+       "ans": 1,
+       "why": "Rule 4: \"Rare things are more valuable than common things.\""
+      }
+     ]
+    },
+    {
+     "t": "quiz",
+     "title": "Part 5: Is this a good suggestion from the article?",
+     "items": [
+      {
+       "q": "Collect things that you enjoy.",
+       "opts": [
+        "Yes",
+        "No"
+       ],
+       "ans": 0,
+       "why": "Rule 1."
+      },
+      {
+       "q": "Don't worry about learning about your collection.",
+       "opts": [
+        "Yes",
+        "No"
+       ],
+       "ans": 1,
+       "why": "Trái Rule 2: Learn. Bài khuyên đọc nhiều và hỏi chuyên gia."
+      },
+      {
+       "q": "Collect things in perfect condition.",
+       "opts": [
+        "Yes",
+        "No"
+       ],
+       "ans": 0,
+       "why": "Rule 3."
+      },
+      {
+       "q": "Only collect common items.",
+       "opts": [
+        "Yes",
+        "No"
+       ],
+       "ans": 1,
+       "why": "Trái Rule 4: nên sưu tầm đồ hiếm."
+      },
+      {
+       "q": "Collect rare items.",
+       "opts": [
+        "Yes",
+        "No"
+       ],
+       "ans": 0,
+       "why": "Rule 4."
+      }
+     ]
+    },
+    {
+     "t": "quiz",
+     "title": "Which rule? scenario game",
+     "items": [
+      {
+       "q": "Lan reads books about coins and asks an expert questions.",
+       "opts": [
+        "Rule 1: Enjoy",
+        "Rule 2: Learn",
+        "Rule 3: Look for the best",
+        "Rule 4: Collect rare items"
+       ],
+       "ans": 1,
+       "why": "Read a lot, ask questions: Rule 2 (Learn)."
+      },
+      {
+       "q": "Hùng chooses postcards because he enjoys learning about places.",
+       "opts": [
+        "Rule 1: Enjoy",
+        "Rule 2: Learn",
+        "Rule 3: Look for the best",
+        "Rule 4: Collect rare items"
+       ],
+       "ans": 0,
+       "why": "Chọn vì thích (enjoys): Rule 1 (Enjoy)."
+      },
+      {
+       "q": "Cúc chooses the undamaged toy instead of a similar broken one.",
+       "opts": [
+        "Rule 1: Enjoy",
+        "Rule 2: Learn",
+        "Rule 3: Look for the best",
+        "Rule 4: Collect rare items"
+       ],
+       "ans": 2,
+       "why": "Undamaged = tình trạng tốt: Rule 3 (Look for the best)."
+      },
+      {
+       "q": "Tùng looks for a stamp that is difficult to find.",
+       "opts": [
+        "Rule 1: Enjoy",
+        "Rule 2: Learn",
+        "Rule 3: Look for the best",
+        "Rule 4: Collect rare items"
+       ],
+       "ans": 3,
+       "why": "Difficult to find = rare: Rule 4 (Collect rare items)."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Từ khóa: <b>enjoys, interested</b> → Rule 1 · <b>reads, asks an expert</b> → Rule 2 · <b>undamaged, condition</b> → Rule 3 · <b>difficult to find = rare</b> → Rule 4."
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "ng6",
+   "track": "ng",
+   "bai": 4,
+   "title": "Nghe năm, ngày, thập niên",
+   "minutes": 6,
+   "summary": "Nghe và gõ số: năm 2000 trở đi, ngày, thập niên.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Nghe rồi gõ <b>chữ số</b>. Với thập niên, gõ như <b>1980s</b>."
+    },
+    {
+     "t": "dict",
+     "title": "Nghe và gõ",
+     "items": [
+      {
+       "say": "nineteen ninety-one",
+       "ans": [
+        "1991"
+       ],
+       "digits": true
+      },
+      {
+       "say": "ten sixty-six",
+       "ans": [
+        "1066"
+       ],
+       "digits": true
+      },
+      {
+       "say": "two thousand eight",
+       "ans": [
+        "2008",
+        "2008"
+       ],
+       "digits": true
+      },
+      {
+       "say": "twenty twenty-three",
+       "ans": [
+        "2023"
+       ],
+       "digits": true
+      },
+      {
+       "say": "two thousand ten",
+       "ans": [
+        "2010"
+       ],
+       "digits": true
+      },
+      {
+       "say": "twenty ten",
+       "ans": [
+        "2010"
+       ],
+       "digits": true
+      },
+      {
+       "say": "nineteen twenty-five",
+       "ans": [
+        "1925"
+       ],
+       "digits": true
+      },
+      {
+       "say": "eighteen thirty-five",
+       "ans": [
+        "1835"
+       ],
+       "digits": true
+      },
+      {
+       "say": "the nineteen eighties",
+       "ans": [
+        "1980s",
+        "the 1980s"
+       ],
+       "digits": true
+      },
+      {
+       "say": "the two thousands",
+       "ans": [
+        "2000s",
+        "the 2000s"
+       ],
+       "digits": true
+      },
+      {
+       "say": "the nineties",
+       "ans": [
+        "90s",
+        "the 90s",
+        "1990s",
+        "the 1990s"
+       ],
+       "digits": true
+      }
+     ]
+    }
+   ],
+   "unit": 2
+  },
+  {
+   "id": "ng7",
+   "track": "ng",
+   "bai": 1,
+   "title": "Nghe chép từ vựng Unit 3",
+   "minutes": 6,
+   "summary": "Nghe và gõ từ: guest, collect, antique, valuable, rare...",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Nghe từng từ rồi gõ lại."
+    },
+    {
+     "t": "dict",
+     "title": "Nghe và gõ từ",
+     "items": [
+      {
+       "say": "guest",
+       "ans": [
+        "guest"
+       ]
+      },
+      {
+       "say": "collect",
+       "ans": [
+        "collect"
+       ]
+      },
+      {
+       "say": "collection",
+       "ans": [
+        "collection"
+       ]
+      },
+      {
+       "say": "jewelry",
+       "ans": [
+        "jewelry",
+        "jewellery"
+       ]
+      },
+      {
+       "say": "antique",
+       "ans": [
+        "antique"
+       ]
+      },
+      {
+       "say": "item",
+       "ans": [
+        "item"
+       ]
+      },
+      {
+       "say": "expert",
+       "ans": [
+        "expert"
+       ]
+      },
+      {
+       "say": "sentimental",
+       "ans": [
+        "sentimental"
+       ]
+      },
+      {
+       "say": "condition",
+       "ans": [
+        "condition"
+       ]
+      },
+      {
+       "say": "valuable",
+       "ans": [
+        "valuable"
+       ]
+      },
+      {
+       "say": "possession",
+       "ans": [
+        "possession"
+       ]
+      },
+      {
+       "say": "similar",
+       "ans": [
+        "similar"
+       ]
+      },
+      {
+       "say": "rare",
+       "ans": [
+        "rare"
+       ]
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "ng8",
+   "track": "ng",
+   "bai": 2,
+   "title": "Nghe câu hỏi My Secret, chọn câu trả lời",
+   "minutes": 8,
+   "summary": "Nghe câu hỏi về Dan Stone, Veronica và chọn đáp án đúng.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Nghe <b>câu hỏi</b>, rồi chọn câu trả lời đúng theo bài My Secret."
+    },
+    {
+     "t": "quiz",
+     "title": "Nghe và chọn",
+     "items": [
+      {
+       "q": "What does Dan tell his friends he is watching?",
+       "listen": true,
+       "opts": [
+        "He is watching Monday Night Football.",
+        "He is watching Antiques Roadshow.",
+        "He is watching the news."
+       ],
+       "ans": 0,
+       "why": "Đáp án đúng: He is watching Monday Night Football."
+      },
+      {
+       "q": "How many people watch Antiques Roadshow every week?",
+       "listen": true,
+       "opts": [
+        "Fourteen million people watch it every week.",
+        "Four million people watch it every week.",
+        "Forty million people watch it every week."
+       ],
+       "ans": 0,
+       "why": "Đáp án đúng: Fourteen million people watch it every week."
+      },
+      {
+       "q": "Who got the painting for free?",
+       "listen": true,
+       "opts": [
+        "Veronica's grandmother got it for free.",
+        "Veronica got it for free.",
+        "The expert got it for free."
+       ],
+       "ans": 0,
+       "why": "Đáp án đúng: Veronica's grandmother got it for free."
+      },
+      {
+       "q": "When did she get it?",
+       "listen": true,
+       "opts": [
+        "She got it in nineteen twenty-five.",
+        "She got it in eighteen thirty-five.",
+        "She got it in two thousand nine."
+       ],
+       "ans": 0,
+       "why": "Đáp án đúng: She got it in nineteen twenty-five."
+      },
+      {
+       "q": "Who painted it?",
+       "listen": true,
+       "opts": [
+        "Thomas Cole painted it.",
+        "Babe Ruth painted it.",
+        "Jackie Robinson painted it."
+       ],
+       "ans": 0,
+       "why": "Đáp án đúng: Thomas Cole painted it."
+      },
+      {
+       "q": "Who gave Dan the baseball and the cards?",
+       "listen": true,
+       "opts": [
+        "His father gave them to him.",
+        "His friends gave them to him.",
+        "An expert gave them to him."
+       ],
+       "ans": 0,
+       "why": "Đáp án đúng: His father gave them to him."
+      },
+      {
+       "q": "Which rule says: read a lot and ask experts questions?",
+       "listen": true,
+       "opts": [
+        "Rule two: Learn.",
+        "Rule one: Enjoy.",
+        "Rule four: Collect rare items."
+       ],
+       "ans": 0,
+       "why": "Đáp án đúng: Rule two: Learn."
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "ng9",
+   "track": "ng",
+   "bai": 3,
+   "title": "Nghe chép câu: Be a Smart Collector",
+   "minutes": 8,
+   "summary": "Nghe và gõ các câu quy tắc.",
+   "blocks": [
+    {
+     "t": "dict",
+     "title": "Nghe và gõ câu",
+     "items": [
+      {
+       "say": "Collect things that you are interested in.",
+       "ans": [
+        "Collect things that you are interested in."
+       ]
+      },
+      {
+       "say": "Become an expert.",
+       "ans": [
+        "Become an expert."
+       ]
+      },
+      {
+       "say": "Ask a lot of questions.",
+       "ans": [
+        "Ask a lot of questions."
+       ]
+      },
+      {
+       "say": "Collect things in good condition.",
+       "ans": [
+        "Collect things in good condition."
+       ]
+      },
+      {
+       "say": "A similar toy in bad condition will not be as valuable.",
+       "ans": [
+        "A similar toy in bad condition will not be as valuable."
+       ]
+      },
+      {
+       "say": "Rare things are more valuable than common things.",
+       "ans": [
+        "Rare things are more valuable than common things."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Nghe kỹ <b>from/for/to/than</b>: <i>more valuable <b>than</b> common things</i>."
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "no7",
+   "track": "no",
+   "bai": 1,
+   "title": "Luyện nói từ vựng Unit 3",
+   "minutes": 7,
+   "summary": "Đọc theo từ: guest, collection, jewelry, antique, valuable...",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Bấm nghe, đọc theo, bấm <b>thu âm</b> rồi so sánh."
+    },
+    {
+     "t": "shadow",
+     "title": "Đọc theo từng từ",
+     "items": [
+      {
+       "en": "guest",
+       "ipa": "/ɡest/",
+       "vi": "khách"
+      },
+      {
+       "en": "collect",
+       "ipa": "/kəˈlekt/",
+       "vi": "sưu tầm"
+      },
+      {
+       "en": "collection",
+       "ipa": "/kəˈlek.ʃən/",
+       "vi": "bộ sưu tập"
+      },
+      {
+       "en": "jewelry",
+       "ipa": "/ˈdʒuː.əl.ri/",
+       "vi": "đồ trang sức"
+      },
+      {
+       "en": "antique",
+       "ipa": "/ænˈtiːk/",
+       "vi": "đồ cổ"
+      },
+      {
+       "en": "expert",
+       "ipa": "/ˈek.spɝːt/",
+       "vi": "chuyên gia"
+      },
+      {
+       "en": "sentimental",
+       "ipa": "/ˌsen.t̬əˈmen.t̬əl/",
+       "vi": "mang giá trị tình cảm"
+      },
+      {
+       "en": "condition",
+       "ipa": "/kənˈdɪʃ.ən/",
+       "vi": "tình trạng"
+      },
+      {
+       "en": "valuable",
+       "ipa": "/ˈvæl.jə.bəl/",
+       "vi": "có giá trị"
+      },
+      {
+       "en": "possession",
+       "ipa": "/pəˈzeʃ.ən/",
+       "vi": "đồ sở hữu"
+      },
+      {
+       "en": "similar",
+       "ipa": "/ˈsɪm.ə.lɚ/",
+       "vi": "giống"
+      },
+      {
+       "en": "rare",
+       "ipa": "/rer/",
+       "vi": "hiếm"
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "no8",
+   "track": "no",
+   "bai": 2,
+   "title": "Nói về Dan và Veronica",
+   "minutes": 8,
+   "summary": "Đọc theo các câu chính của bài My Secret.",
+   "blocks": [
+    {
+     "t": "shadow",
+     "title": "Đọc theo câu",
+     "items": [
+      {
+       "en": "I am a sports writer, and I love my job because I love sports.",
+       "ipa": "/aɪ æm ə spɔːrts ˈraɪ.t̬ɚ | ənd aɪ lʌv maɪ dʒɑːb bɪˈkɑːz aɪ lʌv spɔːrts/",
+       "vi": "Tôi là nhà báo thể thao, và tôi yêu công việc vì tôi yêu thể thao."
+      },
+      {
+       "en": "I tell my friends that I am watching Monday Night Football, but that isn't true.",
+       "ipa": "/aɪ tel maɪ frendz ðæt aɪ æm ˈwɑː.tʃɪŋ ˈmʌn.deɪ naɪt ˈfʊt.bɑːl | bʌt ðæt ˈɪz.ənt truː/",
+       "vi": "Tôi nói với bạn bè là tôi xem Monday Night Football, nhưng không đúng."
+      },
+      {
+       "en": "On Monday nights I watch Antiques Roadshow.",
+       "ipa": "/ɑːn ˈmʌn.deɪ naɪts aɪ wɑːtʃ ænˈtiːks ˈroʊd.ʃoʊ/",
+       "vi": "Tối thứ Hai tôi xem Antiques Roadshow."
+      },
+      {
+       "en": "Fourteen million people watch it every week.",
+       "ipa": "/ˌfɔːrˈtiːn ˈmɪl.jən ˈpiː.pəl wɑːtʃ ɪt ˈev.ri wiːk/",
+       "vi": "14 triệu người xem mỗi tuần."
+      },
+      {
+       "en": "Veronica's grandmother got the picture for free in 1925.",
+       "ipa": "/vəˈrɑː.nɪ.kəz ˈɡræn.mʌð.ɚ ɡɑːt ðə ˈpɪk.tʃɚ fɔːr friː ɪn ˌnaɪnˈtiːn ˈtwen.t̬i ˈfaɪv/",
+       "vi": "Bà của Veronica nhận bức tranh miễn phí năm 1925."
+      },
+      {
+       "en": "Your painting is worth about $125,000.",
+       "ipa": "/jʊr ˈpeɪn.t̬ɪŋ ɪz wɝːθ əˈbaʊt wʌn ˈhʌn.drəd ˌtwen.t̬i faɪv ˈθaʊ.zənd ˈdɑː.lɚz/",
+       "vi": "Bức tranh của cô đáng giá khoảng 125.000 đô la."
+      },
+      {
+       "en": "I don't care about the money. The painting has a lot of sentimental value.",
+       "ipa": "/aɪ doʊnt ker əˈbaʊt ðə ˈmʌn.i | ðə ˈpeɪn.t̬ɪŋ hæz ə lɑːt əv ˌsen.t̬əˈmen.t̬əl ˈvæl.juː/",
+       "vi": "Tôi không quan tâm đến tiền. Bức tranh có giá trị tình cảm lớn."
+      },
+      {
+       "en": "Look carefully around your home! You might have something very valuable.",
+       "ipa": "/lʊk ˈker.fəl.i əˈraʊnd jɔːr hoʊm | juː maɪt hæv ˈsʌm.θɪŋ ˈver.i ˈvæl.jə.bəl/",
+       "vi": "Hãy nhìn kỹ quanh nhà bạn! Bạn có thể có thứ rất giá trị."
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "no9",
+   "track": "no",
+   "bai": 2,
+   "title": "Hỏi đáp với cô: My Secret",
+   "minutes": 10,
+   "summary": "Nghe câu hỏi, trả lời, đọc theo câu đáp.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Đọc <b>câu hỏi</b> của cô, rồi đọc theo <b>câu trả lời</b>."
+    },
+    {
+     "t": "shadow",
+     "title": "My Secret: hỏi và đáp",
+     "items": [
+      {
+       "q": "What does Dan do?",
+       "qvi": "Dan làm nghề gì?",
+       "en": "He is a sports writer.",
+       "ipa": "/hi ɪz ə spɔːrts ˈraɪ.t̬ɚ/",
+       "vi": "Anh ấy là nhà báo thể thao."
+      },
+      {
+       "q": "What do his friends think he watches?",
+       "qvi": "Bạn bè anh nghĩ anh xem gì?",
+       "en": "They think he watches Monday Night Football.",
+       "ipa": "/ðeɪ θɪŋk hi ˈwɑː.tʃɪz ˈmʌn.deɪ naɪt ˈfʊt.bɑːl/",
+       "vi": "Họ nghĩ anh xem Monday Night Football."
+      },
+      {
+       "q": "How does the programme work?",
+       "qvi": "Chương trình hoạt động thế nào?",
+       "en": "First, the guests tell the experts about their items. Then the experts talk about the items. Finally, they say how much the items are worth.",
+       "ipa": "/fɝːst | ðə ɡests tel ði ˈek.spɝːts əˈbaʊt ðer ˈaɪ.t̬əmz | ðen ði ˈek.spɝːts tɑːk əˈbaʊt ði ˈaɪ.t̬əmz | ˈfaɪ.nəl.i | ðeɪ seɪ haʊ mʌtʃ ði ˈaɪ.t̬əmz ɑːr wɝːθ/",
+       "vi": "Đầu tiên khách kể về món đồ. Sau đó chuyên gia nói về món đồ. Cuối cùng họ cho biết giá trị."
+      },
+      {
+       "q": "How much was Veronica's painting worth?",
+       "qvi": "Bức tranh của Veronica đáng giá bao nhiêu?",
+       "en": "It was worth about one hundred twenty-five thousand dollars.",
+       "ipa": "/ɪt wəz wɝːθ əˈbaʊt wʌn ˈhʌn.drəd ˌtwen.t̬i ˈfaɪv ˈθaʊ.zənd ˈdɑː.lɚz/",
+       "vi": "Khoảng 125.000 đô la."
+      },
+      {
+       "q": "What did Dan have?",
+       "qvi": "Dan có gì?",
+       "en": "He had a signed baseball and a baseball card collection.",
+       "ipa": "/hi hæd ə saɪnd ˈbeɪs.bɑːl ənd ə ˈbeɪs.bɑːl kɑːrd kəˈlek.ʃən/",
+       "vi": "Anh có một quả bóng chày có chữ ký và bộ thẻ bóng chày."
+      },
+      {
+       "q": "What does he encourage readers to do?",
+       "qvi": "Anh khuyến khích người đọc làm gì?",
+       "en": "He encourages them to look carefully around their homes.",
+       "ipa": "/hi ɪnˈkɝː.ɪ.dʒɪz ðem tə lʊk ˈker.fəl.i əˈraʊnd ðer hoʊmz/",
+       "vi": "Anh khuyên họ nhìn kỹ quanh nhà."
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "no10",
+   "track": "no",
+   "bai": 3,
+   "title": "Nói về bốn quy tắc sưu tầm",
+   "minutes": 7,
+   "summary": "Đọc theo bốn quy tắc của nhà sưu tầm thông minh.",
+   "blocks": [
+    {
+     "t": "shadow",
+     "title": "Four rules",
+     "items": [
+      {
+       "en": "Collect things that you are interested in.",
+       "ipa": "/kəˈlekt θɪŋz ðæt juː ɑːr ˈɪn.trə.stɪd ɪn/",
+       "vi": "Sưu tầm thứ bạn quan tâm. (Rule 1: Enjoy)"
+      },
+      {
+       "en": "Become an expert. Read a lot. Ask a lot of questions.",
+       "ipa": "/bɪˈkʌm ən ˈek.spɝːt | riːd ə lɑːt | æsk ə lɑːt əv ˈkwes.tʃənz/",
+       "vi": "Trở thành chuyên gia. Đọc nhiều. Hỏi nhiều. (Rule 2: Learn)"
+      },
+      {
+       "en": "Collect things in good condition.",
+       "ipa": "/kəˈlekt θɪŋz ɪn ɡʊd kənˈdɪʃ.ən/",
+       "vi": "Sưu tầm đồ tình trạng tốt. (Rule 3: Look for the best)"
+      },
+      {
+       "en": "Rare things are more valuable than common things.",
+       "ipa": "/rer θɪŋz ɑːr mɔːr ˈvæl.jə.bəl ðæn ˈkɑː.mən θɪŋz/",
+       "vi": "Đồ hiếm giá trị hơn đồ phổ biến. (Rule 4: Collect rare items)"
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Đọc <b>more valuable than</b> có hai chỗ nhấn: <b>MORE</b> và <b>VAL</b>-uable; <b>than</b> đọc nhẹ /ðæn/."
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "vi7",
+   "track": "vi",
+   "bai": 4,
+   "title": "Viết năm, ngày, thập niên bằng chữ",
+   "minutes": 8,
+   "summary": "Viết cách đọc của năm, ngày và thập niên.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Viết <b>cách đọc bằng chữ</b> (không dùng số)."
+    },
+    {
+     "t": "typein",
+     "title": "Viết bằng chữ",
+     "items": [
+      {
+       "q": "1925",
+       "ans": [
+        "nineteen twenty-five",
+        "nineteen twenty five"
+       ],
+       "say": "nineteen twenty-five",
+       "why": "1925: hai cặp số, nineteen | twenty-five."
+      },
+      {
+       "q": "1835",
+       "ans": [
+        "eighteen thirty-five",
+        "eighteen thirty five"
+       ],
+       "say": "eighteen thirty-five",
+       "why": "1835: eighteen | thirty-five."
+      },
+      {
+       "q": "2008",
+       "ans": [
+        "two thousand eight",
+        "two thousand and eight"
+       ],
+       "say": "two thousand eight",
+       "why": "2000–2009 đọc đầy đủ."
+      },
+      {
+       "q": "2023",
+       "ans": [
+        "twenty twenty-three",
+        "twenty twenty three",
+        "two thousand twenty-three",
+        "two thousand twenty three"
+       ],
+       "say": "twenty twenty-three",
+       "why": "Từ 2010 có hai cách."
+      },
+      {
+       "q": "the 1980s",
+       "ans": [
+        "the nineteen eighties"
+       ],
+       "say": "the nineteen eighties",
+       "why": "Thập niên: eighties, có s."
+      },
+      {
+       "q": "the 2000s",
+       "ans": [
+        "the two thousands"
+       ],
+       "say": "the two thousands",
+       "why": "the two thousands."
+      },
+      {
+       "q": "November 2nd, 2018",
+       "ans": [
+        "november second, twenty eighteen",
+        "november second twenty eighteen",
+        "november second, two thousand eighteen",
+        "november second two thousand eighteen"
+       ],
+       "say": "November second, twenty eighteen",
+       "why": "Tháng + số thứ tự + năm."
+      }
+     ]
+    }
+   ],
+   "unit": 2
+  },
+  {
+   "id": "vi8",
+   "track": "vi",
+   "bai": 1,
+   "title": "Điền từ vựng Unit 3 (Checking vocabulary)",
+   "minutes": 8,
+   "summary": "Sáu câu điền từ: sentimental, expert, condition, collection, worth, rare.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Chọn từ đúng cho mỗi chỗ trống (từ trong bài Antiques Roadshow)."
+    },
+    {
+     "t": "typein",
+     "title": "Checking vocabulary",
+     "items": [
+      {
+       "q": "This cup belonged to my mother, so it has ____ value.",
+       "ans": [
+        "sentimental"
+       ],
+       "why": "sentimental value = giá trị tình cảm (cốc của mẹ)."
+      },
+      {
+       "q": "An antiques ____ knows a lot about old objects.",
+       "ans": [
+        "expert"
+       ],
+       "why": "Chuyên gia (expert) biết nhiều về đồ cũ."
+      },
+      {
+       "q": "The toy has no broken parts and looks almost new. It is in excellent ____.",
+       "ans": [
+        "condition"
+       ],
+       "why": "in excellent condition = trong tình trạng rất tốt. Chỗ trống chỉ một từ."
+      },
+      {
+       "q": "These old coins form part of my ____.",
+       "ans": [
+        "collection"
+       ],
+       "why": "Tiền xu cổ là một phần bộ sưu tập (collection)."
+      },
+      {
+       "q": "The painting is ____ about $500.",
+       "ans": [
+        "worth"
+       ],
+       "why": "worth + số tiền: is worth about $500. (valued at cần hai từ, không điền vừa chỗ trống.)"
+      },
+      {
+       "q": "Only two copies of this stamp exist, so it is extremely ____.",
+       "ans": [
+        "rare"
+       ],
+       "why": "Rất ít bản = hiếm (rare)."
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "vi9",
+   "track": "vi",
+   "bai": 3,
+   "title": "Which rule? Gõ số quy tắc",
+   "minutes": 6,
+   "summary": "Gõ số quy tắc (1–4) hoặc tên quy tắc cho từng tình huống.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Gõ <b>số quy tắc</b> (1, 2, 3 hoặc 4) hoặc tên: Enjoy, Learn, Look for the best, Rare."
+    },
+    {
+     "t": "typein",
+     "title": "Which rule?",
+     "items": [
+      {
+       "q": "Lan reads books about coins and asks an expert questions.",
+       "ans": [
+        "2",
+        "rule 2",
+        "learn"
+       ],
+       "why": "Rule 2: Learn."
+      },
+      {
+       "q": "Hùng chooses postcards because he enjoys learning about places.",
+       "ans": [
+        "1",
+        "rule 1",
+        "enjoy"
+       ],
+       "why": "Rule 1: Enjoy (chọn vì thích)."
+      },
+      {
+       "q": "Cúc chooses the undamaged toy instead of a similar broken one.",
+       "ans": [
+        "3",
+        "rule 3",
+        "look for the best"
+       ],
+       "why": "Rule 3: Look for the best."
+      },
+      {
+       "q": "Tùng looks for a stamp that is difficult to find.",
+       "ans": [
+        "4",
+        "rule 4",
+        "rare",
+        "collect rare items"
+       ],
+       "why": "Rule 4: Collect rare items."
+      }
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "vi10",
+   "track": "vi",
+   "bai": 2,
+   "title": "Viết ý kiến: vì sao Antiques Roadshow được yêu thích",
+   "minutes": 10,
+   "summary": "Viết 2–3 câu về lý do chương trình có hàng triệu người xem.",
+   "blocks": [
+    {
+     "t": "write",
+     "title": "Your opinion",
+     "prompt": "Why do you think a show like Antiques Roadshow is so popular with millions of people? Viết 2–3 câu.",
+     "starters": [
+      "I think the show is popular because ...",
+      "People like to learn about ...",
+      "Also, anyone can ..."
+     ],
+     "model": "I think the show is popular because people like to learn about old things. Also, anyone can have a valuable item at home, so the show is exciting to watch."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tự kiểm tra",
+      "Gợi ý"
+     ],
+     "rows": [
+      [
+       "Có lý do với because?",
+       "because people like to learn about old things"
+      ],
+      [
+       "Có dùng từ của bài?",
+       "valuable, expert, collection, worth"
+      ]
+     ]
+    }
+   ],
+   "unit": 3
+  },
+  {
+   "id": "vi11",
+   "track": "vi",
+   "bai": 3,
+   "title": "Viết lời khuyên cho nhà sưu tầm mới",
+   "minutes": 10,
+   "summary": "Dựa vào bài Be a Smart Collector, viết 2–3 câu khuyên một nhà sưu tầm mới.",
+   "blocks": [
+    {
+     "t": "write",
+     "title": "Your advice",
+     "prompt": "Based on the article, what is one piece of advice you would give to a new collector? Viết 2–3 câu.",
+     "starters": [
+      "I would tell a new collector to ...",
+      "For example, ...",
+      "Then you can ..."
+     ],
+     "model": "I would tell a new collector to learn as much as possible. Read books and ask experts questions. Then you can choose valuable items."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tự kiểm tra",
+      "Gợi ý"
+     ],
+     "rows": [
+      [
+       "Có dùng I would tell ... to ...?",
+       "I would tell a new collector to learn"
+      ],
+      [
+       "Có chọn một quy tắc trong bài?",
+       "Enjoy / Learn / Look for the best / Rare"
+      ]
+     ]
+    }
+   ],
+   "unit": 3
   }
  ],
  "glossary": [
@@ -4191,6 +6532,246 @@ window.CONTENT = {
    "pos": "v",
    "ipa": "/ɪnˈdʒɔɪ/",
    "vi": "thưởng thức, thích"
+  },
+  {
+   "w": "guest",
+   "pos": "n",
+   "ipa": "/ɡest/",
+   "vi": "khách"
+  },
+  {
+   "w": "collect",
+   "pos": "v",
+   "ipa": "/kəˈlekt/",
+   "vi": "sưu tầm, thu thập"
+  },
+  {
+   "w": "collection",
+   "pos": "n",
+   "ipa": "/kəˈlek.ʃən/",
+   "vi": "bộ sưu tập"
+  },
+  {
+   "w": "jewelry",
+   "pos": "n",
+   "ipa": "/ˈdʒuː.əl.ri/",
+   "vi": "đồ trang sức"
+  },
+  {
+   "w": "antique",
+   "pos": "n / adj",
+   "ipa": "/ænˈtiːk/",
+   "vi": "đồ cổ; cổ"
+  },
+  {
+   "w": "item",
+   "pos": "n",
+   "ipa": "/ˈaɪ.t̬əm/",
+   "vi": "món đồ"
+  },
+  {
+   "w": "worth",
+   "pos": "adj",
+   "ipa": "/wɝːθ/",
+   "vi": "đáng giá"
+  },
+  {
+   "w": "expert",
+   "pos": "n",
+   "ipa": "/ˈek.spɝːt/",
+   "vi": "chuyên gia"
+  },
+  {
+   "w": "sentimental",
+   "pos": "adj",
+   "ipa": "/ˌsen.t̬əˈmen.t̬əl/",
+   "vi": "mang giá trị tình cảm"
+  },
+  {
+   "w": "condition",
+   "pos": "n",
+   "ipa": "/kənˈdɪʃ.ən/",
+   "vi": "tình trạng"
+  },
+  {
+   "w": "mint condition",
+   "pos": "phr",
+   "ipa": "/mɪnt kənˈdɪʃ.ən/",
+   "vi": "tình trạng như mới"
+  },
+  {
+   "w": "valuable",
+   "pos": "adj",
+   "ipa": "/ˈvæl.jə.bəl/",
+   "vi": "có giá trị, đáng giá"
+  },
+  {
+   "w": "value",
+   "pos": "v / n",
+   "ipa": "/ˈvæl.juː/",
+   "vi": "định giá; giá trị"
+  },
+  {
+   "w": "possession",
+   "pos": "n",
+   "ipa": "/pəˈzeʃ.ən/",
+   "vi": "đồ sở hữu, tài sản"
+  },
+  {
+   "w": "possess",
+   "pos": "v",
+   "ipa": "/pəˈzes/",
+   "vi": "sở hữu"
+  },
+  {
+   "w": "be interested in",
+   "pos": "phr",
+   "ipa": "/bi ˈɪn.trə.stɪd ɪn/",
+   "vi": "quan tâm đến"
+  },
+  {
+   "w": "similar",
+   "pos": "adj",
+   "ipa": "/ˈsɪm.ə.lɚ/",
+   "vi": "giống, tương tự"
+  },
+  {
+   "w": "rare",
+   "pos": "adj",
+   "ipa": "/rer/",
+   "vi": "hiếm"
+  },
+  {
+   "w": "audience",
+   "pos": "n",
+   "ipa": "/ˈɑː.di.əns/",
+   "vi": "khán giả"
+  },
+  {
+   "w": "viewer",
+   "pos": "n",
+   "ipa": "/ˈvjuː.ɚ/",
+   "vi": "người xem"
+  },
+  {
+   "w": "participant",
+   "pos": "n",
+   "ipa": "/pɑːrˈtɪs.ə.pənt/",
+   "vi": "người tham gia"
+  },
+  {
+   "w": "encourage",
+   "pos": "v",
+   "ipa": "/ɪnˈkɝː.ɪdʒ/",
+   "vi": "khuyến khích"
+  },
+  {
+   "w": "envelope",
+   "pos": "n",
+   "ipa": "/ˈen.və.loʊp/",
+   "vi": "phong bì"
+  },
+  {
+   "w": "oxygen",
+   "pos": "n",
+   "ipa": "/ˈɑːk.sɪ.dʒən/",
+   "vi": "khí oxy"
+  },
+  {
+   "w": "secret",
+   "pos": "n",
+   "ipa": "/ˈsiː.krət/",
+   "vi": "bí mật"
+  },
+  {
+   "w": "signed",
+   "pos": "adj",
+   "ipa": "/saɪnd/",
+   "vi": "có chữ ký"
+  },
+  {
+   "w": "baseball",
+   "pos": "n",
+   "ipa": "/ˈbeɪs.bɑːl/",
+   "vi": "bóng chày"
+  },
+  {
+   "w": "undamaged",
+   "pos": "adj",
+   "ipa": "/ʌnˈdæm.ɪdʒd/",
+   "vi": "không bị hư hại"
+  },
+  {
+   "w": "broken",
+   "pos": "adj",
+   "ipa": "/ˈbroʊ.kən/",
+   "vi": "bị hỏng, vỡ"
+  },
+  {
+   "w": "rule",
+   "pos": "n",
+   "ipa": "/ruːl/",
+   "vi": "quy tắc"
+  },
+  {
+   "w": "advise",
+   "pos": "v",
+   "ipa": "/ədˈvaɪz/",
+   "vi": "khuyên"
+  },
+  {
+   "w": "smart",
+   "pos": "adj",
+   "ipa": "/smɑːrt/",
+   "vi": "khôn ngoan, thông minh"
+  },
+  {
+   "w": "sensible",
+   "pos": "adj",
+   "ipa": "/ˈsen.sə.bəl/",
+   "vi": "biết suy xét, hợp lý"
+  },
+  {
+   "w": "well-informed",
+   "pos": "adj",
+   "ipa": "/ˌwel ɪnˈfɔːrmd/",
+   "vi": "am hiểu"
+  },
+  {
+   "w": "outcome",
+   "pos": "n",
+   "ipa": "/ˈaʊt.kʌm/",
+   "vi": "kết quả"
+  },
+  {
+   "w": "clue",
+   "pos": "n",
+   "ipa": "/kluː/",
+   "vi": "manh mối"
+  },
+  {
+   "w": "predict",
+   "pos": "v",
+   "ipa": "/prɪˈdɪkt/",
+   "vi": "dự đoán"
+  },
+  {
+   "w": "suggestion",
+   "pos": "n",
+   "ipa": "/səɡˈdʒes.tʃən/",
+   "vi": "lời gợi ý, đề xuất"
+  },
+  {
+   "w": "decade",
+   "pos": "n",
+   "ipa": "/ˈdek.eɪd/",
+   "vi": "thập niên"
+  },
+  {
+   "w": "fashionable",
+   "pos": "adj",
+   "ipa": "/ˈfæʃ.ən.ə.bəl/",
+   "vi": "hợp thời trang"
   }
  ],
  "sessions": [
@@ -4228,6 +6809,40 @@ window.CONTENT = {
     "vi4",
     "vi5",
     "vi6"
+   ]
+  },
+  {
+   "id": "s2",
+   "date": "2026-11-30",
+   "title": "Unit 3 – Antiques Roadshow (buổi 2)",
+   "summary": "Quy tắc đọc năm và thập niên, câu đố khởi động, từ vựng Unit 3, Reading 1 My Secret, suy luận kết quả, Reading 2 Be a Smart Collector.",
+   "steps": [
+    "do12",
+    "do13",
+    "do14",
+    "do15",
+    "do16",
+    "do17",
+    "do18",
+    "do19",
+    "do20",
+    "do21",
+    "do22",
+    "do23",
+    "do24",
+    "ng6",
+    "ng7",
+    "ng8",
+    "ng9",
+    "no7",
+    "no8",
+    "no9",
+    "no10",
+    "vi7",
+    "vi8",
+    "vi9",
+    "vi10",
+    "vi11"
    ]
   }
  ]
