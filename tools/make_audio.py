@@ -36,6 +36,8 @@ def add(w):
             extra[w] = ' '.join(ph + suf); return
 for it in items:
     for w in re.findall(r"[a-z']+", spoken(it['text']).lower()): add(w)
+# tên riêng Việt: phiên âm tay (Ho Chi Minh -> ho chee min; Phu Xuan -> foo swan)
+extra.update({'chee': 'ʧ ˈ i', 'foo': 'f ˈ u'})
 with open(LEX2, 'w', encoding='utf-8') as f:
     f.write(open(LEX, encoding='utf-8').read())
     for w, ph in extra.items(): f.write(w + ' ' + ph + '\n')

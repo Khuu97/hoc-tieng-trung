@@ -1,6 +1,6 @@
 import re
 from num2words import num2words
-ALIAS = {'herring': 'haring', 'hearing': 'haring', 'harry': 'haring', 'herrings': 'harings', 'harings': 'harings', 'harring': 'haring', 'aids': 'aids', 'aid': 'aids'}
+ALIAS = {'herring': 'haring', 'hearing': 'haring', 'harry': 'haring', 'herrings': 'harings', 'harings': 'harings', 'harring': 'haring', 'aids': 'aids', 'aid': 'aids', 'currie': 'curie', 'curry': 'curie', 'kuri': 'curie', 'cure': 'curie', 'chee': 'chi', 'minh': 'min', 'foo': 'phu', 'swan': 'xuan', 'swann': 'xuan'}
 _ORD = {}
 for _n in range(1, 101):
     _ORD[num2words(_n, to='ordinal')] = num2words(_n)
@@ -14,6 +14,7 @@ def _num(m):
 def spoken(t):
     """Văn bản đưa vào máy đọc: số, viết tắt đổi thành chữ để không bị bỏ sót."""
     t = t.replace('—', ', ').replace('→', ', ').replace('"', '').replace('↔', ' and ')
+    t = re.sub(r'Ho Chi Minh', 'Ho Chee Min', t); t = re.sub(r'Phu Xuan', 'Foo Swan', t)
     t = re.sub(r'\bNYC\b', 'N Y C', t); t = re.sub(r'\bUSA\b', 'U S A', t); t = re.sub(r'\bK\b', 'thousand', t)
     t = re.sub(r'(\d+)(st|nd|rd|th)\b', lambda m: num2words(int(m.group(1)), to='ordinal'), t)
     t = re.sub(r'\d[\d,]*', _num, t)

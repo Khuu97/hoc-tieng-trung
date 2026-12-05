@@ -3,7 +3,8 @@ window.CONTENT = {
  "title": "Unit 2 – Keith Haring",
  "lessons": {
   "2": "Unit 2 – Keith Haring",
-  "3": "Unit 3 – Collections (Antiques Roadshow)"
+  "3": "Unit 3 – Collections (Antiques Roadshow)",
+  "w3": "Writing 1 – Unit 3: Art for Everyone"
  },
  "tracks": {
   "do": {
@@ -5504,6 +5505,2572 @@ window.CONTENT = {
     }
    ],
    "unit": 3
+  },
+  {
+   "id": "do25",
+   "track": "do",
+   "bai": 1,
+   "title": "Mục tiêu bài Writing 1 – Unit 3",
+   "minutes": 4,
+   "summary": "Năm mục tiêu và trình tự bài: Art for Everyone.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Môn <b>Writing 1</b>, Unit 3: <b>Art for Everyone</b>. Chủ đề: <i>Writing about People and Their Lives</i> (viết về con người và cuộc đời họ). Bài này dạy viết câu đơn, câu nối, và viết một đoạn tiểu sử ngắn."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Main focus",
+      "Nội dung"
+     ],
+     "rows": [
+      [
+       "1",
+       "Time Order: trật tự thời gian"
+      ],
+      [
+       "2",
+       "Commas: dấu phẩy"
+      ],
+      [
+       "3",
+       "Writing Simple and Linked Sentences: câu đơn và câu nối"
+      ],
+      [
+       "4",
+       "Writing a Biography Paragraph: viết đoạn tiểu sử"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "5 mục tiêu (By the end of this lesson, students will be able to…)",
+     "items": [
+      {
+       "en": "Write simple sentences about someone's work and duties ↘.",
+       "say": "Write simple sentences about someone's work and duties.",
+       "ipa": "/raɪt ˈsɪmpl ˈsentənsɪz əˈbaʊt ˈsʌmwʌnz ˈwɜːrk ənd ˈduːtiz ↘/",
+       "vi": "Viết câu đơn về công việc và nhiệm vụ của một người."
+      },
+      {
+       "en": "Use time-order expressions to organize information ↘.",
+       "say": "Use time-order expressions to organize information.",
+       "ipa": "/juːz ˈtaɪm ˈɔːrdər ɪkˈspreʃnz tə ˈɔːrɡənaɪz ˌɪnfərˈmeɪʃn ↘/",
+       "vi": "Dùng từ chỉ trật tự thời gian để sắp xếp thông tin."
+      },
+      {
+       "en": "Use commas and other basic punctuation correctly ↘.",
+       "say": "Use commas and other basic punctuation correctly.",
+       "ipa": "/juːz ˈkɑːməz ənd ˈʌðər ˈbeɪsɪk ˌpʌŋktʃuˈeɪʃn kəˈrektli ↘/",
+       "vi": "Dùng dấu phẩy và các dấu câu cơ bản đúng cách."
+      },
+      {
+       "en": "Write linked sentences about people, jobs, and everyday activities ↘.",
+       "say": "Write linked sentences about people, jobs, and everyday activities.",
+       "ipa": "/raɪt ˈlɪŋkt ˈsentənsɪz əˈbaʊt ˈpiːpl ↗ ˈdʒɑːbz ↗ ənd ˈevrideɪ ækˈtɪvətiz ↘/",
+       "vi": "Viết câu nối về con người, công việc và hoạt động thường ngày."
+      },
+      {
+       "en": "Write a short biography paragraph ↘.",
+       "say": "Write a short biography paragraph.",
+       "ipa": "/raɪt ə ˈʃɔːrt baɪˈɑːɡrəfi ˈpærəɡræf ↘/",
+       "vi": "Viết một đoạn tiểu sử ngắn."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Trình tự bài (Suggested lesson sequence)",
+      "Nội dung"
+     ],
+     "rows": [
+      [
+       "1",
+       "Introduction: Art for Everyone; famous people warm-up"
+      ],
+      [
+       "2",
+       "3.1 Time Order"
+      ],
+      [
+       "3",
+       "3.2 Commas and basic punctuation"
+      ],
+      [
+       "4",
+       "Practice: simple sentences, linked sentences, punctuation"
+      ],
+      [
+       "5",
+       "Assignment: write a biography paragraph"
+      ]
+     ]
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "do26",
+   "track": "do",
+   "bai": 1,
+   "title": "Warm-up: Famous people",
+   "minutes": 6,
+   "summary": "Leonardo da Vinci, Marie Curie, Charlie Chaplin: ai, nổi tiếng vì gì, sinh ở đâu.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Nhìn ảnh và nói với bạn: <b>Who are they? What are they famous for? Where were they born? What did they do in their lives?</b> Dưới đây là thông tin của ba người."
+    },
+    {
+     "t": "lines",
+     "title": "Who are they?",
+     "items": [
+      {
+       "en": "Leonardo da Vinci: Italian artist, inventor, and scientist; born in Vinci, Italy, in 1452; famous for the Mona Lisa ↘.",
+       "say": "Leonardo da Vinci: Italian artist, inventor, and scientist; born in Vinci, Italy, in 1452; famous for the Mona Lisa.",
+       "ipa": "/ˌliːəˈnɑːrdoʊ də ˈvɪntʃi/ ɪˈtæljən ˈɑːrtɪst ↗ ɪnˈventər ↗ ənd ˈsaɪəntɪst ↘ | ˈbɔːrn ɪn ˈvɪntʃi ˈɪtəli ɪn ˌfɔːrˈtiːn ˈfɪfti tuː | ˈfeɪməs fər ðə ˌmoʊnə ˈliːzə ↘/",
+       "vi": "Leonardo da Vinci: nghệ sĩ, nhà phát minh, nhà khoa học người Ý; sinh ở Vinci, Ý, năm 1452; nổi tiếng với bức Mona Lisa."
+      },
+      {
+       "en": "Marie Curie: physicist and chemist; born in Warsaw, Poland, in 1867; researched radioactivity and won two Nobel Prizes ↘.",
+       "say": "Marie Curie: physicist and chemist; born in Warsaw, Poland, in 1867; researched radioactivity and won two Nobel Prizes.",
+       "ipa": "/məˈriː ˈkjʊri/ ˈfɪzɪsɪst ənd ˈkemɪst ↘ | ˈbɔːrn ɪn ˈwɔːrsɔː ˈpoʊlənd ɪn ˌeɪˈtiːn ˈsɪksti ˈsevn | rɪˈsɜːrtʃt ˌreɪdioʊækˈtɪvəti ənd wʌn tuː noʊˈbel ˈpraɪzɪz ↘/",
+       "vi": "Marie Curie: nhà vật lý và hóa học; sinh ở Warsaw, Ba Lan, năm 1867; nghiên cứu phóng xạ và giành hai giải Nobel."
+      },
+      {
+       "en": "Charlie Chaplin: British actor, filmmaker, and comedian; born in London, England, in 1889; famous for silent comedy films ↘.",
+       "say": "Charlie Chaplin: British actor, filmmaker, and comedian; born in London, England, in 1889; famous for silent comedy films.",
+       "ipa": "/ˈtʃɑːrli ˈtʃæplɪn/ ˈbrɪtɪʃ ˈæktər ↗ ˈfɪlmˌmeɪkər ↗ ənd kəˈmiːdiən ↘ | ˈbɔːrn ɪn ˈlʌndən ˈɪŋɡlənd ɪn ˌeɪˈtiːn ˈeɪti naɪn | ˈfeɪməs fər ˈsaɪlənt ˈkɑːmədi fɪlmz ↘/",
+       "vi": "Charlie Chaplin: diễn viên, nhà làm phim và diễn viên hài người Anh; sinh ở London, Anh, năm 1889; nổi tiếng với phim hài câm."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "<b>Today</b> (hôm nay): ta sẽ sắp xếp thông tin bằng <b>TIME ORDER</b> và dùng <b>COMMAS</b> đúng khi viết về cuộc đời một người. Khung nói của slide: <i>First, … Then, … After that, … Finally, …</i>"
+    }
+   ],
+   "unit": "w3",
+   "cards": [
+    {
+     "id": "w3_biography",
+     "front": "biography",
+     "ipa": "/baɪˈɑːɡrəfi/",
+     "vi": "Tiểu sử"
+    },
+    {
+     "id": "w3_famous for",
+     "front": "famous for",
+     "ipa": "/ˈfeɪməs fər/",
+     "vi": "Nổi tiếng vì"
+    },
+    {
+     "id": "w3_inventor",
+     "front": "inventor",
+     "ipa": "/ɪnˈventər/",
+     "vi": "Nhà phát minh"
+    }
+   ]
+  },
+  {
+   "id": "do27",
+   "track": "do",
+   "bai": 2,
+   "title": "Time order là gì? Các từ chỉ trật tự",
+   "minutes": 6,
+   "summary": "Định nghĩa time order và 12 từ chia theo Beginning, Middle, Ending.",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": "What is time order?",
+     "items": [
+      {
+       "en": "Time order is a way of organizing information according to when events happen ↘.",
+       "say": "Time order is a way of organizing information according to when events happen.",
+       "ipa": "/ˈtaɪm ˈɔːrdər ɪz ə ˈweɪ əv ˈɔːrɡənaɪzɪŋ ˌɪnfərˈmeɪʃn əˈkɔːrdɪŋ tə ˈwen ɪˈvents ˈhæpən ↘/",
+       "vi": "Trật tự thời gian là cách sắp xếp thông tin theo thời điểm các sự việc xảy ra."
+      },
+      {
+       "en": "We use time-order words to describe events and activities in chronological order ↘.",
+       "say": "We use time-order words to describe events and activities in chronological order.",
+       "ipa": "/wi ˈjuːz ˈtaɪm ˈɔːrdər ˈwɜːrdz tə dɪˈskraɪb ɪˈvents ənd ækˈtɪvətiz ɪn ˌkrɑːnəˈlɑːdʒɪkl ˈɔːrdər ↘/",
+       "vi": "Ta dùng từ chỉ trật tự thời gian để mô tả sự kiện và hoạt động theo thứ tự thời gian."
+      }
+     ]
+    },
+    {
+     "t": "vocab",
+     "title": "1. Beginning (mở đầu)",
+     "items": [
+      {
+       "w": "First",
+       "pos": "adv",
+       "ipa": "/fɜːrst/",
+       "vi": "Đầu tiên"
+      },
+      {
+       "w": "At first",
+       "pos": "adv",
+       "ipa": "/æt ˈfɜːrst/",
+       "vi": "Lúc đầu"
+      },
+      {
+       "w": "Initially",
+       "pos": "adv",
+       "ipa": "/ɪˈnɪʃəli/",
+       "vi": "Ban đầu"
+      },
+      {
+       "w": "In the beginning",
+       "pos": "adv",
+       "ipa": "/ɪn ðə bɪˈɡɪnɪŋ/",
+       "vi": "Ở phần đầu"
+      }
+     ]
+    },
+    {
+     "t": "vocab",
+     "title": "2. Middle (giữa)",
+     "items": [
+      {
+       "w": "Then",
+       "pos": "adv",
+       "ipa": "/ðen/",
+       "vi": "Sau đó"
+      },
+      {
+       "w": "Next",
+       "pos": "adv",
+       "ipa": "/nekst/",
+       "vi": "Tiếp theo"
+      },
+      {
+       "w": "After that",
+       "pos": "adv",
+       "ipa": "/ˈæftər ðæt/",
+       "vi": "Sau đó nữa"
+      },
+      {
+       "w": "Later",
+       "pos": "adv",
+       "ipa": "/ˈleɪtər/",
+       "vi": "Về sau"
+      }
+     ]
+    },
+    {
+     "t": "vocab",
+     "title": "3. Ending (kết)",
+     "items": [
+      {
+       "w": "Finally",
+       "pos": "adv",
+       "ipa": "/ˈfaɪnəli/",
+       "vi": "Cuối cùng"
+      },
+      {
+       "w": "In the end",
+       "pos": "adv",
+       "ipa": "/ɪn ði ˈend/",
+       "vi": "Rốt cuộc"
+      },
+      {
+       "w": "Eventually",
+       "pos": "adv",
+       "ipa": "/ɪˈventʃuəli/",
+       "vi": "Sau cùng, rồi cũng"
+      },
+      {
+       "w": "At last",
+       "pos": "adv",
+       "ipa": "/æt ˈlæst/",
+       "vi": "Cuối cùng thì (chờ mãi mới được)"
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "<b>First</b> đứng đầu bài, <b>Then / Next / After that / Later</b> ở giữa, <b>Finally / In the end / Eventually / At last</b> đứng cuối. Từ <b>Finally</b> chỉ dùng một lần trong một đoạn."
+    }
+   ],
+   "unit": "w3",
+   "cards": [
+    {
+     "id": "w3_first",
+     "front": "first",
+     "ipa": "/fɜːrst/",
+     "vi": "Đầu tiên"
+    },
+    {
+     "id": "w3_then",
+     "front": "then",
+     "ipa": "/ðen/",
+     "vi": "Sau đó"
+    },
+    {
+     "id": "w3_next",
+     "front": "next",
+     "ipa": "/nekst/",
+     "vi": "Tiếp theo"
+    },
+    {
+     "id": "w3_after that",
+     "front": "after that",
+     "ipa": "/ˈæftər ðæt/",
+     "vi": "Sau đó nữa"
+    },
+    {
+     "id": "w3_finally",
+     "front": "finally",
+     "ipa": "/ˈfaɪnəli/",
+     "vi": "Cuối cùng"
+    },
+    {
+     "id": "w3_eventually",
+     "front": "eventually",
+     "ipa": "/ɪˈventʃuəli/",
+     "vi": "Sau cùng, rồi cũng"
+    }
+   ]
+  },
+  {
+   "id": "do28",
+   "track": "do",
+   "bai": 2,
+   "title": "Đặt từ chỉ thời gian vào câu",
+   "minutes": 6,
+   "summary": "Mẫu: time expression + comma + subject + verb + complement.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<b>Mẫu câu:</b> Time expression + comma + subject + verb + complement. Ví dụ: <i>First, Marie Curie studied physics.</i>"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Thành phần",
+      "First, Marie Curie studied physics."
+     ],
+     "rows": [
+      [
+       "Time expression",
+       "First"
+      ],
+      [
+       "Comma",
+       ","
+      ],
+      [
+       "Subject",
+       "Marie Curie"
+      ],
+      [
+       "Verb",
+       "studied"
+      ],
+      [
+       "Complement",
+       "physics"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Examples",
+     "items": [
+      {
+       "en": "First, Marie Curie studied physics ↘.",
+       "say": "First, Marie Curie studied physics.",
+       "ipa": "/ˈfɜːrst ↗ məˈriː ˈkjʊri ˈstʌdid ˈfɪzɪks ↘/",
+       "vi": "Đầu tiên, Marie Curie học vật lý."
+      },
+      {
+       "en": "Then, she moved to Paris ↘.",
+       "say": "Then, she moved to Paris.",
+       "ipa": "/ˈðen ↗ ʃi ˈmuːvd tə ˈpærɪs ↘/",
+       "vi": "Sau đó, bà chuyển đến Paris."
+      },
+      {
+       "en": "After that, she continued her scientific research ↘.",
+       "say": "After that, she continued her scientific research.",
+       "ipa": "/ˈæftər ˈðæt ↗ ʃi kənˈtɪnjuːd hər ˌsaɪənˈtɪfɪk rɪˈsɜːrtʃ ↘/",
+       "vi": "Tiếp theo, bà tiếp tục nghiên cứu khoa học."
+      },
+      {
+       "en": "Finally, she won two Nobel Prizes ↘.",
+       "say": "Finally, she won two Nobel Prizes.",
+       "ipa": "/ˈfaɪnəli ↗ ʃi ˈwʌn tuː noʊˈbel ˈpraɪzɪz ↘/",
+       "vi": "Cuối cùng, bà giành hai giải Nobel."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "<b>Ghi nhớ:</b> dấu phẩy thường đứng sau từ chỉ thời gian ở <b>đầu câu</b>. Từ <b>later</b> giữa câu (<i>…studied in Poland and later moved to Paris</i>) thì <b>không</b> có dấu phẩy."
+    },
+    {
+     "t": "lines",
+     "title": "Câu mẫu có đủ 5 thành phần (ví dụ thêm)",
+     "items": [
+      {
+       "en": "Then, Leonardo da Vinci painted the Mona Lisa ↘.",
+       "say": "Then, Leonardo da Vinci painted the Mona Lisa.",
+       "ipa": "/ˈðen ↗ ˌliːəˈnɑːrdoʊ də ˈvɪntʃi ˈpeɪntɪd ðə ˌmoʊnə ˈliːzə ↘/",
+       "vi": "Sau đó, Leonardo da Vinci vẽ bức Mona Lisa."
+      },
+      {
+       "en": "After that, Charlie Chaplin made silent comedy films ↘.",
+       "say": "After that, Charlie Chaplin made silent comedy films.",
+       "ipa": "/ˈæftər ˈðæt ↗ ˈtʃɑːrli ˈtʃæplɪn ˈmeɪd ˈsaɪlənt ˈkɑːmədi fɪlmz ↘/",
+       "vi": "Sau đó, Charlie Chaplin làm các bộ phim hài câm."
+      }
+     ]
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "do29",
+   "track": "do",
+   "bai": 2,
+   "title": "Sắp xếp sự kiện theo trình tự: dòng thời gian",
+   "minutes": 6,
+   "summary": "Birth, Education, Career, Achievement và đoạn nối bằng First, Then, After that, Finally.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Ví dụ một đời người: 4 mốc theo thứ tự thời gian."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mốc",
+      "Giai đoạn",
+      "Câu"
+     ],
+     "rows": [
+      [
+       "1990",
+       "Birth",
+       "She was born in Hanoi."
+      ],
+      [
+       "2008",
+       "Education",
+       "She graduated from high school."
+      ],
+      [
+       "2012",
+       "Career",
+       "She started working as a teacher."
+      ],
+      [
+       "2020",
+       "Achievement",
+       "She received an award for her work."
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Từng câu",
+     "items": [
+      {
+       "en": "She was born in Hanoi ↘.",
+       "say": "She was born in Hanoi.",
+       "ipa": "/ʃi wəz ˈbɔːrn ɪn hɑːˈnɔɪ ↘/",
+       "vi": "Cô ấy sinh ra ở Hà Nội."
+      },
+      {
+       "en": "She graduated from high school ↘.",
+       "say": "She graduated from high school.",
+       "ipa": "/ʃi ˈɡrædʒueɪtɪd frəm ˈhaɪ skuːl ↘/",
+       "vi": "Cô ấy tốt nghiệp trung học phổ thông."
+      },
+      {
+       "en": "She started working as a teacher ↘.",
+       "say": "She started working as a teacher.",
+       "ipa": "/ʃi ˈstɑːrtɪd ˈwɜːrkɪŋ æz ə ˈtiːtʃər ↘/",
+       "vi": "Cô ấy bắt đầu làm giáo viên."
+      },
+      {
+       "en": "She received an award for her work ↘.",
+       "say": "She received an award for her work.",
+       "ipa": "/ʃi rɪˈsiːvd ən əˈwɔːrd fər hɜːr ˈwɜːrk ↘/",
+       "vi": "Cô ấy nhận giải thưởng cho công việc của mình."
+      }
+     ]
+    },
+    {
+     "t": "reading",
+     "title": "Ghép thành đoạn (ví dụ thêm)",
+     "sents": [
+      {
+       "en": "First, she was born in Hanoi in 1990.",
+       "vi": "Đầu tiên, cô ấy sinh ra ở Hà Nội năm 1990."
+      },
+      {
+       "en": "Then, she graduated from high school in 2008.",
+       "vi": "Sau đó, cô tốt nghiệp THPT năm 2008."
+      },
+      {
+       "en": "After that, she started working as a teacher in 2012.",
+       "vi": "Tiếp theo, cô bắt đầu làm giáo viên năm 2012."
+      },
+      {
+       "en": "Finally, she received an award for her work in 2020.",
+       "vi": "Cuối cùng, cô nhận giải thưởng cho công việc năm 2020."
+      }
+     ]
+    }
+   ],
+   "unit": "w3",
+   "cards": [
+    {
+     "id": "w3_graduate",
+     "front": "graduate",
+     "ipa": "/ˈɡrædʒueɪt/",
+     "vi": "Tốt nghiệp"
+    },
+    {
+     "id": "w3_award",
+     "front": "award",
+     "ipa": "/əˈwɔːrd/",
+     "vi": "Giải thưởng"
+    }
+   ]
+  },
+  {
+   "id": "do30",
+   "track": "do",
+   "bai": 3,
+   "title": "Dấu phẩy là gì? Bốn cách dùng",
+   "minutes": 6,
+   "summary": "Định nghĩa dấu phẩy, 4 cách dùng chính và so sánh First she / First, she.",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": "What is a comma?",
+     "items": [
+      {
+       "en": "A comma is a punctuation mark used to separate information and make sentences easier to understand ↘.",
+       "say": "A comma is a punctuation mark used to separate information and make sentences easier to understand.",
+       "ipa": "/ə ˈkɑːmə ɪz ə ˌpʌŋktʃuˈeɪʃn ˈmɑːrk ˈjuːzd tə ˈsepəreɪt ˌɪnfərˈmeɪʃn ənd ˈmeɪk ˈsentənsɪz ˈiːziər tə ˌʌndərˈstænd ↘/",
+       "vi": "Dấu phẩy (,) là dấu câu dùng để tách thông tin và giúp câu dễ hiểu hơn."
+      }
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Main uses of commas (4 cách dùng chính)",
+     "items": [
+      {
+       "en": "After introductory words and expressions ↘.",
+       "say": "After introductory words and expressions.",
+       "ipa": "/ˈæftər ˌɪntrəˈdʌktəri ˈwɜːrdz ənd ɪkˈspreʃnz ↘/",
+       "vi": "Sau từ hoặc cụm mở đầu câu."
+      },
+      {
+       "en": "To separate items in a list ↘.",
+       "say": "To separate items in a list.",
+       "ipa": "/tə ˈsepəreɪt ˈaɪtəmz ɪn ə ˈlɪst ↘/",
+       "vi": "Để ngăn cách các mục trong danh sách."
+      },
+      {
+       "en": "To separate dates and places in certain expressions ↘.",
+       "say": "To separate dates and places in certain expressions.",
+       "ipa": "/tə ˈsepəreɪt ˈdeɪts ənd ˈpleɪsɪz ɪn ˈsɜːrtn ɪkˈspreʃnz ↘/",
+       "vi": "Để tách ngày tháng và địa điểm trong một số cách diễn đạt."
+      },
+      {
+       "en": "To separate clauses when appropriate ↘.",
+       "say": "To separate clauses when appropriate.",
+       "ipa": "/tə ˈsepəreɪt ˈklɔːzɪz wen əˈproʊpriət ↘/",
+       "vi": "Để tách các mệnh đề khi cần."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cách dùng",
+      "Ví dụ (thêm)",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "1. Sau từ mở đầu",
+       "<b>First,</b> she studied physics.",
+       "Đầu tiên, cô ấy học vật lý."
+      ],
+      [
+       "2. Danh sách",
+       "She bought apples<b>,</b> bananas<b>,</b> and oranges.",
+       "Cô ấy mua táo, chuối và cam."
+      ],
+      [
+       "3. Ngày và địa điểm",
+       "He was born in London<b>,</b> England<b>,</b> in 1889.",
+       "Ông sinh ra ở London, Anh, năm 1889."
+      ],
+      [
+       "4. Tách mệnh đề",
+       "She studied hard<b>,</b> and she passed the exam.",
+       "Cô học chăm chỉ, và cô đỗ kỳ thi."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>Using commas in time-order expressions:</b> Use a comma after an introductory time-order expression."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Câu",
+      "Nhận xét"
+     ],
+     "rows": [
+      [
+       "❌",
+       "First she studied English.",
+       "Thiếu dấu phẩy"
+      ],
+      [
+       "✅",
+       "First, she studied English.",
+       "Correct punctuation"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Examples",
+     "items": [
+      {
+       "en": "First, she studied English ↘.",
+       "say": "First, she studied English.",
+       "ipa": "/ˈfɜːrst ↗ ʃi ˈstʌdid ˈɪŋɡlɪʃ ↘/",
+       "vi": "Đầu tiên, cô ấy học tiếng Anh."
+      },
+      {
+       "en": "Next, she learned how to write ↘.",
+       "say": "Next, she learned how to write.",
+       "ipa": "/ˈnekst ↗ ʃi ˈlɜːrnd haʊ tə ˈraɪt ↘/",
+       "vi": "Tiếp theo, cô ấy học cách viết."
+      },
+      {
+       "en": "After that, she practiced every day ↘.",
+       "say": "After that, she practiced every day.",
+       "ipa": "/ˈæftər ˈðæt ↗ ʃi ˈpræktɪst ˈevri deɪ ↘/",
+       "vi": "Sau đó, cô ấy luyện tập mỗi ngày."
+      },
+      {
+       "en": "Finally, she became a writer ↘.",
+       "say": "Finally, she became a writer.",
+       "ipa": "/ˈfaɪnəli ↗ ʃi bɪˈkeɪm ə ˈraɪtər ↘/",
+       "vi": "Cuối cùng, cô ấy trở thành nhà văn."
+      }
+     ]
+    }
+   ],
+   "unit": "w3",
+   "cards": [
+    {
+     "id": "w3_comma",
+     "front": "comma",
+     "ipa": "/ˈkɑːmə/",
+     "vi": "Dấu phẩy"
+    },
+    {
+     "id": "w3_punctuation",
+     "front": "punctuation",
+     "ipa": "/ˌpʌŋktʃuˈeɪʃn/",
+     "vi": "Dấu câu"
+    },
+    {
+     "id": "w3_introductory",
+     "front": "introductory",
+     "ipa": "/ˌɪntrəˈdʌktəri/",
+     "vi": "Mở đầu"
+    },
+    {
+     "id": "w3_clause",
+     "front": "clause",
+     "ipa": "/klɔːz/",
+     "vi": "Mệnh đề"
+    }
+   ]
+  },
+  {
+   "id": "do31",
+   "track": "do",
+   "bai": 3,
+   "title": "Dấu phẩy trong danh sách",
+   "minutes": 5,
+   "summary": "Từ ba mục trở lên: phẩy giữa các mục, có and trước mục cuối.",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": "Using commas in a list",
+     "items": [
+      {
+       "en": "Use commas to separate three or more items in a list ↘.",
+       "say": "Use commas to separate three or more items in a list.",
+       "ipa": "/ˈjuːz ˈkɑːməz tə ˈsepəreɪt ˈθriː ɔːr ˈmɔːr ˈaɪtəmz ɪn ə ˈlɪst ↘/",
+       "vi": "Dùng dấu phẩy để ngăn cách từ ba mục trở lên trong danh sách."
+      }
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Examples",
+     "items": [
+      {
+       "en": "She teaches English, French, and Japanese ↘.",
+       "say": "She teaches English, French, and Japanese.",
+       "ipa": "/ʃi ˈtiːtʃɪz ˈɪŋɡlɪʃ ↗ ˈfrentʃ ↗ ənd ˌdʒæpəˈniːz ↘/",
+       "vi": "Cô ấy dạy tiếng Anh, tiếng Pháp và tiếng Nhật."
+      },
+      {
+       "en": "He enjoys reading, painting, and listening to music ↘.",
+       "say": "He enjoys reading, painting, and listening to music.",
+       "ipa": "/hi ɪnˈdʒɔɪz ˈriːdɪŋ ↗ ˈpeɪntɪŋ ↗ ənd ˈlɪsnɪŋ tə ˈmjuːzɪk ↘/",
+       "vi": "Anh ấy thích đọc sách, vẽ tranh và nghe nhạc."
+      },
+      {
+       "en": "Her duties include teaching students, preparing lessons, and marking assignments ↘.",
+       "say": "Her duties include teaching students, preparing lessons, and marking assignments.",
+       "ipa": "/hɜːr ˈduːtiz ɪnˈkluːd ˈtiːtʃɪŋ ˈstuːdnts ↗ prɪˈperɪŋ ˈlesnz ↗ ənd ˈmɑːrkɪŋ əˈsaɪnmənts ↘/",
+       "vi": "Nhiệm vụ của cô ấy gồm dạy học sinh, chuẩn bị bài học và chấm bài tập."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mục 1",
+      ",",
+      "Mục 2",
+      ", and",
+      "Mục 3"
+     ],
+     "rows": [
+      [
+       "English",
+       ",",
+       "French",
+       ", and",
+       "Japanese"
+      ],
+      [
+       "reading",
+       ",",
+       "painting",
+       ", and",
+       "listening to music"
+      ],
+      [
+       "teaching students",
+       ",",
+       "preparing lessons",
+       ", and",
+       "marking assignments"
+      ]
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Slide dùng dấu phẩy <b>trước and</b> (Oxford comma). Các mục trong danh sách phải <b>cùng dạng</b>: reading, painting, listening đều là V-ing."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "do32",
+   "track": "do",
+   "bai": 3,
+   "title": "Các dấu câu cơ bản",
+   "minutes": 5,
+   "summary": "Full stop, comma, question mark, exclamation mark.",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Dấu",
+      "Name",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       ".",
+       "Full stop (dấu chấm)",
+       "End a statement",
+       "She is a teacher."
+      ],
+      [
+       ",",
+       "Comma (dấu phẩy)",
+       "Separate information",
+       "First, she studied art."
+      ],
+      [
+       "?",
+       "Question mark (dấu hỏi)",
+       "End a question",
+       "Where was she born?"
+      ],
+      [
+       "!",
+       "Exclamation mark (dấu chấm than)",
+       "Express strong feelings",
+       "What a beautiful painting!"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Examples",
+     "items": [
+      {
+       "en": "She is a teacher ↘.",
+       "say": "She is a teacher.",
+       "ipa": "/ʃi ɪz ə ˈtiːtʃər ↘/",
+       "vi": "Cô ấy là giáo viên."
+      },
+      {
+       "en": "First, she studied art ↘.",
+       "say": "First, she studied art.",
+       "ipa": "/ˈfɜːrst ↗ ʃi ˈstʌdid ˈɑːrt ↘/",
+       "vi": "Đầu tiên, cô ấy học mỹ thuật."
+      },
+      {
+       "en": "Where was she born ↘?",
+       "say": "Where was she born?",
+       "ipa": "/ˈwer wəz ʃi ˈbɔːrn ↘/",
+       "vi": "Cô ấy sinh ra ở đâu?"
+      },
+      {
+       "en": "What a beautiful painting ↘!",
+       "say": "What a beautiful painting!",
+       "ipa": "/wʌt ə ˈbjuːtɪfl ⬆ ˈpeɪntɪŋ ↘/",
+       "vi": "Bức tranh đẹp quá!"
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Giọng: câu khẳng định xuống giọng ↘; từ trước dấu phẩy lên nhẹ ↗; câu hỏi có <b>Where/What…</b> vẫn xuống giọng ↘ (câu hỏi Yes/No mới lên giọng); câu cảm thán nhấn mạnh ⬆ rồi xuống ↘. <b>Full stop</b> là Anh-Anh, Anh-Mỹ gọi là <b>period</b>."
+    },
+    {
+     "t": "p",
+     "html": "<b>Practice 3: Add the correct punctuation.</b> Bài tập viết lại câu cho đúng dấu câu nằm ở bước Viết (vi14)."
+    }
+   ],
+   "unit": "w3",
+   "cards": [
+    {
+     "id": "w3_full stop",
+     "front": "full stop",
+     "ipa": "/ˌfʊl ˈstɑːp/",
+     "vi": "Dấu chấm"
+    },
+    {
+     "id": "w3_question mark",
+     "front": "question mark",
+     "ipa": "/ˈkwestʃən mɑːrk/",
+     "vi": "Dấu hỏi"
+    },
+    {
+     "id": "w3_exclamation mark",
+     "front": "exclamation mark",
+     "ipa": "/ˌekskləˈmeɪʃn mɑːrk/",
+     "vi": "Dấu chấm than"
+    }
+   ]
+  },
+  {
+   "id": "do33",
+   "track": "do",
+   "bai": 4,
+   "title": "Viết về công việc và nhiệm vụ",
+   "minutes": 6,
+   "summary": "Teacher, Doctor, Artist, Photographer, Journalist, Engineer và duties.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<b>Writing about someone's work and duties.</b> Mẫu: <b>A/An + nghề + động từ thêm -s/-es + bổ ngữ</b>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Nghề",
+      "Nhiệm vụ",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Teacher",
+       "Teach students",
+       "Giáo viên: dạy học sinh"
+      ],
+      [
+       "Doctor",
+       "Examine patients",
+       "Bác sĩ: khám bệnh nhân"
+      ],
+      [
+       "Artist",
+       "Create paintings",
+       "Họa sĩ: sáng tác tranh"
+      ],
+      [
+       "Photographer",
+       "Take photographs",
+       "Nhiếp ảnh gia: chụp ảnh"
+      ],
+      [
+       "Journalist",
+       "Write articles",
+       "Nhà báo: viết bài"
+      ],
+      [
+       "Engineer",
+       "Design machines",
+       "Kỹ sư: thiết kế máy móc"
+      ]
+     ]
+    },
+    {
+     "t": "vocab",
+     "title": "Nghề nghiệp (Jobs)",
+     "items": [
+      {
+       "w": "teacher",
+       "pos": "n",
+       "ipa": "/ˈtiːtʃər/",
+       "vi": "Giáo viên"
+      },
+      {
+       "w": "doctor",
+       "pos": "n",
+       "ipa": "/ˈdɑːktər/",
+       "vi": "Bác sĩ"
+      },
+      {
+       "w": "artist",
+       "pos": "n",
+       "ipa": "/ˈɑːrtɪst/",
+       "vi": "Họa sĩ, nghệ sĩ"
+      },
+      {
+       "w": "photographer",
+       "pos": "n",
+       "ipa": "/fəˈtɑːɡrəfər/",
+       "vi": "Nhiếp ảnh gia"
+      },
+      {
+       "w": "journalist",
+       "pos": "n",
+       "ipa": "/ˈdʒɜːrnəlɪst/",
+       "vi": "Nhà báo"
+      },
+      {
+       "w": "engineer",
+       "pos": "n",
+       "ipa": "/ˌendʒɪˈnɪr/",
+       "vi": "Kỹ sư"
+      }
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Examples",
+     "items": [
+      {
+       "en": "A teacher prepares lessons and teaches students ↘.",
+       "say": "A teacher prepares lessons and teaches students.",
+       "ipa": "/ə ˈtiːtʃər prɪˈperz ˈlesnz ↗ ənd ˈtiːtʃɪz ˈstuːdnts ↘/",
+       "vi": "Giáo viên chuẩn bị bài học và dạy học sinh."
+      },
+      {
+       "en": "A doctor examines patients and gives medical advice ↘.",
+       "say": "A doctor examines patients and gives medical advice.",
+       "ipa": "/ə ˈdɑːktər ɪɡˈzæmɪnz ˈpeɪʃnts ↗ ənd ɡɪvz ˈmedɪkl ədˈvaɪs ↘/",
+       "vi": "Bác sĩ khám bệnh nhân và đưa ra lời khuyên y tế."
+      },
+      {
+       "en": "An artist creates paintings and displays them in galleries ↘.",
+       "say": "An artist creates paintings and displays them in galleries.",
+       "ipa": "/ən ˈɑːrtɪst kriˈeɪts ˈpeɪntɪŋz ↗ ənd dɪˈspleɪz ðəm ɪn ˈɡæləriz ↘/",
+       "vi": "Họa sĩ sáng tác tranh và trưng bày chúng trong các phòng tranh."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Chủ ngữ số ít (a teacher, a doctor) thì động từ thêm <b>-s/-es</b>: prepares, teaches, examines. Dùng <b>an</b> trước nguyên âm: <b>an</b> artist, <b>an</b> engineer. Nối <b>hai</b> việc bằng and thì không cần dấu phẩy."
+    }
+   ],
+   "unit": "w3",
+   "cards": [
+    {
+     "id": "w3_duty",
+     "front": "duty",
+     "ipa": "/ˈduːti/",
+     "vi": "Nhiệm vụ"
+    },
+    {
+     "id": "w3_examine",
+     "front": "examine",
+     "ipa": "/ɪɡˈzæmɪn/",
+     "vi": "Khám, kiểm tra"
+    },
+    {
+     "id": "w3_photographer",
+     "front": "photographer",
+     "ipa": "/fəˈtɑːɡrəfər/",
+     "vi": "Nhiếp ảnh gia"
+    },
+    {
+     "id": "w3_journalist",
+     "front": "journalist",
+     "ipa": "/ˈdʒɜːrnəlɪst/",
+     "vi": "Nhà báo"
+    },
+    {
+     "id": "w3_engineer",
+     "front": "engineer",
+     "ipa": "/ˌendʒɪˈnɪr/",
+     "vi": "Kỹ sư"
+    }
+   ]
+  },
+  {
+   "id": "do34",
+   "track": "do",
+   "bai": 4,
+   "title": "Nối câu thành đoạn: And, But, Because, So",
+   "minutes": 6,
+   "summary": "Năm từ nối và ví dụ Mary the artist (câu đơn so với bản nối).",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": "Connecting sentences into a paragraph",
+     "items": [
+      {
+       "en": "We can connect simple sentences using linking words ↘.",
+       "say": "We can connect simple sentences using linking words.",
+       "ipa": "/wi kæn kəˈnekt ˈsɪmpl ˈsentənsɪz ˈjuːzɪŋ ˈlɪŋkɪŋ ˈwɜːrdz ↘/",
+       "vi": "Ta có thể nối các câu đơn bằng từ nối."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Từ nối",
+      "Công dụng"
+     ],
+     "rows": [
+      [
+       "And",
+       "Add information (thêm thông tin)"
+      ],
+      [
+       "But",
+       "Show contrast (tương phản)"
+      ],
+      [
+       "Because",
+       "Give reasons (đưa lý do)"
+      ],
+      [
+       "So",
+       "Show results (chỉ kết quả)"
+      ],
+      [
+       "First / Then / Finally",
+       "Show time order (thứ tự thời gian)"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Simple sentences (câu đơn)",
+     "items": [
+      {
+       "en": "Mary is an artist ↘.",
+       "say": "Mary is an artist.",
+       "ipa": "/ˈmeri ɪz ən ˈɑːrtɪst ↘/",
+       "vi": "Mary là một họa sĩ."
+      },
+      {
+       "en": "She paints pictures ↘.",
+       "say": "She paints pictures.",
+       "ipa": "/ʃi ˈpeɪnts ˈpɪktʃərz ↘/",
+       "vi": "Cô ấy vẽ tranh."
+      },
+      {
+       "en": "She works in a small studio ↘.",
+       "say": "She works in a small studio.",
+       "ipa": "/ʃi ˈwɜːrks ɪn ə ˈsmɔːl ˈstuːdioʊ ↘/",
+       "vi": "Cô ấy làm việc trong một xưởng nhỏ."
+      }
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Linked version (bản nối)",
+     "items": [
+      {
+       "en": "Mary is an artist ↘.",
+       "say": "Mary is an artist.",
+       "ipa": "/ˈmeri ɪz ən ˈɑːrtɪst ↘/",
+       "vi": "Mary là một họa sĩ."
+      },
+      {
+       "en": "She paints pictures and works in a small studio ↘.",
+       "say": "She paints pictures and works in a small studio.",
+       "ipa": "/ʃi ˈpeɪnts ˈpɪktʃərz ↗ ənd ˈwɜːrks ɪn ə ˈsmɔːl ˈstuːdioʊ ↘/",
+       "vi": "Cô ấy vẽ tranh và làm việc trong một xưởng nhỏ."
+      },
+      {
+       "en": "First, she gets ideas for her paintings ↘.",
+       "say": "First, she gets ideas for her paintings.",
+       "ipa": "/ˈfɜːrst ↗ ʃi ɡets aɪˈdiːəz fər hər ˈpeɪntɪŋz ↘/",
+       "vi": "Đầu tiên, cô ấy nghĩ ý tưởng cho các bức tranh."
+      },
+      {
+       "en": "Then, she creates her artwork ↘.",
+       "say": "Then, she creates her artwork.",
+       "ipa": "/ˈðen ↗ ʃi kriˈeɪts hər ˈɑːrtwɜːrk ↘/",
+       "vi": "Sau đó, cô ấy sáng tạo tác phẩm của mình."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Bản nối gộp câu 2 và 3 bằng <b>and</b>, rồi thêm <b>First, Then</b> để thể hiện thứ tự công việc. Đoạn văn trôi chảy hơn, không lặp \"She\" ba lần."
+    }
+   ],
+   "unit": "w3",
+   "cards": [
+    {
+     "id": "w3_linking word",
+     "front": "linking word",
+     "ipa": "/ˈlɪŋkɪŋ wɜːrd/",
+     "vi": "Từ nối"
+    },
+    {
+     "id": "w3_studio",
+     "front": "studio",
+     "ipa": "/ˈstuːdioʊ/",
+     "vi": "Xưởng, phòng làm việc nghệ thuật"
+    },
+    {
+     "id": "w3_artwork",
+     "front": "artwork",
+     "ipa": "/ˈɑːrtwɜːrk/",
+     "vi": "Tác phẩm nghệ thuật"
+    }
+   ]
+  },
+  {
+   "id": "do35",
+   "track": "do",
+   "bai": 5,
+   "title": "Đoạn tiểu sử là gì? Cấu trúc điển hình",
+   "minutes": 6,
+   "summary": "Các thông tin cần có và cấu trúc: Topic, Supporting, Concluding sentence.",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": "What is a biography paragraph?",
+     "items": [
+      {
+       "en": "A biography paragraph is a paragraph that describes a person's life, including important information about ↘:",
+       "say": "A biography paragraph is a paragraph that describes a person's life, including important information about:",
+       "ipa": "/ə baɪˈɑːɡrəfi ˈpærəɡræf ɪz ə ˈpærəɡræf ðæt dɪˈskraɪbz ə ˈpɜːrsnz ˈlaɪf ↗ ɪnˈkluːdɪŋ ɪmˈpɔːrtnt ˌɪnfərˈmeɪʃn əˈbaʊt ↗/",
+       "vi": "Đoạn tiểu sử là đoạn văn mô tả cuộc đời một người, gồm các thông tin quan trọng về:"
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Thông tin"
+     ],
+     "rows": [
+      [
+       "1",
+       "Full name: họ và tên đầy đủ"
+      ],
+      [
+       "2",
+       "Date and place of birth: ngày và nơi sinh"
+      ],
+      [
+       "3",
+       "Education: học vấn"
+      ],
+      [
+       "4",
+       "Career and achievements: sự nghiệp và thành tựu"
+      ],
+      [
+       "5",
+       "Important life events: các sự kiện quan trọng"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Typical organization",
+     "items": [
+      {
+       "en": "Topic Sentence: Introduce the person ↘.",
+       "say": "Topic Sentence: Introduce the person.",
+       "ipa": "/ˈtɑːpɪk ˈsentəns ↗ ˌɪntrəˈduːs ðə ˈpɜːrsn ↘/",
+       "vi": "Câu chủ đề: giới thiệu nhân vật."
+      },
+      {
+       "en": "Supporting Sentences: Describe birth, education, career, and important events in chronological order ↘.",
+       "say": "Supporting Sentences: Describe birth, education, career, and important events in chronological order.",
+       "ipa": "/səˈpɔːrtɪŋ ˈsentənsɪz ↗ dɪˈskraɪb ˈbɜːrθ ↗ ˌedʒuˈkeɪʃn ↗ kəˈrɪr ↗ ənd ɪmˈpɔːrtnt ɪˈvents ɪn ˌkrɑːnəˈlɑːdʒɪkl ˈɔːrdər ↘/",
+       "vi": "Câu triển khai: mô tả sự ra đời, học vấn, sự nghiệp và sự kiện quan trọng theo thứ tự thời gian."
+      },
+      {
+       "en": "Concluding Sentence: Summarize the person's importance or influence ↘.",
+       "say": "Concluding Sentence: Summarize the person's importance or influence.",
+       "ipa": "/kənˈkluːdɪŋ ˈsentəns ↗ ˈsʌməraɪz ðə ˈpɜːrsnz ɪmˈpɔːrtns ↗ ɔːr ˈɪnfluəns ↘/",
+       "vi": "Câu kết: tóm tắt tầm quan trọng hoặc ảnh hưởng của nhân vật."
+      }
+     ]
+    }
+   ],
+   "unit": "w3",
+   "cards": [
+    {
+     "id": "w3_topic sentence",
+     "front": "topic sentence",
+     "ipa": "/ˈtɑːpɪk ˈsentəns/",
+     "vi": "Câu chủ đề"
+    },
+    {
+     "id": "w3_supporting sentence",
+     "front": "supporting sentence",
+     "ipa": "/səˈpɔːrtɪŋ ˈsentəns/",
+     "vi": "Câu triển khai"
+    },
+    {
+     "id": "w3_concluding sentence",
+     "front": "concluding sentence",
+     "ipa": "/kənˈkluːdɪŋ ˈsentəns/",
+     "vi": "Câu kết"
+    },
+    {
+     "id": "w3_influence",
+     "front": "influence",
+     "ipa": "/ˈɪnfluəns/",
+     "vi": "Ảnh hưởng"
+    },
+    {
+     "id": "w3_chronological",
+     "front": "chronological",
+     "ipa": "/ˌkrɑːnəˈlɑːdʒɪkl/",
+     "vi": "Theo thứ tự thời gian"
+    }
+   ]
+  },
+  {
+   "id": "do36",
+   "track": "do",
+   "bai": 5,
+   "title": "Đoạn mẫu: Leonardo, Marie Curie, Charlie Chaplin",
+   "minutes": 10,
+   "summary": "Ba đoạn tiểu sử mẫu theo 4 bước First, Then, After that, Finally.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Hai chỗ của đoạn Marie Curie bị che trong slide gốc (câu 2 và câu 3), nên được đọc theo ngữ cảnh. Bảng phân tích ở bước sau xác nhận nội dung này."
+    },
+    {
+     "t": "reading",
+     "title": "Model paragraph: Marie Curie",
+     "sents": [
+      {
+       "en": "Marie Curie was a famous scientist who made important contributions to science.",
+       "vi": "Marie Curie là nhà khoa học nổi tiếng, có những đóng góp quan trọng cho khoa học."
+      },
+      {
+       "en": "She was born in Warsaw, Poland, in 1867.",
+       "vi": "Bà sinh ra ở Warsaw, Ba Lan, vào năm 1867."
+      },
+      {
+       "en": "First, she studied in Poland and later moved to Paris to continue her education.",
+       "vi": "Đầu tiên, bà học ở Ba Lan, về sau chuyển đến Paris để tiếp tục việc học."
+      },
+      {
+       "en": "Then, she studied physics and mathematics at the University of Paris.",
+       "vi": "Sau đó, bà học vật lý và toán học tại Đại học Paris."
+      },
+      {
+       "en": "After that, she worked with her husband, Pierre Curie, on scientific research.",
+       "vi": "Tiếp theo, bà làm việc cùng chồng là Pierre Curie trong nghiên cứu khoa học."
+      },
+      {
+       "en": "In 1903, she won the Nobel Prize in Physics.",
+       "vi": "Năm 1903, bà giành giải Nobel Vật lý."
+      },
+      {
+       "en": "Finally, in 1911, she received the Nobel Prize in Chemistry.",
+       "vi": "Cuối cùng, năm 1911, bà nhận giải Nobel Hóa học."
+      },
+      {
+       "en": "She is remembered as one of the most influential scientists in history.",
+       "vi": "Bà được nhớ đến như một trong những nhà khoa học có ảnh hưởng nhất lịch sử."
+      }
+     ]
+    },
+    {
+     "t": "reading",
+     "title": "Model paragraph: Leonardo da Vinci",
+     "sents": [
+      {
+       "en": "Leonardo da Vinci was a famous Italian artist and inventor.",
+       "vi": "Leonardo da Vinci là một nghệ sĩ và nhà phát minh nổi tiếng người Ý."
+      },
+      {
+       "en": "First, he was born in Vinci, Italy, in 1452.",
+       "vi": "Đầu tiên, ông sinh ra ở Vinci, Ý, vào năm 1452."
+      },
+      {
+       "en": "Then, he studied art and became a talented painter.",
+       "vi": "Sau đó, ông học nghệ thuật và trở thành họa sĩ tài năng."
+      },
+      {
+       "en": "After that, he created many famous works, including the Mona Lisa.",
+       "vi": "Tiếp theo, ông tạo ra nhiều tác phẩm nổi tiếng, trong đó có Mona Lisa."
+      },
+      {
+       "en": "Finally, he became one of the greatest artists in history.",
+       "vi": "Cuối cùng, ông trở thành một trong những nghệ sĩ vĩ đại nhất lịch sử."
+      }
+     ]
+    },
+    {
+     "t": "reading",
+     "title": "Model paragraph: Charlie Chaplin",
+     "sents": [
+      {
+       "en": "Charlie Chaplin was a famous British actor and filmmaker.",
+       "vi": "Charlie Chaplin là diễn viên và nhà làm phim nổi tiếng người Anh."
+      },
+      {
+       "en": "First, he was born in London, England, in 1889.",
+       "vi": "Đầu tiên, ông sinh ra ở London, Anh, vào năm 1889."
+      },
+      {
+       "en": "Then, he started his career as a performer.",
+       "vi": "Sau đó, ông bắt đầu sự nghiệp là một nghệ sĩ biểu diễn."
+      },
+      {
+       "en": "After that, he became famous for his silent comedy films.",
+       "vi": "Tiếp theo, ông nổi tiếng nhờ các bộ phim hài câm."
+      },
+      {
+       "en": "Finally, he became one of the most influential actors in the history of cinema.",
+       "vi": "Cuối cùng, ông trở thành một trong những diễn viên có ảnh hưởng nhất lịch sử điện ảnh."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Mỗi đoạn có <b>câu chủ đề</b> ở đầu, các câu có <b>First / Then / After that / Finally</b> ở giữa, và <b>câu kết</b> nói về tầm quan trọng của nhân vật."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "do37",
+   "track": "do",
+   "bai": 5,
+   "title": "Phân tích đoạn mẫu Marie Curie",
+   "minutes": 6,
+   "summary": "Bảng phân tích: topic, birth, education, career, achievements, time-order words, conclusion.",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Elements",
+      "Information",
+      "Câu trong đoạn"
+     ],
+     "rows": [
+      [
+       "Topic sentence",
+       "Introduces Marie Curie",
+       "Câu 1"
+      ],
+      [
+       "Birth",
+       "Warsaw, Poland, 1867",
+       "Câu 2"
+      ],
+      [
+       "Education",
+       "Studied in Poland and Paris",
+       "Câu 3, 4"
+      ],
+      [
+       "Career",
+       "Scientist and researcher",
+       "Câu 5"
+      ],
+      [
+       "Achievements",
+       "Two Nobel Prizes",
+       "Câu 6, 7"
+      ],
+      [
+       "Time-order words",
+       "First, later, then, after that, finally",
+       "Câu 3 đến 7"
+      ],
+      [
+       "Concluding sentence",
+       "Her influence on science",
+       "Câu 8"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "Đọc bảng",
+     "items": [
+      {
+       "en": "Topic sentence: introduces Marie Curie ↘.",
+       "say": "Topic sentence: introduces Marie Curie.",
+       "ipa": "/ˈtɑːpɪk ˈsentəns ↗ ˌɪntrəˈduːsɪz məˈriː ˈkjʊri ↘/",
+       "vi": "Câu chủ đề: giới thiệu Marie Curie."
+      },
+      {
+       "en": "Time-order words: first, later, then, after that, finally ↘.",
+       "say": "Time-order words: first, later, then, after that, finally.",
+       "ipa": "/ˈtaɪm ˈɔːrdər ˈwɜːrdz ↗ ˈfɜːrst ↗ ˈleɪtər ↗ ˈðen ↗ ˈæftər ˈðæt ↗ ˈfaɪnəli ↘/",
+       "vi": "Từ chỉ thứ tự thời gian: first, later, then, after that, finally."
+      },
+      {
+       "en": "Concluding sentence: her influence on science ↘.",
+       "say": "Concluding sentence: her influence on science.",
+       "ipa": "/kənˈkluːdɪŋ ˈsentəns ↗ hɜːr ˈɪnfluəns ɑːn ˈsaɪəns ↘/",
+       "vi": "Câu kết: ảnh hưởng của bà đối với khoa học."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Khi viết về mình hoặc người khác, dùng bảng này làm khung: <b>7 ý theo đúng thứ tự</b>. Từ <b>later</b> nằm giữa câu nên không có dấu phẩy."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "ng10",
+   "track": "ng",
+   "bai": 2,
+   "title": "Nghe chép từ chỉ trật tự thời gian",
+   "minutes": 5,
+   "summary": "Nghe và gõ các từ nối: First, Next, After that, Finally...",
+   "blocks": [
+    {
+     "t": "dict",
+     "title": "Nghe và gõ từ",
+     "items": [
+      {
+       "say": "First",
+       "ans": [
+        "First"
+       ]
+      },
+      {
+       "say": "Then",
+       "ans": [
+        "Then"
+       ]
+      },
+      {
+       "say": "Next",
+       "ans": [
+        "Next"
+       ]
+      },
+      {
+       "say": "After that",
+       "ans": [
+        "After that"
+       ]
+      },
+      {
+       "say": "Later",
+       "ans": [
+        "Later"
+       ]
+      },
+      {
+       "say": "Finally",
+       "ans": [
+        "Finally"
+       ]
+      },
+      {
+       "say": "Initially",
+       "ans": [
+        "Initially"
+       ]
+      },
+      {
+       "say": "Eventually",
+       "ans": [
+        "Eventually"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "<b>Initially</b> /ɪˈnɪʃəli/ và <b>Eventually</b> /ɪˈventʃuəli/ dài, nhấn âm 2. Nghe lại bằng 🐢."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "ng11",
+   "track": "ng",
+   "bai": 2,
+   "title": "Nghe chép câu: dòng thời gian cuộc đời",
+   "minutes": 7,
+   "summary": "Nghe và gõ các câu về Marie Curie, Chaplin, Leonardo.",
+   "blocks": [
+    {
+     "t": "dict",
+     "title": "Nghe và gõ câu",
+     "items": [
+      {
+       "say": "First, Marie Curie studied physics.",
+       "ans": [
+        "First, Marie Curie studied physics."
+       ]
+      },
+      {
+       "say": "Then, she moved to Paris.",
+       "ans": [
+        "Then, she moved to Paris."
+       ]
+      },
+      {
+       "say": "After that, she continued her scientific research.",
+       "ans": [
+        "After that, she continued her scientific research."
+       ]
+      },
+      {
+       "say": "Finally, she won two Nobel Prizes.",
+       "ans": [
+        "Finally, she won two Nobel Prizes."
+       ]
+      },
+      {
+       "say": "First, he was born in London, England, in 1889.",
+       "ans": [
+        "First, he was born in London, England, in 1889."
+       ]
+      },
+      {
+       "say": "Then, he started his career as a performer.",
+       "ans": [
+        "Then, he started his career as a performer."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Chú ý các năm: <b>1889</b> là eighteen eighty-nine. Dấu phẩy không cần gõ."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "ng12",
+   "track": "ng",
+   "bai": 3,
+   "title": "Nghe và chọn dấu câu",
+   "minutes": 5,
+   "summary": "Nghe giọng câu để chọn dấu chấm, dấu hỏi hay dấu chấm than.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Nghe một câu, rồi chọn dấu cuối câu hợp với <b>giọng</b> của nó."
+    },
+    {
+     "t": "quiz",
+     "title": "Which punctuation mark?",
+     "items": [
+      {
+       "q": "She is a teacher.",
+       "say": "She is a teacher.",
+       "listen": true,
+       "opts": [
+        "Full stop (.)",
+        "Question mark (?)",
+        "Exclamation mark (!)"
+       ],
+       "ans": 0,
+       "why": "Câu khẳng định, kết thúc bằng dấu chấm."
+      },
+      {
+       "q": "Where was she born?",
+       "say": "Where was she born?",
+       "listen": true,
+       "opts": [
+        "Full stop (.)",
+        "Question mark (?)",
+        "Exclamation mark (!)"
+       ],
+       "ans": 1,
+       "why": "Có từ để hỏi Where, kết thúc bằng dấu hỏi."
+      },
+      {
+       "q": "What a beautiful painting!",
+       "say": "What a beautiful painting!",
+       "listen": true,
+       "opts": [
+        "Full stop (.)",
+        "Question mark (?)",
+        "Exclamation mark (!)"
+       ],
+       "ans": 2,
+       "why": "Bày tỏ cảm xúc mạnh, kết thúc bằng dấu chấm than."
+      },
+      {
+       "q": "Where did he study?",
+       "say": "Where did he study?",
+       "listen": true,
+       "opts": [
+        "Full stop (.)",
+        "Question mark (?)",
+        "Exclamation mark (!)"
+       ],
+       "ans": 1,
+       "why": "Câu hỏi: Where did he study?"
+      }
+     ]
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "ng13",
+   "track": "ng",
+   "bai": 4,
+   "title": "Nghe câu và chọn nghề",
+   "minutes": 5,
+   "summary": "Nghe nhiệm vụ rồi chọn đúng nghề.",
+   "blocks": [
+    {
+     "t": "quiz",
+     "title": "Who is it?",
+     "items": [
+      {
+       "q": "She examines patients and gives medical advice.",
+       "say": "She examines patients and gives medical advice.",
+       "listen": true,
+       "opts": [
+        "a teacher",
+        "a doctor",
+        "an artist"
+       ],
+       "ans": 1,
+       "why": "Khám bệnh nhân, đưa lời khuyên y tế là bác sĩ (doctor)."
+      },
+      {
+       "q": "He takes photographs.",
+       "say": "He takes photographs.",
+       "listen": true,
+       "opts": [
+        "a photographer",
+        "a journalist",
+        "an engineer"
+       ],
+       "ans": 0,
+       "why": "Take photographs là nhiếp ảnh gia."
+      },
+      {
+       "q": "She writes articles.",
+       "say": "She writes articles.",
+       "listen": true,
+       "opts": [
+        "a photographer",
+        "a journalist",
+        "a teacher"
+       ],
+       "ans": 1,
+       "why": "Write articles là nhà báo (journalist)."
+      },
+      {
+       "q": "He designs machines.",
+       "say": "He designs machines.",
+       "listen": true,
+       "opts": [
+        "an engineer",
+        "a doctor",
+        "an artist"
+       ],
+       "ans": 0,
+       "why": "Design machines là kỹ sư (engineer)."
+      }
+     ]
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "ng14",
+   "track": "ng",
+   "bai": 5,
+   "title": "Nghe chép câu trong đoạn Marie Curie",
+   "minutes": 7,
+   "summary": "Nghe và gõ các câu của đoạn tiểu sử mẫu.",
+   "blocks": [
+    {
+     "t": "dict",
+     "title": "Nghe và gõ câu",
+     "items": [
+      {
+       "say": "She was born in Warsaw, Poland, in 1867.",
+       "ans": [
+        "She was born in Warsaw, Poland, in 1867."
+       ]
+      },
+      {
+       "say": "Then, she studied physics and mathematics at the University of Paris.",
+       "ans": [
+        "Then, she studied physics and mathematics at the University of Paris."
+       ]
+      },
+      {
+       "say": "In 1903, she won the Nobel Prize in Physics.",
+       "ans": [
+        "In 1903, she won the Nobel Prize in Physics."
+       ]
+      },
+      {
+       "say": "She is remembered as one of the most influential scientists in history.",
+       "ans": [
+        "She is remembered as one of the most influential scientists in history."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Năm <b>1867</b> là eighteen sixty-seven; <b>1903</b> là nineteen oh three; <b>1911</b> là nineteen eleven."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "no11",
+   "track": "no",
+   "bai": 1,
+   "title": "Nói: giới thiệu một người nổi tiếng",
+   "minutes": 8,
+   "summary": "Bài nói Leonardo da Vinci có lời chào và lời cảm ơn.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Bài nói ngắn có <b>lời chào</b> ở đầu và <b>lời cảm ơn</b> ở cuối. Nhấn mạnh từ in đậm khi đọc, lên giọng ↗ ở chỗ nghỉ, xuống giọng ↘ ở cuối câu."
+    },
+    {
+     "t": "shadow",
+     "title": "Speaking: Leonardo da Vinci",
+     "items": [
+      {
+       "en": "Hello, everyone! Today, I'm going to talk about Leonardo da Vinci ↘.",
+       "say": "Hello, everyone! Today, I'm going to talk about Leonardo da Vinci.",
+       "ipa": "/həˈloʊ ˈevriwʌn ↗ təˈdeɪ ↗ aɪm ˈɡoʊɪŋ tə ˈtɔːk əˈbaʊt ˌliːəˈnɑːrdoʊ də ˈvɪntʃi ↘/",
+       "vi": "Xin chào mọi người! Hôm nay, tôi sẽ nói về Leonardo da Vinci."
+      },
+      {
+       "en": "First, he was born in Vinci, Italy, in 1452 ↘.",
+       "say": "First, he was born in Vinci, Italy, in 1452.",
+       "ipa": "/ˈfɜːrst ↗ hi wəz ˈbɔːrn ɪn ˈvɪntʃi ↗ ˈɪtəli ↗ ɪn ˌfɔːrˈtiːn ˈfɪfti tuː ↘/",
+       "vi": "Đầu tiên, ông sinh ra ở Vinci, Ý, vào năm 1452."
+      },
+      {
+       "en": "Then, he became an artist, inventor, and scientist ↘.",
+       "say": "Then, he became an artist, inventor, and scientist.",
+       "ipa": "/ˈðen ↗ hi bɪˈkeɪm ən ˈɑːrtɪst ↗ ɪnˈventər ↗ ənd ˈsaɪəntɪst ↘/",
+       "vi": "Sau đó, ông trở thành họa sĩ, nhà phát minh và nhà khoa học."
+      },
+      {
+       "en": "After that, he painted the Mona Lisa ↘.",
+       "say": "After that, he painted the Mona Lisa.",
+       "ipa": "/ˈæftər ˈðæt ↗ hi ˈpeɪntɪd ðə ˌmoʊnə ˈliːzə ↘/",
+       "vi": "Tiếp theo, ông vẽ bức Mona Lisa."
+      },
+      {
+       "en": "Finally, he died in 1519, but his work is still famous today ↘.",
+       "say": "Finally, he died in 1519, but his work is still famous today.",
+       "ipa": "/ˈfaɪnəli ↗ hi ˈdaɪd ɪn ˌfɪfˈtiːn ˌnaɪnˈtiːn ↗ bət hɪz ˈwɜːrk ɪz stɪl ˈfeɪməs təˈdeɪ ↘/",
+       "vi": "Cuối cùng, ông qua đời năm 1519, nhưng các tác phẩm của ông vẫn nổi tiếng đến ngày nay."
+      },
+      {
+       "en": "Thank you for listening ↘!",
+       "say": "Thank you for listening!",
+       "ipa": "/ˈθæŋk ju fər ˈlɪsnɪŋ ↘/",
+       "vi": "Cảm ơn mọi người đã lắng nghe!"
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Năm <b>1452</b> đọc là fourteen fifty-two; năm <b>1519</b> đọc là fifteen nineteen."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "no12",
+   "track": "no",
+   "bai": 2,
+   "title": "Nói theo thứ tự thời gian: ba nhân vật",
+   "minutes": 10,
+   "summary": "Đọc theo các đoạn Marie Curie, Charlie Chaplin, Leonardo.",
+   "blocks": [
+    {
+     "t": "shadow",
+     "title": "Marie Curie",
+     "items": [
+      {
+       "en": "Marie Curie was a famous scientist who made important contributions to science ↘.",
+       "say": "Marie Curie was a famous scientist who made important contributions to science.",
+       "ipa": "/məˈriː ˈkjʊri wəz ə ˈfeɪməs ˈsaɪəntɪst huː meɪd ɪmˈpɔːrtnt ˌkɑːntrɪˈbjuːʃnz tə ˈsaɪəns ↘/",
+       "vi": "Marie Curie là nhà khoa học nổi tiếng, có những đóng góp quan trọng cho khoa học."
+      },
+      {
+       "en": "She was born in Warsaw ↗, Poland ↗, in 1867 ↘.",
+       "say": "She was born in Warsaw, Poland, in 1867.",
+       "ipa": "/ʃi wəz ˈbɔːrn ɪn ˈwɔːrsɔː ↗ ˈpoʊlənd ↗ ɪn ˌeɪˈtiːn ˈsɪksti ˈsevn ↘/",
+       "vi": "Bà sinh ra ở Warsaw, Ba Lan, vào năm 1867."
+      },
+      {
+       "en": "First ↗, she studied in Poland ↗ and later moved to Paris to continue her education ↘.",
+       "say": "First, she studied in Poland and later moved to Paris to continue her education.",
+       "ipa": "/ˈfɜːrst ↗ ʃi ˈstʌdid ɪn ˈpoʊlənd ↗ ənd ˈleɪtər muːvd tə ˈpærɪs tə kənˈtɪnjuː hɜːr ˌedʒuˈkeɪʃn ↘/",
+       "vi": "Đầu tiên, bà học ở Ba Lan, về sau chuyển đến Paris để tiếp tục việc học."
+      },
+      {
+       "en": "Then ↗, she studied physics and mathematics at the University of Paris ↘.",
+       "say": "Then, she studied physics and mathematics at the University of Paris.",
+       "ipa": "/ˈðen ↗ ʃi ˈstʌdid ˈfɪzɪks ənd ˌmæθəˈmætɪks æt ðə ˌjuːnɪˈvɜːrsəti əv ˈpærɪs ↘/",
+       "vi": "Sau đó, bà học vật lý và toán học tại Đại học Paris."
+      },
+      {
+       "en": "After that ↗, she worked with her husband ↗, Pierre Curie ↗, on scientific research ↘.",
+       "say": "After that, she worked with her husband, Pierre Curie, on scientific research.",
+       "ipa": "/ˈæftər ˈðæt ↗ ʃi wɜːrkt wɪð hər ˈhʌzbənd ↗ piˈer ˈkjʊri ↗ ɑːn ˌsaɪənˈtɪfɪk rɪˈsɜːrtʃ ↘/",
+       "vi": "Tiếp theo, bà làm việc cùng chồng là Pierre Curie trong nghiên cứu khoa học."
+      },
+      {
+       "en": "In 1903 ↗, she won the Nobel Prize in Physics ↘.",
+       "say": "In 1903, she won the Nobel Prize in Physics.",
+       "ipa": "/ɪn ˌnaɪnˈtiːn oʊ ˈθriː ↗ ʃi wʌn ðə noʊˈbel ˈpraɪz ɪn ˈfɪzɪks ↘/",
+       "vi": "Năm 1903, bà giành giải Nobel Vật lý."
+      },
+      {
+       "en": "Finally ↗, in 1911 ↗, she received the Nobel Prize in Chemistry ↘.",
+       "say": "Finally, in 1911, she received the Nobel Prize in Chemistry.",
+       "ipa": "/ˈfaɪnəli ↗ ɪn ˌnaɪnˈtiːn ɪˈlevn ↗ ʃi rɪˈsiːvd ðə noʊˈbel ˈpraɪz ɪn ˈkemɪstri ↘/",
+       "vi": "Cuối cùng, năm 1911, bà nhận giải Nobel Hóa học."
+      },
+      {
+       "en": "She is remembered as one of the most influential scientists in history ↘.",
+       "say": "She is remembered as one of the most influential scientists in history.",
+       "ipa": "/ʃi ɪz rɪˈmembərd æz wʌn əv ðə moʊst ˌɪnfluˈenʃl ˈsaɪəntɪsts ɪn ˈhɪstri ↘/",
+       "vi": "Bà được nhớ đến như một trong những nhà khoa học có ảnh hưởng nhất lịch sử."
+      }
+     ]
+    },
+    {
+     "t": "shadow",
+     "title": "Charlie Chaplin",
+     "items": [
+      {
+       "en": "Charlie Chaplin was a famous British actor and filmmaker ↘.",
+       "say": "Charlie Chaplin was a famous British actor and filmmaker.",
+       "ipa": "/ˈtʃɑːrli ˈtʃæplɪn wəz ə ˈfeɪməs ˈbrɪtɪʃ ˈæktər ənd ˈfɪlmˌmeɪkər ↘/",
+       "vi": "Charlie Chaplin là diễn viên và nhà làm phim nổi tiếng người Anh."
+      },
+      {
+       "en": "First ↗, he was born in London ↗, England ↗, in 1889 ↘.",
+       "say": "First, he was born in London, England, in 1889.",
+       "ipa": "/ˈfɜːrst ↗ hi wəz ˈbɔːrn ɪn ˈlʌndən ↗ ˈɪŋɡlənd ↗ ɪn ˌeɪˈtiːn ˈeɪti naɪn ↘/",
+       "vi": "Đầu tiên, ông sinh ra ở London, Anh, vào năm 1889."
+      },
+      {
+       "en": "Then ↗, he started his career as a performer ↘.",
+       "say": "Then, he started his career as a performer.",
+       "ipa": "/ðen ↗ hi ˈstɑːrtɪd hɪz kəˈrɪr æz ə pərˈfɔːrmər ↘/",
+       "vi": "Sau đó, ông bắt đầu sự nghiệp là một nghệ sĩ biểu diễn."
+      },
+      {
+       "en": "After that ↗, he became famous for his silent comedy films ↘.",
+       "say": "After that, he became famous for his silent comedy films.",
+       "ipa": "/ˈæftər ðæt ↗ hi bɪˈkeɪm ˈfeɪməs fər hɪz ˈsaɪlənt ˈkɑːmədi fɪlmz ↘/",
+       "vi": "Tiếp theo, ông nổi tiếng nhờ các bộ phim hài câm."
+      },
+      {
+       "en": "Finally ↗, he became one of the most influential actors in the history of cinema ↘.",
+       "say": "Finally, he became one of the most influential actors in the history of cinema.",
+       "ipa": "/ˈfaɪnəli ↗ hi bɪˈkeɪm wʌn əv ðə moʊst ˌɪnfluˈenʃl ˈæktərz ɪn ðə ˈhɪstri əv ˈsɪnəmə ↘/",
+       "vi": "Cuối cùng, ông trở thành một trong những diễn viên có ảnh hưởng nhất lịch sử điện ảnh."
+      }
+     ]
+    },
+    {
+     "t": "shadow",
+     "title": "Leonardo da Vinci (bản viết)",
+     "items": [
+      {
+       "en": "Leonardo da Vinci was a famous Italian artist and inventor ↘.",
+       "say": "Leonardo da Vinci was a famous Italian artist and inventor.",
+       "ipa": "/ˌliːəˈnɑːrdoʊ də ˈvɪntʃi wəz ə ˈfeɪməs ɪˈtæljən ˈɑːrtɪst ənd ɪnˈventər ↘/",
+       "vi": "Leonardo da Vinci là một nghệ sĩ và nhà phát minh nổi tiếng người Ý."
+      },
+      {
+       "en": "First ↗, he was born in Vinci ↗, Italy ↗, in 1452 ↘.",
+       "say": "First, he was born in Vinci, Italy, in 1452.",
+       "ipa": "/ˈfɜːrst ↗ hi wəz ˈbɔːrn ɪn ˈvɪntʃi ↗ ˈɪtəli ↗ ɪn ˌfɔːrˈtiːn ˈfɪfti tuː ↘/",
+       "vi": "Đầu tiên, ông sinh ra ở Vinci, Ý, vào năm 1452."
+      },
+      {
+       "en": "Then ↗, he studied art and became a talented painter ↘.",
+       "say": "Then, he studied art and became a talented painter.",
+       "ipa": "/ðen ↗ hi ˈstʌdid ɑːrt ənd bɪˈkeɪm ə ˈtæləntɪd ˈpeɪntər ↘/",
+       "vi": "Sau đó, ông học nghệ thuật và trở thành họa sĩ tài năng."
+      },
+      {
+       "en": "After that ↗, he created many famous works ↗, including the Mona Lisa ↘.",
+       "say": "After that, he created many famous works, including the Mona Lisa.",
+       "ipa": "/ˈæftər ðæt ↗ hi kriˈeɪtɪd ˈmeni ˈfeɪməs wɜːrks ↗ ɪnˈkluːdɪŋ ðə ˌmoʊnə ˈliːzə ↘/",
+       "vi": "Tiếp theo, ông tạo ra nhiều tác phẩm nổi tiếng, trong đó có Mona Lisa."
+      },
+      {
+       "en": "Finally ↗, he became one of the greatest artists in history ↘.",
+       "say": "Finally, he became one of the greatest artists in history.",
+       "ipa": "/ˈfaɪnəli ↗ hi bɪˈkeɪm wʌn əv ðə ˈɡreɪtɪst ˈɑːrtɪsts ɪn ˈhɪstri ↘/",
+       "vi": "Cuối cùng, ông trở thành một trong những nghệ sĩ vĩ đại nhất lịch sử."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Trong câu có hai hoặc ba mục liệt kê, lên giọng ↗ ở mục trước, xuống ↘ ở mục cuối. <b>Pierre Curie</b> đọc /piˈer ˈkjʊri/."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "no13",
+   "track": "no",
+   "bai": 3,
+   "title": "Đọc câu liệt kê và câu theo dấu câu",
+   "minutes": 7,
+   "summary": "Lên giọng ở từng mục, xuống giọng ở mục cuối; câu hỏi và câu cảm thán.",
+   "blocks": [
+    {
+     "t": "shadow",
+     "title": "Danh sách (lists)",
+     "items": [
+      {
+       "en": "She teaches English ↗, French ↗, and Japanese ↘.",
+       "say": "She teaches English, French, and Japanese.",
+       "ipa": "/ʃi ˈtiːtʃɪz ˈɪŋɡlɪʃ ↗ ˈfrentʃ ↗ ənd ˌdʒæpəˈniːz ↘/",
+       "vi": "Cô ấy dạy tiếng Anh, tiếng Pháp và tiếng Nhật."
+      },
+      {
+       "en": "He enjoys reading ↗, painting ↗, and listening to music ↘.",
+       "say": "He enjoys reading, painting, and listening to music.",
+       "ipa": "/hi ɪnˈdʒɔɪz ˈriːdɪŋ ↗ ˈpeɪntɪŋ ↗ ənd ˈlɪsnɪŋ tə ˈmjuːzɪk ↘/",
+       "vi": "Anh ấy thích đọc sách, vẽ tranh và nghe nhạc."
+      },
+      {
+       "en": "Her duties include teaching students ↗, preparing lessons ↗, and marking assignments ↘.",
+       "say": "Her duties include teaching students, preparing lessons, and marking assignments.",
+       "ipa": "/hɜːr ˈduːtiz ɪnˈkluːd ˈtiːtʃɪŋ ˈstuːdnts ↗ prɪˈperɪŋ ˈlesnz ↗ ənd ˈmɑːrkɪŋ əˈsaɪnmənts ↘/",
+       "vi": "Nhiệm vụ của cô ấy gồm dạy học sinh, chuẩn bị bài học và chấm bài tập."
+      }
+     ]
+    },
+    {
+     "t": "shadow",
+     "title": "Dấu chấm, dấu hỏi, dấu chấm than",
+     "items": [
+      {
+       "en": "She is a teacher ↘.",
+       "say": "She is a teacher.",
+       "ipa": "/ʃi ɪz ə ˈtiːtʃər ↘/",
+       "vi": "Cô ấy là giáo viên."
+      },
+      {
+       "en": "Where was she born ↘?",
+       "say": "Where was she born?",
+       "ipa": "/ˈwer wəz ʃi ˈbɔːrn ↘/",
+       "vi": "Cô ấy sinh ra ở đâu?"
+      },
+      {
+       "en": "What a beautiful ⬆ painting ↘!",
+       "say": "What a beautiful painting!",
+       "ipa": "/wʌt ə ˈbjuːtɪfl ⬆ ˈpeɪntɪŋ ↘/",
+       "vi": "Bức tranh đẹp quá!"
+      }
+     ]
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "no14",
+   "track": "no",
+   "bai": 4,
+   "title": "Nói về nghề nghiệp và nhiệm vụ",
+   "minutes": 6,
+   "summary": "Đọc theo các cặp nghề, nhiệm vụ và ba câu mẫu.",
+   "blocks": [
+    {
+     "t": "shadow",
+     "title": "Jobs and duties",
+     "items": [
+      {
+       "en": "Teacher ↗: teach students ↘.",
+       "say": "Teacher: teach students.",
+       "ipa": "/ˈtiːtʃər ↗ tiːtʃ ˈstuːdnts ↘/",
+       "vi": "Giáo viên: dạy học sinh."
+      },
+      {
+       "en": "Doctor ↗: examine patients ↘.",
+       "say": "Doctor: examine patients.",
+       "ipa": "/ˈdɑːktər ↗ ɪɡˈzæmɪn ˈpeɪʃnts ↘/",
+       "vi": "Bác sĩ: khám bệnh nhân."
+      },
+      {
+       "en": "Artist ↗: create paintings ↘.",
+       "say": "Artist: create paintings.",
+       "ipa": "/ˈɑːrtɪst ↗ kriˈeɪt ˈpeɪntɪŋz ↘/",
+       "vi": "Họa sĩ: sáng tác tranh."
+      },
+      {
+       "en": "Photographer ↗: take photographs ↘.",
+       "say": "Photographer: take photographs.",
+       "ipa": "/fəˈtɑːɡrəfər ↗ teɪk ˈfoʊtəɡræfs ↘/",
+       "vi": "Nhiếp ảnh gia: chụp ảnh."
+      },
+      {
+       "en": "Journalist ↗: write articles ↘.",
+       "say": "Journalist: write articles.",
+       "ipa": "/ˈdʒɜːrnəlɪst ↗ raɪt ˈɑːrtɪklz ↘/",
+       "vi": "Nhà báo: viết bài."
+      },
+      {
+       "en": "Engineer ↗: design machines ↘.",
+       "say": "Engineer: design machines.",
+       "ipa": "/ˌendʒɪˈnɪr ↗ dɪˈzaɪn məˈʃiːnz ↘/",
+       "vi": "Kỹ sư: thiết kế máy móc."
+      }
+     ]
+    },
+    {
+     "t": "shadow",
+     "title": "Examples",
+     "items": [
+      {
+       "en": "A teacher prepares lessons ↗ and teaches students ↘.",
+       "say": "A teacher prepares lessons and teaches students.",
+       "ipa": "/ə ˈtiːtʃər prɪˈperz ˈlesnz ↗ ənd ˈtiːtʃɪz ˈstuːdnts ↘/",
+       "vi": "Giáo viên chuẩn bị bài học và dạy học sinh."
+      },
+      {
+       "en": "A doctor examines patients ↗ and gives medical advice ↘.",
+       "say": "A doctor examines patients and gives medical advice.",
+       "ipa": "/ə ˈdɑːktər ɪɡˈzæmɪnz ˈpeɪʃnts ↗ ənd ɡɪvz ˈmedɪkl ədˈvaɪs ↘/",
+       "vi": "Bác sĩ khám bệnh nhân và đưa ra lời khuyên y tế."
+      },
+      {
+       "en": "An artist creates paintings ↗ and displays them in galleries ↘.",
+       "say": "An artist creates paintings and displays them in galleries.",
+       "ipa": "/ən ˈɑːrtɪst kriˈeɪts ˈpeɪntɪŋz ↗ ənd dɪˈspleɪz ðəm ɪn ˈɡæləriz ↘/",
+       "vi": "Họa sĩ sáng tác tranh và trưng bày chúng trong các phòng tranh."
+      }
+     ]
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "no15",
+   "track": "no",
+   "bai": 5,
+   "title": "Nói về mình: Writing about me",
+   "minutes": 8,
+   "summary": "Bài nói về bản thân dùng First, Then, After that, Later, In the end.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Đoạn tự giới thiệu theo mẫu bài học. Thay thông tin cho đúng với bạn khi luyện nói."
+    },
+    {
+     "t": "shadow",
+     "title": "Writing about me",
+     "items": [
+      {
+       "en": "First ↗, I was born in 1997 ↘.",
+       "say": "First, I was born in 1997.",
+       "ipa": "/ˈfɜːrst ↗ aɪ wəz ˈbɔːrn ɪn naɪnˈtiːn ˈnaɪnti ˈsevn ↘/",
+       "vi": "Đầu tiên, tôi sinh năm 1997."
+      },
+      {
+       "en": "Then ↗, I became a teacher ↘.",
+       "say": "Then, I became a teacher.",
+       "ipa": "/ˈðen ↗ aɪ bɪˈkeɪm ə ˈtiːtʃər ↘/",
+       "vi": "Sau đó, tôi trở thành giáo viên."
+      },
+      {
+       "en": "After that ↗, I started working at Einstein School in Ho Chi Minh City ↘.",
+       "say": "After that, I started working at Einstein School in Ho Chi Minh City.",
+       "ipa": "/ˈæftər ˈðæt ↗ aɪ ˈstɑːrtɪd ˈwɜːrkɪŋ æt ˈaɪnstaɪn ˈskuːl ɪn hoʊ tʃi mɪn ˈsɪti ↘/",
+       "vi": "Tiếp theo, tôi bắt đầu làm việc tại trường Einstein ở TP. Hồ Chí Minh."
+      },
+      {
+       "en": "Later ↗, I started studying for a second degree at Phu Xuan University ↘.",
+       "say": "Later, I started studying for a second degree at Phu Xuan University.",
+       "ipa": "/ˈleɪtər ↗ aɪ ˈstɑːrtɪd ˈstʌdiɪŋ fər ə ˈsekənd dɪˈɡriː æt fuː ˈswɑːn ˌjuːnɪˈvɜːrsəti ↘/",
+       "vi": "Về sau, tôi bắt đầu học văn bằng 2 tại Đại học Phú Xuân."
+      },
+      {
+       "en": "In the end ↗, I am studying English at a coffee shop today ↘.",
+       "say": "In the end, I am studying English at a coffee shop today.",
+       "ipa": "/ɪn ði ˈend ↗ aɪ æm ˈstʌdiɪŋ ˈɪŋɡlɪʃ æt ə ˈkɔːfi ˈʃɑːp təˈdeɪ ↘/",
+       "vi": "Rốt cuộc, hôm nay tôi đang học tiếng Anh ở quán cà phê."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Từ nối ở đầu câu (<b>First, Then, After that, Later, In the end</b>) đều có dấu phẩy ngay sau. Có thể đổi <b>In the end</b> thành <b>Finally</b>."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "vi12",
+   "track": "vi",
+   "bai": 2,
+   "title": "Practice 1: Put the events in order",
+   "minutes": 6,
+   "summary": "Sắp xếp 4 câu thành đoạn về cuộc đời một người.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Sắp xếp các câu để tạo thành một đoạn văn hợp lý. Rồi tìm các từ chỉ thời gian.<br>A. Finally, she became a famous artist.<br>B. First, she was born in a small town.<br>C. Then, she studied art at university.<br>D. After graduation, she started working as an artist."
+    },
+    {
+     "t": "quiz",
+     "title": "Thứ tự đúng?",
+     "items": [
+      {
+       "q": "Chọn thứ tự đúng của A, B, C, D.",
+       "opts": [
+        "B, C, D, A",
+        "A, B, C, D",
+        "B, D, C, A",
+        "C, B, D, A"
+       ],
+       "ans": 0,
+       "why": "Sinh ra (B), học đại học (C), đi làm sau tốt nghiệp (D), thành danh (A). Từ chỉ thời gian: First, Then, After graduation, Finally."
+      },
+      {
+       "q": "Câu nào có từ chỉ thời gian First?",
+       "opts": [
+        "B",
+        "A",
+        "C",
+        "D"
+       ],
+       "ans": 0,
+       "why": "B: First, she was born in a small town."
+      },
+      {
+       "q": "Cụm 'After graduation' nằm ở câu nào?",
+       "opts": [
+        "D",
+        "A",
+        "B",
+        "C"
+       ],
+       "ans": 0,
+       "why": "D: After graduation, she started working as an artist."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Đoạn hoàn chỉnh: <b>First,</b> she was born in a small town. <b>Then,</b> she studied art at university. <b>After graduation,</b> she started working as an artist. <b>Finally,</b> she became a famous artist."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "vi13",
+   "track": "vi",
+   "bai": 2,
+   "title": "Practice 2: Điền từ nối thời gian",
+   "minutes": 5,
+   "summary": "Điền First, Next, Then, After that, Finally theo thứ tự.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Điền từ nối thích hợp. Thứ tự theo cô: <b>First, Next, Then, After that, Finally</b>. Câu 4 trong ảnh bị cắt (\"he started his first…\"), được đọc là <i>business</i>."
+    },
+    {
+     "t": "typein",
+     "title": "Complete the sentences",
+     "items": [
+      {
+       "q": "1. ____, he was born in London.",
+       "ans": [
+        "first"
+       ],
+       "why": "Mốc đầu tiên: First."
+      },
+      {
+       "q": "2. ____, he went to primary school.",
+       "ans": [
+        "next"
+       ],
+       "why": "Bước kế tiếp: Next."
+      },
+      {
+       "q": "3. ____, he studied at university.",
+       "ans": [
+        "then"
+       ],
+       "why": "Bước giữa: Then."
+      },
+      {
+       "q": "4. ____, he started his first business.",
+       "ans": [
+        "after that"
+       ],
+       "why": "Sau đại học: After that."
+      },
+      {
+       "q": "5. ____, he became a successful businessman.",
+       "ans": [
+        "finally"
+       ],
+       "why": "Kết quả cuối: Finally."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "html": "Next và Then đều chỉ bước giữa. First luôn ở đầu, Finally luôn ở cuối."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "vi14",
+   "track": "vi",
+   "bai": 3,
+   "title": "Practice 3: Thêm dấu câu đúng",
+   "minutes": 8,
+   "summary": "Viết hoa, dấu phẩy, dấu chấm, dấu hỏi cho 5 câu.",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Chọn câu <b>đúng dấu câu</b> (viết hoa đầu câu, dấu phẩy, dấu cuối câu)."
+    },
+    {
+     "t": "quiz",
+     "title": "Rewrite using correct punctuation",
+     "items": [
+      {
+       "q": "first she was born in 1985",
+       "opts": [
+        "First, she was born in 1985.",
+        "First she was born in 1985.",
+        "First, she was born in 1985"
+       ],
+       "ans": 0,
+       "why": "Viết hoa First, phẩy sau từ mở đầu, chấm cuối câu."
+      },
+      {
+       "q": "she likes painting drawing and singing",
+       "opts": [
+        "She likes painting, drawing, and singing.",
+        "She likes painting drawing, and singing.",
+        "She likes, painting, drawing and singing."
+       ],
+       "ans": 0,
+       "why": "Danh sách 3 mục: phẩy sau painting và sau drawing, and trước mục cuối."
+      },
+      {
+       "q": "where did he study",
+       "opts": [
+        "Where did he study?",
+        "Where did he study.",
+        "Where, did he study?"
+       ],
+       "ans": 0,
+       "why": "Câu hỏi kết thúc bằng dấu hỏi."
+      },
+      {
+       "q": "after graduation she became a doctor",
+       "opts": [
+        "After graduation, she became a doctor.",
+        "After graduation she became a doctor.",
+        "After, graduation she became a doctor."
+       ],
+       "ans": 0,
+       "why": "Có phẩy sau cụm mở đầu After graduation."
+      },
+      {
+       "q": "finally he received an international award",
+       "opts": [
+        "Finally, he received an international award.",
+        "Finally he received an international award.",
+        "Finally he received, an international award."
+       ],
+       "ans": 0,
+       "why": "Từ chỉ thời gian đứng đầu câu, có phẩy sau Finally."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "#",
+      "Đáp án"
+     ],
+     "rows": [
+      [
+       "1",
+       "First, she was born in 1985."
+      ],
+      [
+       "2",
+       "She likes painting, drawing, and singing."
+      ],
+      [
+       "3",
+       "Where did he study?"
+      ],
+      [
+       "4",
+       "After graduation, she became a doctor."
+      ],
+      [
+       "5",
+       "Finally, he received an international award."
+      ]
+     ]
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "vi15",
+   "track": "vi",
+   "bai": 4,
+   "title": "Điền từ nối: and, but, because, so",
+   "minutes": 6,
+   "summary": "Chọn từ nối đúng cho từng câu (ví dụ thêm).",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Điền <b>and, but, because</b> hoặc <b>so</b> (ví dụ do mình thêm, không phải từ slide)."
+    },
+    {
+     "t": "typein",
+     "title": "Linking words",
+     "items": [
+      {
+       "q": "Mary paints pictures ____ she works in a small studio.",
+       "ans": [
+        "and"
+       ],
+       "why": "And thêm thông tin."
+      },
+      {
+       "q": "She likes painting, ____ she does not like drawing.",
+       "ans": [
+        "but"
+       ],
+       "why": "But chỉ sự tương phản."
+      },
+      {
+       "q": "He is tired ____ he worked all day.",
+       "ans": [
+        "because"
+       ],
+       "why": "Because nêu lý do."
+      },
+      {
+       "q": "He worked all day, ____ he is tired.",
+       "ans": [
+        "so"
+       ],
+       "why": "So chỉ kết quả."
+      }
+     ]
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "vi16",
+   "track": "vi",
+   "bai": 4,
+   "title": "Viết câu về nghề: noun + verb + complement",
+   "minutes": 8,
+   "summary": "Viết câu về nhiệm vụ của một nghề.",
+   "blocks": [
+    {
+     "t": "typein",
+     "title": "Viết một câu trả lời",
+     "items": [
+      {
+       "q": "What does a teacher do?",
+       "kw": [
+        [
+         "teach"
+        ]
+       ],
+       "model": "A teacher prepares lessons and teaches students."
+      },
+      {
+       "q": "What does a doctor do?",
+       "kw": [
+        [
+         "examine",
+         "patient"
+        ]
+       ],
+       "model": "A doctor examines patients and gives medical advice."
+      },
+      {
+       "q": "What does an artist do?",
+       "kw": [
+        [
+         "create",
+         "paint"
+        ]
+       ],
+       "model": "An artist creates paintings and displays them in galleries."
+      },
+      {
+       "q": "What does a photographer do?",
+       "kw": [
+        [
+         "photograph"
+        ]
+       ],
+       "model": "A photographer takes photographs."
+      }
+     ],
+     "kw": true
+    },
+    {
+     "t": "tip",
+     "html": "Nhớ thêm <b>-s/-es</b> sau chủ ngữ số ít, và dùng <b>a/an</b> đúng."
+    }
+   ],
+   "unit": "w3"
+  },
+  {
+   "id": "vi17",
+   "track": "vi",
+   "bai": 5,
+   "title": "Viết đoạn tiểu sử và viết về bản thân",
+   "minutes": 15,
+   "summary": "Viết một đoạn tiểu sử ngắn theo cấu trúc 7 ý; viết về mình.",
+   "blocks": [
+    {
+     "t": "write",
+     "title": "Biography paragraph",
+     "prompt": "Viết đoạn tiểu sử 5 đến 7 câu về một người bạn biết (nghệ sĩ, nhà khoa học hoặc người thân), có topic sentence, ít nhất 3 từ chỉ thời gian và concluding sentence.",
+     "starters": [
+      "... was a famous ...",
+      "First, he/she was born in ...",
+      "Then, ...",
+      "After that, ...",
+      "Finally, ..."
+     ],
+     "model": "Charlie Chaplin was a famous British actor and filmmaker. First, he was born in London, England, in 1889. Then, he started his career as a performer. After that, he became famous for his silent comedy films. Finally, he became one of the most influential actors in the history of cinema."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tự kiểm tra",
+      "Gợi ý"
+     ],
+     "rows": [
+      [
+       "Có câu chủ đề?",
+       "Giới thiệu người đó ở câu đầu"
+      ],
+      [
+       "Có đủ thông tin?",
+       "Ngày, nơi sinh; học vấn; sự nghiệp; thành tựu"
+      ],
+      [
+       "Có từ chỉ thời gian?",
+       "First, Then, After that, Finally"
+      ],
+      [
+       "Dấu phẩy đúng?",
+       "Sau từ chỉ thời gian ở đầu câu"
+      ],
+      [
+       "Có câu kết?",
+       "Nói về ảnh hưởng hoặc tầm quan trọng"
+      ]
+     ]
+    },
+    {
+     "t": "write",
+     "title": "Writing about me",
+     "prompt": "Viết 4 đến 5 câu về cuộc đời bạn: năm sinh, công việc, nơi học, việc đang làm hôm nay.",
+     "starters": [
+      "First, I was born in ...",
+      "Then, I ...",
+      "After that, I ...",
+      "Later, I ...",
+      "In the end, I ..."
+     ],
+     "model": "First, I was born in 1997. Then, I became a teacher. After that, I started working at Einstein School in Ho Chi Minh City. Later, I started studying for a second degree at Phu Xuan University. In the end, I am studying English at a coffee shop today."
+    }
+   ],
+   "unit": "w3"
   }
  ],
  "glossary": [
@@ -6772,6 +9339,228 @@ window.CONTENT = {
    "pos": "adj",
    "ipa": "/ˈfæʃ.ən.ə.bəl/",
    "vi": "hợp thời trang"
+  },
+  {
+   "w": "biography",
+   "pos": "n",
+   "ipa": "/baɪˈɑːɡrəfi/",
+   "vi": "tiểu sử"
+  },
+  {
+   "w": "paragraph",
+   "pos": "n",
+   "ipa": "/ˈpærəɡræf/",
+   "vi": "đoạn văn"
+  },
+  {
+   "w": "initially",
+   "pos": "adv",
+   "ipa": "/ɪˈnɪʃəli/",
+   "vi": "ban đầu"
+  },
+  {
+   "w": "eventually",
+   "pos": "adv",
+   "ipa": "/ɪˈventʃuəli/",
+   "vi": "sau cùng, rồi cũng"
+  },
+  {
+   "w": "finally",
+   "pos": "adv",
+   "ipa": "/ˈfaɪnəli/",
+   "vi": "cuối cùng"
+  },
+  {
+   "w": "comma",
+   "pos": "n",
+   "ipa": "/ˈkɑːmə/",
+   "vi": "dấu phẩy"
+  },
+  {
+   "w": "punctuation",
+   "pos": "n",
+   "ipa": "/ˌpʌŋktʃuˈeɪʃn/",
+   "vi": "dấu câu"
+  },
+  {
+   "w": "clause",
+   "pos": "n",
+   "ipa": "/klɔːz/",
+   "vi": "mệnh đề"
+  },
+  {
+   "w": "introductory",
+   "pos": "adj",
+   "ipa": "/ˌɪntrəˈdʌktəri/",
+   "vi": "mở đầu"
+  },
+  {
+   "w": "exclamation mark",
+   "pos": "n",
+   "ipa": "/ˌekskləˈmeɪʃn mɑːrk/",
+   "vi": "dấu chấm than"
+  },
+  {
+   "w": "question mark",
+   "pos": "n",
+   "ipa": "/ˈkwestʃən mɑːrk/",
+   "vi": "dấu hỏi"
+  },
+  {
+   "w": "full stop",
+   "pos": "n",
+   "ipa": "/ˌfʊl ˈstɑːp/",
+   "vi": "dấu chấm"
+  },
+  {
+   "w": "graduate",
+   "pos": "v",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "vi": "tốt nghiệp"
+  },
+  {
+   "w": "graduation",
+   "pos": "n",
+   "ipa": "/ˌɡrædʒuˈeɪʃn/",
+   "vi": "lễ tốt nghiệp, sự tốt nghiệp"
+  },
+  {
+   "w": "award",
+   "pos": "n",
+   "ipa": "/əˈwɔːrd/",
+   "vi": "giải thưởng"
+  },
+  {
+   "w": "duty",
+   "pos": "n",
+   "ipa": "/ˈduːti/",
+   "vi": "nhiệm vụ"
+  },
+  {
+   "w": "examine",
+   "pos": "v",
+   "ipa": "/ɪɡˈzæmɪn/",
+   "vi": "khám, kiểm tra"
+  },
+  {
+   "w": "patient",
+   "pos": "n",
+   "ipa": "/ˈpeɪʃnt/",
+   "vi": "bệnh nhân"
+  },
+  {
+   "w": "photographer",
+   "pos": "n",
+   "ipa": "/fəˈtɑːɡrəfər/",
+   "vi": "nhiếp ảnh gia"
+  },
+  {
+   "w": "journalist",
+   "pos": "n",
+   "ipa": "/ˈdʒɜːrnəlɪst/",
+   "vi": "nhà báo"
+  },
+  {
+   "w": "engineer",
+   "pos": "n",
+   "ipa": "/ˌendʒɪˈnɪr/",
+   "vi": "kỹ sư"
+  },
+  {
+   "w": "article",
+   "pos": "n",
+   "ipa": "/ˈɑːrtɪkl/",
+   "vi": "bài báo"
+  },
+  {
+   "w": "studio",
+   "pos": "n",
+   "ipa": "/ˈstuːdioʊ/",
+   "vi": "xưởng, phòng làm việc nghệ thuật"
+  },
+  {
+   "w": "artwork",
+   "pos": "n",
+   "ipa": "/ˈɑːrtwɜːrk/",
+   "vi": "tác phẩm nghệ thuật"
+  },
+  {
+   "w": "inventor",
+   "pos": "n",
+   "ipa": "/ɪnˈventər/",
+   "vi": "nhà phát minh"
+  },
+  {
+   "w": "scientist",
+   "pos": "n",
+   "ipa": "/ˈsaɪəntɪst/",
+   "vi": "nhà khoa học"
+  },
+  {
+   "w": "physicist",
+   "pos": "n",
+   "ipa": "/ˈfɪzɪsɪst/",
+   "vi": "nhà vật lý"
+  },
+  {
+   "w": "chemist",
+   "pos": "n",
+   "ipa": "/ˈkemɪst/",
+   "vi": "nhà hóa học"
+  },
+  {
+   "w": "radioactivity",
+   "pos": "n",
+   "ipa": "/ˌreɪdioʊækˈtɪvəti/",
+   "vi": "tính phóng xạ"
+  },
+  {
+   "w": "filmmaker",
+   "pos": "n",
+   "ipa": "/ˈfɪlmˌmeɪkər/",
+   "vi": "nhà làm phim"
+  },
+  {
+   "w": "comedian",
+   "pos": "n",
+   "ipa": "/kəˈmiːdiən/",
+   "vi": "diễn viên hài"
+  },
+  {
+   "w": "influential",
+   "pos": "adj",
+   "ipa": "/ˌɪnfluˈenʃl/",
+   "vi": "có ảnh hưởng"
+  },
+  {
+   "w": "contribution",
+   "pos": "n",
+   "ipa": "/ˌkɑːntrɪˈbjuːʃn/",
+   "vi": "đóng góp"
+  },
+  {
+   "w": "research",
+   "pos": "n",
+   "ipa": "/rɪˈsɜːrtʃ/",
+   "vi": "nghiên cứu"
+  },
+  {
+   "w": "performer",
+   "pos": "n",
+   "ipa": "/pərˈfɔːrmər/",
+   "vi": "nghệ sĩ biểu diễn"
+  },
+  {
+   "w": "talented",
+   "pos": "adj",
+   "ipa": "/ˈtæləntɪd/",
+   "vi": "tài năng"
+  },
+  {
+   "w": "linking word",
+   "pos": "n",
+   "ipa": "/ˈlɪŋkɪŋ wɜːrd/",
+   "vi": "từ nối"
   }
  ],
  "sessions": [
@@ -6844,6 +9633,66 @@ window.CONTENT = {
     "vi10",
     "vi11"
    ]
+  },
+  {
+   "id": "s3",
+   "date": "2026-12-04",
+   "title": "Writing 1 – Unit 3: Art for Everyone (buổi 3)",
+   "summary": "Time order, dấu phẩy và dấu câu, câu đơn và câu nối, nghề nghiệp và nhiệm vụ, đoạn tiểu sử mẫu (Marie Curie, Leonardo, Charlie Chaplin), Practice 1 đến 3.",
+   "steps": [
+    "do25",
+    "do26",
+    "do27",
+    "do28",
+    "do29",
+    "do30",
+    "do31",
+    "do32",
+    "do33",
+    "do34",
+    "do35",
+    "do36",
+    "do37",
+    "ng10",
+    "ng11",
+    "ng12",
+    "ng13",
+    "ng14",
+    "no11",
+    "no12",
+    "no13",
+    "no14",
+    "no15",
+    "vi12",
+    "vi13",
+    "vi14",
+    "vi15",
+    "vi16",
+    "vi17"
+   ]
   }
- ]
+ ],
+ "baiNames": {
+  "2": {
+   "1": "Từ vựng và mục tiêu",
+   "2": "Reading 1: Keith Haring",
+   "3": "Reading 2: Looking at Haring's Art",
+   "4": "Số, năm, ngày",
+   "5": "Suy luận và kiểm tra"
+  },
+  "3": {
+   "1": "Mục tiêu và từ vựng Antiques Roadshow",
+   "2": "Reading 1: My Secret",
+   "3": "Reading 2: Be a Smart Collector",
+   "4": "Năm, ngày, thập niên",
+   "5": "Suy luận kết quả"
+  },
+  "w3": {
+   "1": "Mở đầu: mục tiêu và nhân vật nổi tiếng",
+   "2": "3.1 Time Order: trật tự thời gian",
+   "3": "3.2 Commas and basic punctuation",
+   "4": "Câu đơn, câu nối, công việc và nhiệm vụ",
+   "5": "Viết đoạn tiểu sử"
+  }
+ }
 };

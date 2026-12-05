@@ -351,6 +351,8 @@
     h += "<h2>Ôn tập</h2><a class='row' href='#/on'><span class='ic'>🔁</span><span class='rt'><b>" + (due ? due + " thẻ đến hạn ôn" : "Chưa có thẻ đến hạn") + "</b><small>Thẻ từ và nghe chọn nghĩa, mỗi lần vài phút</small></span><span class='rr'><small>Mở</small></span></a>";
     var last = (C.sessions || []).slice(-1)[0];
     if (last) h += "<h2>Buổi học gần nhất</h2><a class='row' href='#/bh'><span class='ic'>🗓️</span><span class='rt'><b>" + esc(last.title) + "</b><small>" + vnDate(last.date) + " · " + esc(last.summary) + "</small></span><span class='rr'><small>Xem</small></span></a>";
+    h += "<a class='row' href='#/bai'><span class='ic'>📚</span><span class='rt'><b>Theo bài học</b><small>Các bài nhỏ xếp theo từng bài trong sách</small></span><span class='rr'><small>Xem</small></span></a>";
+    h += "<a class='row' href='#/bh'><span class='ic'>🗓️</span><span class='rt'><b>Tất cả các buổi học</b><small>Mỗi buổi học trên lớp gồm những bài nhỏ nào</small></span><span class='rr'><small>Xem</small></span></a>";
     h += "<h2>Tổng kết hôm nay</h2><div class='card'>";
     if (!todaySteps.length && !todayCards.length) h += "<p>Hôm nay bạn chưa học gì. Chỉ cần một bài nhỏ cũng là tiến bộ.</p>";
     else {
@@ -403,9 +405,28 @@
 
   /* ---------- buổi học ---------- */
   function pageSessions() {
-    var h = "<a class='back' href='#/'>← Trang chủ</a><h1>🗓️ Các buổi học</h1><p class='sub'>Mỗi buổi học trên lớp được tổng hợp thành các bài nhỏ. Bấm để mở lại.</p>";
+    var h = "<a class='back' href='#/'>← Trang chủ</a><h1>🗓️ Các buổi học</h1><p class='sub'>Mỗi buổi học trên lớp được tổng hợp thành các bài nhỏ. Bấm để mở lại. <a href='#/bai'>Xem theo bài học</a></p>";
     (C.sessions || []).slice().reverse().forEach(function (se) {
       h += "<h2>" + vnDate(se.date) + " · " + esc(se.title) + "</h2><p class='sub'>" + esc(se.summary) + "</p><div class='list'>" + se.steps.map(function (id) { return STEPS[id] ? stepRow(STEPS[id]) : ""; }).join("") + "</div>";
+    });
+    view.innerHTML = h;
+  }
+
+
+  /* ---------- theo bài học ---------- */
+  function pageLessons() {
+    var h = "<a class='back' href='#/'>← Trang chủ</a><h1>📚 Theo bài học</h1><p class='sub'>Các bài nhỏ xếp theo bài học trong sách. <a href='#/bh'>Xem theo buổi học</a></p>";
+    var units = Object.keys(C.lessons || {}).reverse(), names = C.baiNames || {};
+    units.forEach(function (u) {
+      var list = C.steps.filter(function (s) { return String(s.unit) === String(u); });
+      if (!list.length) return;
+      var dn = list.filter(function (s) { return stepStatus(s.id); }).length;
+      h += "<h2>" + esc(C.lessons[u]) + "</h2><p class='sub'>Đã học " + dn + "/" + list.length + " bài nhỏ</p>";
+      var bais = {}; list.forEach(function (s) { (bais[s.bai] = bais[s.bai] || []).push(s); });
+      Object.keys(bais).sort(function (a, b) { return a - b; }).forEach(function (b) {
+        var nm = (names[u] && names[u][b]) || ("Bài " + b);
+        h += "<h3>Bài " + b + ": " + esc(nm) + "</h3><div class='list'>" + bais[b].map(stepRow).join("") + "</div>";
+      });
     });
     view.innerHTML = h;
   }
@@ -504,13 +525,14 @@
     stopAudio(); $("#pop").hidden = true;
     var h = location.hash.replace(/^#\/?/, ""), parts = h.split("/"), p = parts[0] || "";
     var nav = { "": "home", "do": "do", ng: "ng", no: "no", vi: "vi", tu: "tu" };
-    var cur = p === "step" ? (STEPS[parts[1]] ? STEPS[parts[1]].track : "home") : (p === "on" || p === "bh" || p === "cd" ? "home" : nav[p]);
+    var cur = p === "step" ? (STEPS[parts[1]] ? STEPS[parts[1]].track : "home") : (p === "on" || p === "bh" || p === "bai" || p === "cd" ? "home" : nav[p]);
     document.querySelectorAll("#tabs a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-t") === cur); });
     if (TRACKS.indexOf(p) >= 0) pageTrack(p);
     else if (p === "step") pageStep(parts[1]);
     else if (p === "on") pageReview();
     else if (p === "tu") pageDict();
     else if (p === "bh") pageSessions();
+    else if (p === "bai") pageLessons();
     else if (p === "cd") pageSettings();
     else pageHome();
     window.scrollTo(0, 0);
