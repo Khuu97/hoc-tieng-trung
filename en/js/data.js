@@ -4132,7 +4132,7 @@ window.CONTENT = {
         "False (sai)"
        ],
        "ans": 0,
-       "why": "\"You get a lot of information.\""
+       "why": "\"You get a lot of information.\" (Đoạn 3)"
       },
       {
        "q": "Dan Stone watches football on Monday nights.",
@@ -4141,7 +4141,7 @@ window.CONTENT = {
         "False (sai)"
        ],
        "ans": 1,
-       "why": "Anh nói vậy với bạn bè, \"but that isn't true\". Thật ra anh xem Antiques Roadshow."
+       "why": "Anh nói vậy với bạn bè, \"but that isn't true\". Thật ra anh xem Antiques Roadshow. (Đoạn 1–2)"
       },
       {
        "q": "Antiques Roadshow is a sports show.",
@@ -4150,7 +4150,16 @@ window.CONTENT = {
         "False (sai)"
        ],
        "ans": 1,
-       "why": "\"It is a show about antiques and collections.\""
+       "why": "\"It is a show about antiques and collections.\" (Đoạn 2)"
+      },
+      {
+       "q": "Antiques Roadshow buys items from the guests.",
+       "opts": [
+        "True (đúng)",
+        "False (sai)"
+       ],
+       "ans": 1,
+       "why": "Bài không nói chương trình mua đồ. Chuyên gia chỉ \"say how much the items are worth\" (nói giá trị). Đoạn 3."
       }
      ]
     },
@@ -4159,48 +4168,64 @@ window.CONTENT = {
      "title": "Part 3: Match the question with the answer",
      "items": [
       {
-       "q": "How many people watch Antiques Roadshow every week?",
+       "q": "What do Stone's friends think he watches on Monday nights?",
        "opts": [
-        "$125,000",
-        "A signed baseball and his baseball cards",
-        "14 million",
-        "Items from home"
+        "a. items from home",
+        "b. $125,000",
+        "c. football",
+        "d. a signed baseball and his baseball cards",
+        "e. 14 million"
        ],
        "ans": 2,
-       "why": "Fourteen million people watch it every week."
+       "why": "Đoạn 1: \"I tell my friends that I am watching Monday Night Football\" (đây là câu ví dụ của sách, đáp án c)."
+      },
+      {
+       "q": "How many people watch Antiques Roadshow every week?",
+       "opts": [
+        "a. items from home",
+        "b. $125,000",
+        "c. football",
+        "d. a signed baseball and his baseball cards",
+        "e. 14 million"
+       ],
+       "ans": 4,
+       "why": "Đoạn 2: Fourteen million people watch it every week."
       },
       {
        "q": "What do people bring to Antiques Roadshow?",
        "opts": [
-        "$125,000",
-        "A signed baseball and his baseball cards",
-        "14 million",
-        "Items from home"
+        "a. items from home",
+        "b. $125,000",
+        "c. football",
+        "d. a signed baseball and his baseball cards",
+        "e. 14 million"
        ],
-       "ans": 3,
-       "why": "Khách mang đồ cũ (art, furniture, books, toys) từ nhà."
+       "ans": 0,
+       "why": "Đoạn 3: khách mang đồ cũ (old art, furniture, books, toys) từ nhà."
       },
       {
        "q": "How much is the woman's painting worth?",
        "opts": [
-        "$125,000",
-        "A signed baseball and his baseball cards",
-        "14 million",
-        "Items from home"
+        "a. items from home",
+        "b. $125,000",
+        "c. football",
+        "d. a signed baseball and his baseball cards",
+        "e. 14 million"
        ],
-       "ans": 0,
-       "why": "\"Your painting is worth about $125,000.\""
+       "ans": 1,
+       "why": "Đoạn 6: worth about $125,000."
       },
       {
        "q": "What items does Stone have from his father?",
        "opts": [
-        "$125,000",
-        "A signed baseball and his baseball cards",
-        "14 million",
-        "Items from home"
+        "a. items from home",
+        "b. $125,000",
+        "c. football",
+        "d. a signed baseball and his baseball cards",
+        "e. 14 million"
        ],
-       "ans": 1,
-       "why": "\"My father gave them to me\" (the ball and the cards)."
+       "ans": 3,
+       "why": "Đoạn 7: the ball and the cards; My father gave them to me."
       }
      ]
     }
@@ -4610,6 +4635,56 @@ window.CONTENT = {
        ],
        "ans": 3,
        "why": "Difficult to find = rare: Rule 4 (Collect rare items)."
+      }
+     ]
+    },
+    {
+     "t": "quiz",
+     "title": "Sách trang 60: Match each example with a rule",
+     "items": [
+      {
+       "q": "First, learn about antique toys. Then collect them.",
+       "opts": [
+        "Rule 1",
+        "Rule 2",
+        "Rule 3",
+        "Rule 4"
+       ],
+       "ans": 1,
+       "why": "Learn trước rồi mới sưu tầm: Rule 2."
+      },
+      {
+       "q": "Collecting coins from the 1800s is better than collecting common coins from today.",
+       "opts": [
+        "Rule 1",
+        "Rule 2",
+        "Rule 3",
+        "Rule 4"
+       ],
+       "ans": 3,
+       "why": "Tiền xu cũ hiếm hơn tiền xu thường: Rule 4."
+      },
+      {
+       "q": "If you love Barbie dolls, then collect them.",
+       "opts": [
+        "Rule 1",
+        "Rule 2",
+        "Rule 3",
+        "Rule 4"
+       ],
+       "ans": 0,
+       "why": "Yêu thích thì sưu tầm: Rule 1."
+      },
+      {
+       "q": "Don't buy a stamp for your collection if it is ripped.",
+       "opts": [
+        "Rule 1",
+        "Rule 2",
+        "Rule 3",
+        "Rule 4"
+       ],
+       "ans": 2,
+       "why": "Tem rách là tình trạng xấu: Rule 3."
       }
      ]
     },
@@ -8071,6 +8146,173 @@ window.CONTENT = {
     }
    ],
    "unit": "w3"
+  },
+  {
+   "id": "do38",
+   "track": "do",
+   "bai": 4,
+   "title": "Dan Stone có làm theo bốn quy tắc không? (sách trang 61)",
+   "minutes": 6,
+   "summary": "Nối ý về bộ sưu tập của Dan với bốn quy tắc.",
+   "unit": 3,
+   "blocks": [
+    {
+     "t": "quiz",
+     "title": "Match the idea about Dan's collection with the rule",
+     "items": [
+      {
+       "q": "Dan doesn't like baseball, but his signed baseball has sentimental value.",
+       "opts": [
+        "Rule 1: Enjoy",
+        "Rule 2: Learn",
+        "Rule 3: Look for the best",
+        "Rule 4: Collect rare items"
+       ],
+       "ans": 0,
+       "why": "Sách: Rule 1 → d."
+      },
+      {
+       "q": "He watches Antiques Roadshow.",
+       "opts": [
+        "Rule 1: Enjoy",
+        "Rule 2: Learn",
+        "Rule 3: Look for the best",
+        "Rule 4: Collect rare items"
+       ],
+       "ans": 1,
+       "why": "Sách: Rule 2 → c."
+      },
+      {
+       "q": "His baseball is in perfect condition.",
+       "opts": [
+        "Rule 1: Enjoy",
+        "Rule 2: Learn",
+        "Rule 3: Look for the best",
+        "Rule 4: Collect rare items"
+       ],
+       "ans": 2,
+       "why": "Sách: Rule 3 → b."
+      },
+      {
+       "q": "The baseball is rare. It was signed by two famous baseball players.",
+       "opts": [
+        "Rule 1: Enjoy",
+        "Rule 2: Learn",
+        "Rule 3: Look for the best",
+        "Rule 4: Collect rare items"
+       ],
+       "ans": 3,
+       "why": "Sách: Rule 4 → a."
+      }
+     ]
+    },
+    {
+     "t": "write",
+     "title": "Synthesize",
+     "prompt": "Is Dan Stone a smart collector? Did he follow the four rules? Bắt đầu: Dan Stone (is / isn't) a smart collector. He ... Viết thêm 4–5 câu.",
+     "starters": [
+      "Dan Stone is a smart collector. He ...",
+      "He follows Rule 3 because ...",
+      "Also, ..."
+     ],
+     "model": "Dan Stone is a smart collector. He watches Antiques Roadshow to learn. His baseball is in perfect condition and it is rare. His items have sentimental value."
+    }
+   ]
+  },
+  {
+   "id": "vi18",
+   "track": "vi",
+   "bai": 1,
+   "title": "Ôn từ vựng sách trang 62 (Review)",
+   "minutes": 7,
+   "summary": "Điền từ vào đoạn văn theo sách: valuable, condition, guest, worth, favorite, collection, rare, similar, sentimental, expert, items.",
+   "unit": 3,
+   "blocks": [
+    {
+     "t": "typein",
+     "title": "Complete the sentences",
+     "items": [
+      {
+       "q": "I found some of my childhood toys. Maybe they are ____ today.",
+       "ans": [
+        "valuable"
+       ],
+       "why": "(condition / valuable): maybe they are valuable."
+      },
+      {
+       "q": "They are all in good ____.",
+       "ans": [
+        "condition"
+       ],
+       "why": "in good condition."
+      },
+      {
+       "q": "My mother wants to be a ____ on Antiques Roadshow.",
+       "ans": [
+        "guest"
+       ],
+       "why": "(guest / worth): guest = khách."
+      },
+      {
+       "q": "The watch isn't ____ very much, but she enjoys wearing it.",
+       "ans": [
+        "worth"
+       ],
+       "why": "isn't worth very much."
+      },
+      {
+       "q": "I love art. My ____ artist is Claude Monet.",
+       "ans": [
+        "favorite",
+        "favourite"
+       ],
+       "why": "(collection / favorite): favorite artist."
+      },
+      {
+       "q": "A museum in Paris has a big ____ of Monet's paintings.",
+       "ans": [
+        "collection"
+       ],
+       "why": "a big collection of paintings."
+      },
+      {
+       "q": "This was my grandparents' kitchen table. It is very ____.",
+       "ans": [
+        "rare"
+       ],
+       "why": "(sentimental / rare / similar): rất hiếm."
+      },
+      {
+       "q": "..., so you can't buy a ____ table today.",
+       "ans": [
+        "similar"
+       ],
+       "why": "similar table = bàn giống vậy."
+      },
+      {
+       "q": "I keep it because it has a lot of ____ value.",
+       "ans": [
+        "sentimental"
+       ],
+       "why": "sentimental value."
+      },
+      {
+       "q": "He is an ____ on the U.S. Civil War.",
+       "ans": [
+        "expert"
+       ],
+       "why": "(expert / items): expert."
+      },
+      {
+       "q": "He knows a lot about it, and he collects ____ from the war.",
+       "ans": [
+        "items"
+       ],
+       "why": "collects items."
+      }
+     ]
+    }
+   ]
   }
  ],
  "glossary": [
@@ -9631,7 +9873,9 @@ window.CONTENT = {
     "vi8",
     "vi9",
     "vi10",
-    "vi11"
+    "vi11",
+    "do38",
+    "vi18"
    ]
   },
   {
