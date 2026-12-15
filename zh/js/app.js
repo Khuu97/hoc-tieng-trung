@@ -163,7 +163,7 @@
   }
   function stepRow(s, extra) {
     var tr = C.tracks[s.track];
-    return "<a class='row' href='#/step/" + s.id + "'><span class='ic'>" + tr.icon + "</span><span class='rt'><b>" + esc(s.title) + "</b><small>" + esc(s.summary) + "</small></span><span class='rr'>" + chip(stepStatus(s.id)) + "<small>" + s.minutes + " phút</small></span></a>";
+    return "<a class='row' href='#/step/" + s.id + "'><span class='ic'>" + (s.icon || tr.icon) + "</span><span class='rt'><b>" + esc(s.title) + "</b><small>" + esc(s.summary) + "</small></span><span class='rr'>" + chip(stepStatus(s.id)) + "<small>" + s.minutes + " phút</small></span></a>";
   }
 
   function pageHome() {
@@ -193,7 +193,7 @@
       h += "<p>Hôm nay bạn đã học <b>" + todaySteps.length + "</b> bài nhỏ và ôn <b>" + todayCards.length + "</b> thẻ.</p>";
       if (todaySteps.length) {
         h += "<ul class='sum'>";
-        todaySteps.forEach(function (l) { var s = STEPS[l.id]; if (s) h += "<li>" + C.tracks[s.track].icon + " " + esc(s.title) + " " + (l.r === "ok" ? "<span class='chip ok'>Đã hiểu</span>" : "<span class='chip re'>Cần ôn</span>") + "</li>"; });
+        todaySteps.forEach(function (l) { var s = STEPS[l.id]; if (s) h += "<li>" + (s.icon || C.tracks[s.track].icon) + " " + esc(s.title) + " " + (l.r === "ok" ? "<span class='chip ok'>Đã hiểu</span>" : "<span class='chip re'>Cần ôn</span>") + "</li>"; });
         h += "</ul>";
       }
     }
@@ -256,7 +256,7 @@
   function pageStep(id) {
     var s = STEPS[id]; if (!s) { location.hash = "#/"; return; }
     var tr = C.tracks[s.track];
-    view.innerHTML = "<a class='back' href='#/" + s.track + "'>← " + tr.name + "</a><h1>" + esc(s.title) + "</h1><p class='sub'>" + tr.icon + " " + s.minutes + " phút · " + esc(s.summary) + "</p><div id='blocks'></div><div id='done'></div>";
+    view.innerHTML = "<a class='back' href='#/" + s.track + "'>← " + tr.name + "</a><h1>" + (s.icon ? s.icon + " " : "") + esc(s.title) + "</h1><p class='sub'>" + tr.icon + " " + s.minutes + " phút · " + esc(s.summary) + "</p><div id='blocks'></div><div id='done'></div>";
     var root = $("#blocks"); s.blocks.forEach(function (b) { renderBlock(b, root); });
     markHan(root);
     if (root.querySelector(".hz")) root.insertAdjacentHTML("afterbegin", "<p class='sub'>👆 Rê chuột hoặc chạm vào chữ Hán để xem cách đọc và nghĩa.</p>");

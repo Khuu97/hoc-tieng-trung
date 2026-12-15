@@ -641,6 +641,10 @@ window.CONTENT = (function () {
     for (var i = 0; i < s.blocks.length; i++) if (s.blocks[i].t === "table") { s.blocks[i] = { t: "guide", head: g.head, rows: g.rows }; break; }
   });
 
+  /* Icon riêng cho từng bài */
+  var ICONS = {pa0:"🧩",pa1:"🎵",pa2:"🔀",pa3:"👄",pa4:"👅",pa5:"🗣️",pa6:"🅰️",pa7:"🔗",pa8:"🎶",pa9:"🐍",pa10:"🌀",pa11:"😁",pa12:"🪜",pa13:"👃",pa14:"🔔",pa15:"✅",vi1:"🖌️",vi2:"1️⃣",vi3:"🐴",vi4:"5️⃣",vi5:"🙆",vi6:"🧱",gt1:"👋",gt2:"🙏",gt3:"🙋",gt4:"💼",gt5:"👨‍👩‍👧‍👦",gt6:"🔢",gt7:"⏰",gt8:"🛒",gt9:"🏫"};
+  steps.forEach(function (s) { s.icon = ICONS[s.id]; });
+
   /* Ngân hàng câu hỏi "Nghe và chọn thanh": thanh của chữ ĐẦU TIÊN */
   var toneBank = [
     { mp3: "ma1", tone: 1, han: "妈妈", py: "māma" }, { mp3: "ma2", tone: 2, han: "麻烦", py: "máfan" },
