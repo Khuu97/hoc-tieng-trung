@@ -481,12 +481,12 @@ window.CONTENT = (function () {
       blocks: [
         { t: "dialog", title: "Bài giới thiệu mẫu", lines: [
           { who: "", han: "大家好！", py: "Dàjiā hǎo!", vi: "Chào mọi người!", mp3: "dajiahao" },
-          { who: "", han: "我叫小明。", py: "Wǒ jiào Xiǎo Míng.", vi: "Tôi tên là Tiểu Minh. (Thay bằng tên của bạn)", mp3: "wojiao" },
+          { who: "", han: "我叫小明。", py: "Wǒ jiào Xiǎo Míng.", vi: "Tôi tên là Tiểu Minh. (Thay bằng tên của bạn)", boi: "ủa chiào xiảo mính", mp3: "wojiao" },
           { who: "", han: "我是越南人。", py: "Wǒ shì Yuènán rén.", vi: "Tôi là người Việt Nam.", mp3: "woshi_vn" },
           { who: "", han: "我是学生。", py: "Wǒ shì xuésheng.", vi: "Tôi là học sinh.", mp3: "woshi_xs" },
-          { who: "", han: "我在学习汉语。", py: "Wǒ zài xuéxí Hànyǔ.", vi: "Tôi đang học tiếng Trung.", mp3: "wozai" },
-          { who: "", han: "我的汉语不太好。", py: "Wǒ de Hànyǔ bú tài hǎo.", vi: "Tiếng Trung của tôi chưa tốt lắm.", mp3: "hanyu_bu" },
-          { who: "", han: "请多关照！", py: "Qǐng duō guānzhào!", vi: "Mong được giúp đỡ nhiều!", mp3: "qing" }
+          { who: "", han: "我在学习汉语。", py: "Wǒ zài xuéxí Hànyǔ.", vi: "Tôi đang học tiếng Trung.", boi: "ủa chại xuế-xí hạn-ǚ", mp3: "wozai" },
+          { who: "", han: "我的汉语不太好。", py: "Wǒ de Hànyǔ bú tài hǎo.", vi: "Tiếng Trung của tôi chưa tốt lắm.", boi: "ủa tợ hạn-ǚ pủ thại hảo", mp3: "hanyu_bu" },
+          { who: "", han: "请多关照！", py: "Qǐng duō guānzhào!", vi: "Mong được giúp đỡ nhiều!", boi: "chỉnh tua quan-chạo", mp3: "qing" }
         ] },
         { t: "tip", html: "<b>我叫 (wǒ jiào)</b> đọc bồi \"ủa chiào\": wǒ chỉ đọc nửa thanh 3 vì đứng trước thanh 4, jiào rơi mạnh. Sau 我叫, bạn điền tên mình (có thể đọc bằng pinyin hoặc nhờ thầy cô ghi chữ Hán)." },
         { t: "tip", html: "Trong bài này có một số từ mới (学生, 学习, 汉语...). Bạn chưa cần nhớ hết, chỉ cần nghe và bắt chước cả câu." }
@@ -555,7 +555,7 @@ window.CONTENT = (function () {
           A("一二三四五", "yī èr sān sì wǔ", "1, 2, 3, 4, 5", "i ạ san sự ủ", "g_shu15"),
           A("六七八九十", "liù qī bā jiǔ shí", "6, 7, 8, 9, 10", "liệu chi pa chiểu sứ", "g_shu60")
         ] },
-        { t: "table", head: ["Số", "Chữ", "Pinyin"], rows: [["1", "一", "yī"], ["2", "二", "èr"], ["3", "三", "sān"], ["4", "四", "sì"], ["5", "五", "wǔ"], ["6", "六", "liù"], ["7", "七", "qī"], ["8", "八", "bā"], ["9", "九", "jiǔ"], ["10", "十", "shí"]] },
+        { t: "table", head: ["Số", "Chữ", "Pinyin", "Đọc bồi"], rows: [["1", "一", "yī", "i"], ["2", "二", "èr", "ạ"], ["3", "三", "sān", "san"], ["4", "四", "sì", "sự"], ["5", "五", "wǔ", "ủ"], ["6", "六", "liù", "liệu"], ["7", "七", "qī", "chi"], ["8", "八", "bā", "pa"], ["9", "九", "jiǔ", "chiểu"], ["10", "十", "shí", "sứ"]] },
         { t: "dialog", title: "Hội thoại mẫu", lines: [
           { who: "A", han: "你多大？", py: "Nǐ duō dà?", vi: "Bạn bao nhiêu tuổi?", boi: "nỉ tua tạ", mp3: "g_duoda" },
           { who: "B", han: "我十六岁。", py: "Wǒ shíliù suì.", vi: "Tôi 16 tuổi.", boi: "ủa sứ-liệu suậy", mp3: "g_shiliu" },
@@ -575,7 +575,7 @@ window.CONTENT = (function () {
       id: "gt7", track: "gt", bai: 9, title: "Giờ giấc và ngày thứ", minutes: 5,
       summary: "Hỏi giờ, hỏi thứ, hẹn gặp.",
       blocks: [
-        { t: "table", head: ["Tiếng Trung", "Pinyin", "Nghĩa"], rows: [["星期一", "xīngqīyī", "thứ Hai"], ["星期二", "xīngqī'èr", "thứ Ba"], ["星期三", "xīngqīsān", "thứ Tư"], ["星期四", "xīngqīsì", "thứ Năm"], ["星期五", "xīngqīwǔ", "thứ Sáu"], ["星期六", "xīngqīliù", "thứ Bảy"], ["星期天", "xīngqītiān", "Chủ nhật"]] },
+        { t: "table", head: ["Tiếng Trung", "Pinyin", "Nghĩa", "Đọc bồi"], rows: [["星期一", "xīngqīyī", "thứ Hai", "xinh-chi i"], ["星期二", "xīngqī'èr", "thứ Ba", "xinh-chi ạ"], ["星期三", "xīngqīsān", "thứ Tư", "xinh-chi san"], ["星期四", "xīngqīsì", "thứ Năm", "xinh-chi sự"], ["星期五", "xīngqīwǔ", "thứ Sáu", "xinh-chi ủ"], ["星期六", "xīngqīliù", "thứ Bảy", "xinh-chi liệu"], ["星期天", "xīngqītiān", "Chủ nhật", "xinh-chi thiên"]] },
         { t: "dialog", title: "Hội thoại mẫu", lines: [
           { who: "A", han: "现在几点？", py: "Xiànzài jǐ diǎn?", vi: "Bây giờ mấy giờ?", boi: "xiện-chại chí tiển", mp3: "g_jidian" },
           { who: "B", han: "现在七点。", py: "Xiànzài qī diǎn.", vi: "Bây giờ 7 giờ.", boi: "xiện-chại chi tiển", mp3: "g_qidian" },
@@ -655,19 +655,19 @@ window.CONTENT = (function () {
 
   /* Thông tin từng chữ cho phần Viết chữ */
   var chars = {
-    "永": { py: "yǒng", vi: "vĩnh viễn (chữ mẫu 8 nét)", n: 5, order: "chấm → ngang gập móc → ngang phẩy → phẩy → mác" },
-    "一": { py: "yī", vi: "số 1", n: 1, order: "một nét ngang, từ trái sang phải" },
-    "八": { py: "bā", vi: "số 8", n: 2, order: "phẩy → mác" },
-    "大": { py: "dà", vi: "to, lớn", n: 3, order: "ngang → phẩy → mác" },
-    "口": { py: "kǒu", vi: "miệng", n: 3, order: "sổ trái → ngang gập sổ → ngang đáy" },
-    "女": { py: "nǚ", vi: "nữ", n: 3, order: "phẩy chấm → phẩy → ngang" },
-    "马": { py: "mǎ", vi: "ngựa", n: 3, order: "ngang gập → sổ gập móc → ngang cuối" },
-    "不": { py: "bù / bú", vi: "không", n: 4, order: "ngang → phẩy → sổ → chấm" },
-    "五": { py: "wǔ", vi: "số 5", n: 4, order: "ngang → sổ → ngang gập → ngang đáy" },
-    "白": { py: "bái", vi: "trắng", n: 5, order: "phẩy → sổ → ngang gập → ngang → ngang đáy" },
-    "好": { py: "hǎo", vi: "tốt, khỏe", n: 6, order: "viết 女 trước (3 nét), rồi 子 (3 nét)" },
-    "你": { py: "nǐ", vi: "bạn", n: 7, order: "bộ 亻 (phẩy, sổ), rồi 尔 (phẩy, ngang phẩy, sổ móc, phẩy, chấm)" },
-    "我": { py: "wǒ", vi: "tôi", n: 7, order: "phẩy → ngang → sổ móc → hất → mác móc → phẩy → chấm" }
+    "永": { boi: "dủng", py: "yǒng", vi: "vĩnh viễn (chữ mẫu 8 nét)", n: 5, order: "chấm → ngang gập móc → ngang phẩy → phẩy → mác" },
+    "一": { boi: "i", py: "yī", vi: "số 1", n: 1, order: "một nét ngang, từ trái sang phải" },
+    "八": { boi: "pa", py: "bā", vi: "số 8", n: 2, order: "phẩy → mác" },
+    "大": { boi: "tạ", py: "dà", vi: "to, lớn", n: 3, order: "ngang → phẩy → mác" },
+    "口": { boi: "khẩu", py: "kǒu", vi: "miệng", n: 3, order: "sổ trái → ngang gập sổ → ngang đáy" },
+    "女": { boi: "nǚ (ü, giọng hỏi)", py: "nǚ", vi: "nữ", n: 3, order: "phẩy chấm → phẩy → ngang" },
+    "马": { boi: "mả", py: "mǎ", vi: "ngựa", n: 3, order: "ngang gập → sổ gập móc → ngang cuối" },
+    "不": { boi: "pụ / pủ", py: "bù / bú", vi: "không", n: 4, order: "ngang → phẩy → sổ → chấm" },
+    "五": { boi: "ủ", py: "wǔ", vi: "số 5", n: 4, order: "ngang → sổ → ngang gập → ngang đáy" },
+    "白": { boi: "pái", py: "bái", vi: "trắng", n: 5, order: "phẩy → sổ → ngang gập → ngang → ngang đáy" },
+    "好": { boi: "hảo", py: "hǎo", vi: "tốt, khỏe", n: 6, order: "viết 女 trước (3 nét), rồi 子 (3 nét)" },
+    "你": { boi: "nỉ", py: "nǐ", vi: "bạn", n: 7, order: "bộ 亻 (phẩy, sổ), rồi 尔 (phẩy, ngang phẩy, sổ móc, phẩy, chấm)" },
+    "我": { boi: "ủa", py: "wǒ", vi: "tôi", n: 7, order: "phẩy → ngang → sổ móc → hất → mác móc → phẩy → chấm" }
   };
 
   var tracks = {

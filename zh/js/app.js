@@ -81,6 +81,7 @@
 
   /* ---------- hiển thị khối nội dung ---------- */
   function forvo(han) { return "https://forvo.com/word/" + encodeURIComponent(han) + "/#zh"; }
+  function boiOf(l) { var x = LESSON[l.han.replace(/[！。，？…!?.,]/g, "")]; return l.boi || (x && x.boi) || ""; }
   function renderBlock(b, root) {
     var el = document.createElement("div"); el.className = "blk";
     if (b.t === "p") { el.innerHTML = "<p>" + b.html + "</p>"; }
@@ -100,14 +101,14 @@
     } else if (b.t === "audio") {
       var g = "<h3>" + esc(b.title || "Nghe") + "</h3><div class='agrid'>";
       b.items.forEach(function (it, i) {
-        g += "<div class='acard'><div class='han'>" + esc(it.han) + "</div><div class='py'>" + esc(it.py) + "</div><div class='vi'>" + esc(it.vi) + "</div><div class='boi'>" + esc(it.boi) + "</div>" +
+        g += "<div class='acard'><div class='han" + (it.han.length > 4 ? " long" : "") + "'>" + esc(it.han) + "</div><div class='py'>" + esc(it.py) + "</div><div class='vi'>" + esc(it.vi) + "</div><div class='boi'>" + esc(it.boi) + "</div>" +
           "<div class='arow'><button class='btn sm' data-play='" + it.mp3 + "'>▶ Nghe</button><button class='btn sm ghost' data-say='" + esc(it.han) + "' title='Giọng đọc của điện thoại/máy tính'>🗣</button><a class='lnk' target='_blank' rel='noopener' href='" + forvo(it.han) + "'>Forvo</a></div></div>";
       });
       el.innerHTML = g + "</div>";
     } else if (b.t === "dialog") {
       var d = "<h3>" + esc(b.title || "Hội thoại") + "</h3><div class='dlg'>";
       b.lines.forEach(function (l) {
-        d += "<div class='line'><div class='lt'>" + (l.who ? "<span class='who'>" + esc(l.who) + "</span>" : "") + "<span class='han'>" + esc(l.han) + "</span></div><div class='py'>" + esc(l.py) + "</div><div class='vi'>" + esc(l.vi) + "</div><span class='lb'><button class='btn sm' data-play='" + l.mp3 + "'>▶</button><button class='btn sm ghost' data-say='" + esc(l.han) + "'>🗣</button></span></div>";
+        d += "<div class='line'><div class='lt'>" + (l.who ? "<span class='who'>" + esc(l.who) + "</span>" : "") + "<span class='han'>" + esc(l.han) + "</span></div><div class='py'>" + esc(l.py) + "</div><div class='vi'>" + esc(l.vi) + "</div>" + (boiOf(l) ? "<div class='boi'>Đọc bồi: " + esc(boiOf(l)) + "</div>" : "") + "<span class='lb'><button class='btn sm' data-play='" + l.mp3 + "'>▶</button><button class='btn sm ghost' data-say='" + esc(l.han) + "'>🗣</button></span></div>";
       });
       d += "</div><button class='btn ghost' data-playall='" + b.lines.map(function (l) { return l.mp3; }).join(",") + "'>▶ Nghe cả bài</button>";
       el.innerHTML = d;
@@ -122,7 +123,7 @@
   function writerCard(ch) {
     var info = C.chars[ch] || { py: "", vi: "", n: "", order: "" };
     var box = document.createElement("div"); box.className = "wcard";
-    box.innerHTML = "<div class='wtop'><span class='han big'>" + esc(ch) + "</span><div><div class='py'>" + esc(info.py) + "</div><div class='vi'>" + esc(info.vi) + "</div><div class='boi'>" + info.n + " nét</div></div></div>" +
+    box.innerHTML = "<div class='wtop'><span class='han big'>" + esc(ch) + "</span><div><div class='py'>" + esc(info.py) + "</div><div class='vi'>" + esc(info.vi) + "</div><div class='boi'>" + info.n + " nét" + (info.boi ? " · bồi: " + esc(info.boi) : "") + "</div></div></div>" +
       "<div class='wbox'></div><div class='wmsg'>Bấm \"Xem cách viết\" để xem, rồi \"Tự viết\" để tập.</div>" +
       "<div class='wbtn'><button class='btn sm' data-a='anim'>▶ Xem cách viết</button><button class='btn sm ghost' data-a='quiz'>✍️ Tự viết</button><button class='btn sm ghost' data-a='say'>🔊</button></div>" +
       "<div class='order'>Thứ tự nét: " + esc(info.order) + "</div>";
