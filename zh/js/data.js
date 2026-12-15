@@ -517,6 +517,120 @@ window.CONTENT = (function () {
         { id: "k_laoshi2", front: "我是老师", py: "Wǒ shì lǎoshī", vi: "tôi là giáo viên", boi: "ủa sừ lảo-sư", mp3: "laoshi" },
         { id: "k_gongzuo", front: "我在胡志明市工作", py: "Wǒ zài Húzhìmíng Shì gōngzuò", vi: "tôi làm việc ở TP.HCM", boi: "ủa chai hú-chư-mính sư cung-chua", mp3: "gongzuo" }
       ]
+    },
+    {
+      id: "gt5", track: "gt", bai: 9, title: "Gia đình", minutes: 5,
+      summary: "Hỏi và kể nhà có những ai.",
+      blocks: [
+        { t: "audio", title: "Từ cần nhớ", items: [
+          A("爸爸", "bàba", "bố", "pạ-pạ", "g_baba"),
+          A("妈妈", "māma", "mẹ", "ma-mạ", "g_mama2"),
+          A("哥哥", "gēge", "anh trai", "cưa-cựa", "g_gege"),
+          A("姐姐", "jiějie", "chị gái", "chiể-chiệ", "g_jiejie"),
+          A("弟弟", "dìdi", "em trai", "tị-tị", "g_didi2"),
+          A("妹妹", "mèimei", "em gái", "mậy-mạy", "g_meimei")
+        ] },
+        { t: "dialog", title: "Hội thoại mẫu", lines: [
+          { who: "A", han: "你家有几口人？", py: "Nǐ jiā yǒu jǐ kǒu rén?", vi: "Nhà bạn có mấy người?", boi: "nỉ chia dẩu chí khẩu rấn", mp3: "g_jikouren" },
+          { who: "B", han: "我家有四口人。", py: "Wǒ jiā yǒu sì kǒu rén.", vi: "Nhà tôi có bốn người.", boi: "ủa chia dẩu sự khẩu rấn", mp3: "g_sikouren" },
+          { who: "A", han: "你有妹妹吗？", py: "Nǐ yǒu mèimei ma?", vi: "Bạn có em gái không?", boi: "ní dẩu mậy-mạy ma", mp3: "g_youmeimei" },
+          { who: "B", han: "我没有妹妹。", py: "Wǒ méiyǒu mèimei.", vi: "Tôi không có em gái.", boi: "ủa mấy-dẩu mậy-mạy", mp3: "g_meiyou" }
+        ] },
+        { t: "tip", html: "<b>口 (kǒu)</b> là lượng từ dùng để đếm số người trong nhà: 四口人." }
+      ],
+      cards: [
+        { id: "k_gt5_jikouren", front: "你家有几口人", py: "Nǐ jiā yǒu jǐ kǒu rén", vi: "nhà bạn có mấy người", boi: "nỉ chia dẩu chí khẩu rấn", mp3: "g_jikouren" },
+        { id: "k_gt5_sikouren", front: "我家有四口人", py: "Wǒ jiā yǒu sì kǒu rén", vi: "nhà tôi có bốn người", boi: "ủa chia dẩu sự khẩu rấn", mp3: "g_sikouren" },
+        { id: "k_gt5_baba", front: "爸爸", py: "bàba", vi: "bố", boi: "pạ-pạ", mp3: "g_baba" },
+        { id: "k_gt5_gege", front: "哥哥", py: "gēge", vi: "anh trai", boi: "cưa-cựa", mp3: "g_gege" },
+        { id: "k_gt5_jiejie", front: "姐姐", py: "jiějie", vi: "chị gái", boi: "chiể-chiệ", mp3: "g_jiejie" },
+        { id: "k_gt5_meimei", front: "妹妹", py: "mèimei", vi: "em gái", boi: "mậy-mạy", mp3: "g_meimei" }
+      ]
+    },
+    {
+      id: "gt6", track: "gt", bai: 9, title: "Số đếm và tuổi", minutes: 5,
+      summary: "Đếm 1 đến 10, hỏi tuổi.",
+      blocks: [
+        { t: "audio", title: "Từ cần nhớ", items: [
+          A("一二三四五", "yī èr sān sì wǔ", "1, 2, 3, 4, 5", "i ạ san sự ủ", "g_shu15"),
+          A("六七八九十", "liù qī bā jiǔ shí", "6, 7, 8, 9, 10", "liệu chi pa chiểu sứ", "g_shu60")
+        ] },
+        { t: "table", head: ["Số", "Chữ", "Pinyin"], rows: [["1", "一", "yī"], ["2", "二", "èr"], ["3", "三", "sān"], ["4", "四", "sì"], ["5", "五", "wǔ"], ["6", "六", "liù"], ["7", "七", "qī"], ["8", "八", "bā"], ["9", "九", "jiǔ"], ["10", "十", "shí"]] },
+        { t: "dialog", title: "Hội thoại mẫu", lines: [
+          { who: "A", han: "你多大？", py: "Nǐ duō dà?", vi: "Bạn bao nhiêu tuổi?", boi: "nỉ tua tạ", mp3: "g_duoda" },
+          { who: "B", han: "我十六岁。", py: "Wǒ shíliù suì.", vi: "Tôi 16 tuổi.", boi: "ủa sứ-liệu suậy", mp3: "g_shiliu" },
+          { who: "A", han: "你呢？", py: "Nǐ ne?", vi: "Còn bạn?", boi: "nỉ nưa", mp3: "g_nine" },
+          { who: "B", han: "我十五岁。", py: "Wǒ shíwǔ suì.", vi: "Tôi 15 tuổi.", boi: "ủa sứ-ủ suậy", mp3: "g_shiwu" }
+        ] },
+        { t: "tip", html: "Ghép số rất dễ: 十六 = mười sáu, 二十 = hai mươi, 二十五 = hai mươi lăm. Hỏi trẻ nhỏ thường dùng 你几岁？" }
+      ],
+      cards: [
+        { id: "k_gt6_duoda", front: "你多大", py: "Nǐ duō dà", vi: "bạn bao nhiêu tuổi", boi: "nỉ tua tạ", mp3: "g_duoda" },
+        { id: "k_gt6_shiliu", front: "我十六岁", py: "Wǒ shíliù suì", vi: "tôi 16 tuổi", boi: "ủa sứ-liệu suậy", mp3: "g_shiliu" },
+        { id: "k_gt6_shu15", front: "一二三四五", py: "yī èr sān sì wǔ", vi: "1, 2, 3, 4, 5", boi: "i ạ san sự ủ", mp3: "g_shu15" },
+        { id: "k_gt6_shu60", front: "六七八九十", py: "liù qī bā jiǔ shí", vi: "6, 7, 8, 9, 10", boi: "liệu chi pa chiểu sứ", mp3: "g_shu60" }
+      ]
+    },
+    {
+      id: "gt7", track: "gt", bai: 9, title: "Giờ giấc và ngày thứ", minutes: 5,
+      summary: "Hỏi giờ, hỏi thứ, hẹn gặp.",
+      blocks: [
+        { t: "table", head: ["Tiếng Trung", "Pinyin", "Nghĩa"], rows: [["星期一", "xīngqīyī", "thứ Hai"], ["星期二", "xīngqī'èr", "thứ Ba"], ["星期三", "xīngqīsān", "thứ Tư"], ["星期四", "xīngqīsì", "thứ Năm"], ["星期五", "xīngqīwǔ", "thứ Sáu"], ["星期六", "xīngqīliù", "thứ Bảy"], ["星期天", "xīngqītiān", "Chủ nhật"]] },
+        { t: "dialog", title: "Hội thoại mẫu", lines: [
+          { who: "A", han: "现在几点？", py: "Xiànzài jǐ diǎn?", vi: "Bây giờ mấy giờ?", boi: "xiện-chại chí tiển", mp3: "g_jidian" },
+          { who: "B", han: "现在七点。", py: "Xiànzài qī diǎn.", vi: "Bây giờ 7 giờ.", boi: "xiện-chại chi tiển", mp3: "g_qidian" },
+          { who: "A", han: "今天星期几？", py: "Jīntiān xīngqī jǐ?", vi: "Hôm nay thứ mấy?", boi: "chin-thiên xinh-chi chỉ", mp3: "g_xingqiji" },
+          { who: "B", han: "今天星期二。", py: "Jīntiān xīngqī'èr.", vi: "Hôm nay thứ Ba.", boi: "chin-thiên xinh-chi ạ", mp3: "g_xingqier" },
+          { who: "A", han: "明天见！", py: "Míngtiān jiàn!", vi: "Mai gặp nhé!", boi: "mính-thiên chiện", mp3: "g_mingtian" }
+        ] },
+        { t: "tip", html: "Tiếng Trung đếm thứ lệch tiếng Việt một số: 星期一 (\"tuần một\") là thứ Hai." }
+      ],
+      cards: [
+        { id: "k_gt7_jidian", front: "现在几点", py: "Xiànzài jǐ diǎn", vi: "bây giờ mấy giờ", boi: "xiện-chại chí tiển", mp3: "g_jidian" },
+        { id: "k_gt7_qidian", front: "现在七点", py: "Xiànzài qī diǎn", vi: "bây giờ 7 giờ", boi: "xiện-chại chi tiển", mp3: "g_qidian" },
+        { id: "k_gt7_xingqiji", front: "今天星期几", py: "Jīntiān xīngqī jǐ", vi: "hôm nay thứ mấy", boi: "chin-thiên xinh-chi chỉ", mp3: "g_xingqiji" },
+        { id: "k_gt7_mingtian", front: "明天见", py: "Míngtiān jiàn", vi: "mai gặp nhé", boi: "mính-thiên chiện", mp3: "g_mingtian" }
+      ]
+    },
+    {
+      id: "gt8", track: "gt", bai: 9, title: "Mua sắm", minutes: 5,
+      summary: "Hỏi giá, trả giá lịch sự.",
+      blocks: [
+        { t: "dialog", title: "Hội thoại mẫu", lines: [
+          { who: "A", han: "这个多少钱？", py: "Zhège duōshao qián?", vi: "Cái này bao nhiêu tiền?", boi: "chưa-cựa tua-sạo chiến", mp3: "g_duoshaoqian" },
+          { who: "B", han: "二十块。", py: "Èrshí kuài.", vi: "Hai mươi tệ.", boi: "ạ-sứ khoại", mp3: "g_ershikuai" },
+          { who: "A", han: "太贵了！", py: "Tài guì le!", vi: "Đắt quá!", boi: "thại quậy lợ", mp3: "g_taigui" },
+          { who: "A", han: "便宜一点儿吧。", py: "Piányi yìdiǎnr ba.", vi: "Rẻ một chút đi.", boi: "phiến-i ị-tiểr pa", mp3: "g_pianyi" },
+          { who: "B", han: "好的。", py: "Hǎo de.", vi: "Được thôi.", boi: "hảo tơ", mp3: "g_haode" }
+        ] },
+        { t: "tip", html: "<b>块 (kuài)</b> là cách nói thường ngày của đồng tệ (元 yuán)." }
+      ],
+      cards: [
+        { id: "k_gt8_duoshaoqian", front: "这个多少钱", py: "Zhège duōshao qián", vi: "cái này bao nhiêu tiền", boi: "chưa-cựa tua-sạo chiến", mp3: "g_duoshaoqian" },
+        { id: "k_gt8_ershikuai", front: "二十块", py: "Èrshí kuài", vi: "hai mươi tệ", boi: "ạ-sứ khoại", mp3: "g_ershikuai" },
+        { id: "k_gt8_taigui", front: "太贵了", py: "Tài guì le", vi: "đắt quá", boi: "thại quậy lợ", mp3: "g_taigui" },
+        { id: "k_gt8_pianyi", front: "便宜一点儿吧", py: "Piányi yìdiǎnr ba", vi: "rẻ một chút đi", boi: "phiến-i ị-tiểr pa", mp3: "g_pianyi" }
+      ]
+    },
+    {
+      id: "gt9", track: "gt", bai: 9, title: "Trong lớp học", minutes: 5,
+      summary: "Câu dùng khi học với thầy cô.",
+      blocks: [
+        { t: "dialog", title: "Hội thoại mẫu", lines: [
+          { who: "T", han: "上课！", py: "Shàng kè!", vi: "Vào học!", boi: "sạng khựa", mp3: "g_shangke" },
+          { who: "H", han: "老师好！", py: "Lǎoshī hǎo!", vi: "Em chào thầy cô!", boi: "lảo-sư hảo", mp3: "g_laoshihao" },
+          { who: "H", han: "请再说一遍。", py: "Qǐng zài shuō yí biàn.", vi: "Xin nói lại một lần nữa.", boi: "chỉnh chại sua í piện", mp3: "g_zaishuo" },
+          { who: "H", han: "我听不懂。", py: "Wǒ tīng bu dǒng.", vi: "Em nghe không hiểu.", boi: "ủa thinh pu tổng", mp3: "g_tingbudong" },
+          { who: "H", han: "老师，我有问题。", py: "Lǎoshī, wǒ yǒu wèntí.", vi: "Thầy/cô ơi, em có câu hỏi.", boi: "lảo-sư, úa dẩu uận-thí", mp3: "g_wenti" },
+          { who: "T", han: "下课！", py: "Xià kè!", vi: "Tan học!", boi: "xịa khựa", mp3: "g_xiake" }
+        ] }
+      ],
+      cards: [
+        { id: "k_gt9_zaishuo", front: "请再说一遍", py: "Qǐng zài shuō yí biàn", vi: "xin nói lại một lần nữa", boi: "chỉnh chại sua í piện", mp3: "g_zaishuo" },
+        { id: "k_gt9_tingbudong", front: "我听不懂", py: "Wǒ tīng bu dǒng", vi: "em nghe không hiểu", boi: "ủa thinh pu tổng", mp3: "g_tingbudong" },
+        { id: "k_gt9_wenti", front: "老师，我有问题", py: "Lǎoshī, wǒ yǒu wèntí", vi: "thầy/cô ơi, em có câu hỏi", boi: "lảo-sư, úa dẩu uận-thí", mp3: "g_wenti" },
+        { id: "k_gt9_laoshihao", front: "老师好", py: "Lǎoshī hǎo", vi: "em chào thầy cô", boi: "lảo-sư hảo", mp3: "g_laoshihao" }
+      ]
     }
   ];
 
@@ -559,8 +673,8 @@ window.CONTENT = (function () {
   var tracks = {
     pa: { name: "Phát âm", icon: "🔊", desc: "Thanh điệu, thanh mẫu, vận mẫu. Có nghe mẫu." },
     vi: { name: "Viết chữ", icon: "✍️", desc: "Nét cơ bản và thứ tự nét từng chữ. Tự viết thử." },
-    gt: { name: "Giao tiếp", icon: "💬", desc: "Câu chào và tự giới thiệu đơn giản." }
+    gt: { name: "Giao tiếp", icon: "💬", desc: "Chào hỏi và các tình huống hằng ngày." }
   };
 
-  return { sessions: sessions, title: "Bài 1 – 你好 (Xin chào)", lessons: { 1: "Bài 1 – 你好 (Xin chào)" }, steps: steps, toneBank: toneBank, chars: chars, tracks: tracks };
+  return { sessions: sessions, title: "tiếng Trung cơ bản", lessons: { 1: "Bài 1 – 你好 (Xin chào)", 9: "Chủ đề thường ngày (học thêm, ngoài bài của cô)" }, steps: steps, toneBank: toneBank, chars: chars, tracks: tracks };
 })();
