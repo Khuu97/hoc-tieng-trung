@@ -1,5 +1,7 @@
 /* Nội dung Bài 1. Mỗi "bước" là một bài nhỏ khoảng 5 phút. */
 window.CONTENT = (function () {
+  /* Bài trên lớp theo buổi: thêm { title, steps: ["id bước", ...] } khi có slide. */
+  var sessions = [{ title: "Buổi 1", steps: [] }];
   var A = function (han, py, vi, boi, mp3) { return { han: han, py: py, vi: vi, boi: boi, mp3: mp3 }; };
 
   var tone4 = [
@@ -560,5 +562,5 @@ window.CONTENT = (function () {
     gt: { name: "Giao tiếp", icon: "💬", desc: "Câu chào và tự giới thiệu đơn giản." }
   };
 
-  return { title: "Bài 1 – 你好 (Xin chào)", lessons: { 1: "Bài 1 – 你好 (Xin chào)" }, steps: steps, toneBank: toneBank, chars: chars, tracks: tracks };
+  return { sessions: sessions, title: "Bài 1 – 你好 (Xin chào)", lessons: { 1: "Bài 1 – 你好 (Xin chào)" }, steps: steps, toneBank: toneBank, chars: chars, tracks: tracks };
 })();

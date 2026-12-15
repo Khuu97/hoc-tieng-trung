@@ -231,7 +231,25 @@
     list.forEach(function (st) { var b = st.bai || 1; if (!groups[b]) { groups[b] = []; order.push(b); } groups[b].push(st); });
     var hh = "<h1>" + tr.icon + " " + tr.name + "</h1><p class='sub'>" + esc(tr.desc) + " · Đã học " + dn + "/" + list.length + "</p>";
     order.forEach(function (b) { hh += "<h2>" + esc((C.lessons && C.lessons[b]) || ("Bài " + b)) + "</h2><div class='list'>" + groups[b].map(stepRow).join("") + "</div>"; });
-    view.innerHTML = hh;
+    view.innerHTML = "<a class='back' href='#/th'>← Tự học</a>" + hh;
+  }
+
+  function pageClass() {
+    var h = "<h1>👩‍🏫 Lớp cô</h1><p class='sub'>Bài học trên lớp, xếp theo từng buổi.</p>";
+    (C.sessions || []).forEach(function (b) {
+      var list = b.steps.map(function (id) { return STEPS[id]; }).filter(Boolean);
+      h += "<h2>" + esc(b.title) + "</h2>" + (list.length ? "<div class='list'>" + list.map(stepRow).join("") + "</div>" : "<div class='card'>Nội dung đang được cập nhật.</div>");
+    });
+    view.innerHTML = h;
+  }
+  function pageSelf() {
+    var h = "<h1>🌱 Tự học</h1><p class='sub'>Luyện từng chút, dành cho người mới bắt đầu.</p><div class='list'>";
+    ["pa", "vi", "gt"].forEach(function (t) {
+      var tr = C.tracks[t], list = C.steps.filter(function (s) { return s.track === t; });
+      var dn = list.filter(function (s) { return stepStatus(s.id); }).length;
+      h += "<a class='row' href='#/" + t + "'><span class='ic'>" + tr.icon + "</span><span class='rt'><b>" + esc(tr.name) + "</b><small>" + esc(tr.desc) + "</small></span><span class='rr'><small>" + dn + "/" + list.length + "</small></span></a>";
+    });
+    view.innerHTML = h + "</div>";
   }
 
   function pageStep(id) {
@@ -618,11 +636,13 @@
   function route() {
     stopAudio(); hidePop();
     var h = location.hash.replace(/^#\/?/, ""), parts = h.split("/"), p = parts[0] || "";
-    var nav = { "": "home", pa: "pa", vi: "vi", gt: "gt", on: "on", tu: "tu", step: null, cd: null };
-    if (p === "step") { var s = STEPS[parts[1]]; nav.step = s ? s.track : "home"; }
-    document.querySelectorAll("#tabs a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-t") === (p === "step" ? nav.step : nav[p])); });
+    var nav = { "": "home", lc: "lc", th: "th", pa: "th", vi: "th", gt: "th", on: "on", tu: "tu", step: null, cd: null };
+    if (p === "step") { var s = STEPS[parts[1]]; nav.step = s ? "th" : "home"; }
+    document.querySelectorAll("#tabs a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-t") === (nav[p])); });
     if (p === "pa" || p === "vi" || p === "gt") pageTrack(p);
     else if (p === "step") pageStep(parts[1]);
+    else if (p === "lc") pageClass();
+    else if (p === "th") pageSelf();
     else if (p === "on") pageReview();
     else if (p === "tu") pageDict();
     else if (p === "cd") pageSettings();
