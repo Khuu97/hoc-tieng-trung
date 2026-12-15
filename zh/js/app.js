@@ -239,6 +239,8 @@
     var tr = C.tracks[s.track];
     view.innerHTML = "<a class='back' href='#/" + s.track + "'>← " + tr.name + "</a><h1>" + esc(s.title) + "</h1><p class='sub'>" + tr.icon + " " + s.minutes + " phút · " + esc(s.summary) + "</p><div id='blocks'></div><div id='done'></div>";
     var root = $("#blocks"); s.blocks.forEach(function (b) { renderBlock(b, root); });
+    markHan(root);
+    if (root.querySelector(".hz")) root.insertAdjacentHTML("afterbegin", "<p class='sub'>👆 Rê chuột hoặc chạm vào chữ Hán để xem cách đọc và nghĩa.</p>");
     renderDone(s);
   }
   function renderDone(s) {
@@ -370,10 +372,10 @@
   }
   var LESSON = {};
   (function () {
-    function add(han, py, vi, mp3) { var h = han.replace(/[！。，？…!?.,]/g, ""); if (h && !LESSON[h]) LESSON[h] = { py: py.replace(/[!?.…]/g, ""), vi: vi, mp3: mp3 }; }
+    function add(han, py, vi, mp3, boi) { var h = han.replace(/[！。，？…!?.,]/g, ""); if (!h) return; if (!LESSON[h]) LESSON[h] = { py: py.replace(/[!?.…]/g, ""), vi: vi, mp3: mp3 }; if (boi && !LESSON[h].boi) LESSON[h].boi = boi; }
     C.steps.forEach(function (s) {
-      (s.blocks || []).forEach(function (b) { if (b.t === "audio") b.items.forEach(function (x) { add(x.han, x.py, x.vi, x.mp3); }); if (b.t === "dialog") b.lines.forEach(function (x) { add(x.han, x.py, x.vi, x.mp3); }); });
-      (s.cards || []).forEach(function (c) { if (c.mp3) add(c.front, c.py, c.vi, c.mp3); });
+      (s.blocks || []).forEach(function (b) { if (b.t === "audio") b.items.forEach(function (x) { add(x.han, x.py, x.vi, x.mp3, x.boi); }); if (b.t === "dialog") b.lines.forEach(function (x) { add(x.han, x.py, x.vi, x.mp3); }); });
+      (s.cards || []).forEach(function (c) { if (c.mp3) add(c.front, c.py, c.vi, c.mp3, c.boi); });
     });
   })();
   function parseDict(txt) {
@@ -483,6 +485,115 @@
     })();
   }
 
+  /* ---------- rê chuột / chạm vào chữ Hán trong bài để xem cách đọc, nghĩa ---------- */
+  var HANRUN = /[㐀-鿿]+(?:[，。、！？,][㐀-鿿]+)*/g;
+  var pop = null, popFor = null, popT = null;
+  function markHan(root) {
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [], n;
+    while ((n = walker.nextNode())) if (HANRE.test(n.nodeValue) && !n.parentNode.closest("button,a,svg,textarea")) nodes.push(n);
+    nodes.forEach(function (node) {
+      var text = node.nodeValue, frag = document.createDocumentFragment(), last = 0, m;
+      HANRUN.lastIndex = 0;
+      while ((m = HANRUN.exec(text))) {
+        frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        var sp = document.createElement("span"); sp.className = "hz"; sp.tabIndex = 0; sp.textContent = m[0]; frag.appendChild(sp);
+        last = m.index + m[0].length;
+      }
+      frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
+  function dictMap() {
+    var map = {};
+    dict.rows.forEach(function (r) { var old = map[r.s]; if (!old || (/^[A-Z]/.test(old.p) && !/^[A-Z]/.test(r.p))) map[r.s] = r; });
+    return map;
+  }
+  /* một từ: ưu tiên nội dung bài học, rồi bảng chữ viết, cuối cùng là từ điển */
+  var WORDS = { "越南": { py: "Yuènán", vi: "Việt Nam" }, "是": { py: "shì", vi: "là" } };
+  function wordInfo(w, map) {
+    if (LESSON[w]) return LESSON[w];
+    if (WORDS[w]) return WORDS[w];
+    var c = C.chars[w]; if (c) return { py: c.py, vi: c.vi };
+    var r = map[w]; if (!r) return null;
+    var vi = r.d.replace(/\[([A-Za-z:1-5 ]+)\]/g, "").replace(/LT:\s*/g, "lượng từ ").split(/\s*;\s*/).slice(0, 2).join("; ");
+    return { py: r.marked ? r.p : pyMark(r.p), vi: vi, fromDict: true };
+  }
+  function segment(run, map) {
+    var out = [];
+    run.split(/[，。、！？,]/).forEach(function (s) {
+      var i = 0;
+      while (i < s.length) {
+        var n = Math.min(8, s.length - i);
+        /* không lấy cả câu làm một từ, để còn tách nghĩa từng từ */
+        if (i === 0 && n === s.length && n > 2) n--;
+        while (n > 1 && !wordInfo(s.substr(i, n), map)) n--;
+        var w = s.substr(i, n); out.push([w, wordInfo(w, map)]); i += n;
+      }
+    });
+    return out;
+  }
+  function popHtml(run, loading) {
+    var key = run.replace(/[！。、，？!?,]/g, ""), map = dictMap(), L = wordInfo(key, map);
+    var h = "<div class='ph'><span class='han'>" + esc(run) + "</span><button class='px' aria-label='Đóng'>✕</button></div>";
+    if (L) h += "<div class='py'>" + esc(L.py) + "</div><div class='pv'>" + esc(L.vi) + "</div>" + (L.boi ? "<div class='boi'>Đọc bồi: " + esc(L.boi) + "</div>" : "");
+    var parts = key.length > 1 ? segment(run, map) : [], usedDict = L && L.fromDict;
+    if (parts.length > 1) {
+      h += "<div class='pw'>" + parts.map(function (p) {
+        var x = p[1]; if (x && x.fromDict) usedDict = true;
+        return "<div><b class='han'>" + esc(p[0]) + "</b> " + (x ? "<b>" + esc(x.py) + "</b> · " + esc(x.vi) : (loading ? "…" : "chưa có nghĩa")) + "</div>";
+      }).join("") + "</div>";
+    } else if (!L) h += "<div class='pv'>" + (loading ? "Đang tra..." : "Chưa có nghĩa cho chữ này.") + "</div>";
+    h += "<div class='arow'>" + (L && L.mp3 ? "<button class='btn sm' data-play='" + L.mp3 + "'>▶ Nghe</button>" : "") + "<button class='btn sm ghost' data-say='" + esc(run) + "'>🗣 Giọng máy</button></div>";
+    if (usedDict) h += "<small>Có nghĩa lấy từ từ điển (dịch máy), pinyin ghi thanh gốc.</small>";
+    return h;
+  }
+  function placePop() {
+    if (!pop || !popFor) return;
+    var r = popFor.getBoundingClientRect(), vw = document.documentElement.clientWidth;
+    var w = pop.offsetWidth, hh = pop.offsetHeight;
+    var left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, vw - w - 8));
+    /* hiện phía dưới chữ; nếu vướng thanh mục dưới cùng thì hiện phía trên */
+    var top = r.bottom + 6;
+    if (top + hh > window.innerHeight - 70 && r.top - hh - 6 > 56) top = r.top - hh - 6;
+    pop.style.left = (left + window.scrollX) + "px"; pop.style.top = (top + window.scrollY) + "px";
+  }
+  function showPop(el) {
+    clearTimeout(popT);
+    if (popFor === el) return;
+    hidePop(); popFor = el;
+    pop = document.createElement("div"); pop.className = "pop"; pop.setAttribute("role", "tooltip");
+    var run = el.textContent, key = run.replace(/[！。、，？!?,]/g, ""), need = !dict.hasCore && !(LESSON[key] && key.length < 2);
+    pop.innerHTML = popHtml(run, need);
+    document.body.appendChild(pop); placePop();
+    if (need) {
+      var mine = pop, done = function () { if (pop === mine) { pop.innerHTML = popHtml(run, false); placePop(); } };
+      loadDict("core").then(done).catch(function () { dict.core = null; done(); });
+    }
+  }
+  function hidePop() { clearTimeout(popT); if (pop) pop.remove(); pop = null; popFor = null; }
+  function hideSoon() { clearTimeout(popT); popT = setTimeout(hidePop, 300); }
+  function hzOf(e) { return e.target.closest ? e.target.closest(".hz,.pop") : null; }
+  document.addEventListener("pointerover", function (e) {
+    if (e.pointerType !== "mouse") return;
+    var t = hzOf(e); if (!t) return;
+    if (t === pop) clearTimeout(popT); else { clearTimeout(popT); popT = setTimeout(function () { showPop(t); }, 120); }
+  });
+  document.addEventListener("pointerout", function (e) {
+    if (e.pointerType !== "mouse") return;
+    var t = hzOf(e); if (!t || t.contains(e.relatedTarget)) return;
+    hideSoon();
+  });
+  document.addEventListener("click", function (e) {
+    if (e.target.closest(".px")) { hidePop(); return; }
+    var t = hzOf(e); if (!t) { hidePop(); return; }
+    if (t !== pop) showPop(t);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") hidePop();
+    if (e.key === "Enter" && e.target.classList && e.target.classList.contains("hz")) showPop(e.target);
+  });
+  window.addEventListener("resize", placePop);
+
   /* ---------- Cài đặt ---------- */
   function pageSettings() {
     var h = "<a class='back' href='#/'>← Trang chủ</a><h1>⚙️ Cài đặt</h1><h2>Nhịp học</h2><p class='sub'>Chọn nhịp hợp với bạn. Có thể đổi bất cứ lúc nào.</p>";
@@ -505,7 +616,7 @@
 
   /* ---------- điều hướng ---------- */
   function route() {
-    stopAudio();
+    stopAudio(); hidePop();
     var h = location.hash.replace(/^#\/?/, ""), parts = h.split("/"), p = parts[0] || "";
     var nav = { "": "home", pa: "pa", vi: "vi", gt: "gt", on: "on", tu: "tu", step: null, cd: null };
     if (p === "step") { var s = STEPS[parts[1]]; nav.step = s ? s.track : "home"; }

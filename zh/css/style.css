@@ -107,3 +107,12 @@ textarea{width:100%;font:inherit;font-size:14px;border:1px solid var(--line);bor
 .eg{display:flex;flex-wrap:wrap;gap:8px}.dnote{margin-top:18px;font-size:12px}
 
 .hr{display:flex;gap:14px;align-items:center}
+
+.hz{cursor:help;border-bottom:2px dotted var(--gold);border-radius:3px}
+.hz:hover,.hz:focus{background:#fff3d6;outline:none}
+.pop{position:absolute;z-index:30;width:300px;max-width:calc(100vw - 16px);max-height:60vh;overflow:auto;background:#fff;border:1px solid var(--gold);border-radius:14px;padding:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);text-align:left;font-size:14px}
+.ph{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.ph .han{font-size:24px;line-height:1.3}
+.px{border:none;background:none;font-size:16px;color:var(--mute);cursor:pointer;padding:2px 4px}
+.pv{font-size:15px}
+.pw{border-top:1px dashed var(--line);margin-top:8px;padding-top:6px}.pw div{margin:3px 0}
+.pop .arow{justify-content:flex-start}
