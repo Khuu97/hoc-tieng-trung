@@ -142,11 +142,35 @@
     }
     // hiện chữ mờ ngay khi vào trang
     setTimeout(function () { var x = ensure(); if (x) x.showCharacter(); }, 0);
+    /* Xem cách viết: lặp liên tục cho đến khi bấm chỗ khác */
+    var looping = false, loopTimer = null, animBtn = $("[data-a='anim']", box);
+    function stopLoop() {
+      if (!looping) return; looping = false; clearTimeout(loopTimer);
+      if (w) w.showCharacter();
+      msg.textContent = "Đã dừng. Bấm \"Xem cách viết\" để xem lại, hoặc \"Tự viết\" để tập.";
+      animBtn.textContent = "▶ Xem cách viết";
+    }
+    function startLoop(x) {
+      looping = true; animBtn.textContent = "⏸ Đang lặp (bấm chỗ khác để dừng)";
+      msg.textContent = "Đang chạy từng nét, lặp lại liên tục...";
+      (function run() {
+        if (!looping) return;
+        if (!box.isConnected) { looping = false; return; }
+        x.animateCharacter({ onComplete: function () { if (looping) loopTimer = setTimeout(run, 900); } });
+      })();
+    }
+    document.addEventListener("click", function (e) {
+      if (!looping) return;
+      if (e.target === animBtn) return;
+      if (!box.isConnected) { looping = false; clearTimeout(loopTimer); return; }
+      stopLoop();
+    });
     box.addEventListener("click", function (e) {
       var a = e.target.getAttribute && e.target.getAttribute("data-a"); if (!a) return;
       var x = ensure(); if (a === "say") { speak(ch); return; } if (!x) return;
-      if (a === "anim") { x.cancelQuiz(); msg.textContent = "Đang chạy từng nét..."; x.animateCharacter({ onComplete: function () { msg.textContent = "Xong rồi. Bấm \"Tự viết\" để thử."; } }); }
+      if (a === "anim") { if (!looping) { x.cancelQuiz(); startLoop(x); } }
       if (a === "quiz") {
+        if (looping) { looping = false; clearTimeout(loopTimer); animBtn.textContent = "▶ Xem cách viết"; x.showCharacter(); }
         msg.textContent = "Dùng ngón tay hoặc chuột viết từng nét theo thứ tự.";
         x.quiz({ leniency: 1.3, showHintAfterMisses: 2, onComplete: function (d) { msg.textContent = d.totalMistakes === 0 ? "Giỏi lắm! Không sai nét nào." : "Xong! Bạn sai " + d.totalMistakes + " lần. Thử lại để tốt hơn nhé."; } });
       }
