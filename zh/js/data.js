@@ -631,6 +631,84 @@ window.CONTENT = (function () {
         { id: "k_gt9_wenti", front: "老师，我有问题", py: "Lǎoshī, wǒ yǒu wèntí", vi: "thầy/cô ơi, em có câu hỏi", boi: "lảo-sư, úa dẩu uận-thí", mp3: "g_wenti" },
         { id: "k_gt9_laoshihao", front: "老师好", py: "Lǎoshī hǎo", vi: "em chào thầy cô", boi: "lảo-sư hảo", mp3: "g_laoshihao" }
       ]
+    },
+    {
+      id: "vi7", track: "vi", bai: 2, title: "Chữ 4 đến 5 nét: 天 汉 他", minutes: 5,
+      summary: "Nét ngang, phẩy mác; bộ 氵 và 亻.",
+      blocks: [
+        { t: "writer", chars: ["天", "汉", "他"] },
+        { t: "tip", html: "<b>天</b>: ngang, ngang dài, phẩy, mác. <b>汉</b> = 氵 (bộ ba chấm thủy) + 又. <b>他</b> = 亻 (bộ nhân đứng, chỉ người) + 也. Viết bộ bên trái trước." }
+      ],
+      cards: [
+        { id: "k_tian", front: "天", py: "tiān", vi: "trời; ngày", boi: "thiên", say: "天", ctx: { han: "今天", py: "jīntiān", mp3: "jintian" } },
+        { id: "k_han", front: "汉", py: "hàn", vi: "Hán (người Hán, Trung Quốc)", boi: "hạn", say: "汉", ctx: { han: "汉语", py: "hànyǔ", mp3: "hanyu" } },
+        { id: "k_ta", front: "他", py: "tā", vi: "anh ấy, ông ấy", boi: "tha", say: "他", ctx: { han: "他们", py: "tāmen", mp3: "i_t" } }
+      ]
+    },
+    {
+      id: "vi8", track: "vi", bai: 2, title: "Chữ 6 nét: 吗 忙 妈", minutes: 5,
+      summary: "Bộ 口, bộ 忄 và chữ 马.",
+      blocks: [
+        { t: "writer", chars: ["吗", "忙", "妈"] },
+        { t: "tip", html: "<b>吗</b> = 口 + 马: đặt cuối câu hỏi, đọc nhẹ. <b>忙</b> = 忄 (bộ tâm đứng, liên quan cảm xúc) + 亡. <b>妈</b> = 女 + 马: bộ 女 chỉ phụ nữ, 马 gợi âm." }
+      ],
+      cards: [
+        { id: "k_maq", front: "吗", py: "ma", vi: "trợ từ cuối câu hỏi (…không?)", boi: "ma", say: "吗", ctx: { han: "好吗", py: "hǎo ma", mp3: "haoma" } },
+        { id: "k_mang", front: "忙", py: "máng", vi: "bận", boi: "máng", say: "忙", ctx: { han: "很忙", py: "hěn máng", mp3: "henmang" } },
+        { id: "k_ma2", front: "妈", py: "mā", vi: "mẹ", boi: "ma", say: "妈", ctx: { han: "妈妈", py: "māma", mp3: "ma1" } }
+      ]
+    },
+    {
+      id: "vi9", track: "vi", bai: 2, title: "Chữ 6 đến 7 nét: 她 男 弟", minutes: 5,
+      summary: "她 = 女 + 也; 男 = 田 + 力.",
+      blocks: [
+        { t: "writer", chars: ["她", "男", "弟"] },
+        { t: "tip", html: "<b>她</b> = 女 + 也, <b>他</b> = 亻 + 也: cùng đọc tā, khác ở bộ (nữ hay người). <b>男</b> = 田 (ruộng) trên + 力 (sức) dưới: người có sức làm ruộng." }
+      ],
+      cards: [
+        { id: "k_ta2", front: "她", py: "tā", vi: "cô ấy, bà ấy", boi: "tha", say: "她", ctx: { han: "她们", py: "tāmen", mp3: "tamen_f" } },
+        { id: "k_nan", front: "男", py: "nán", vi: "nam, con trai", boi: "nán", say: "男", ctx: { han: "男生", py: "nánshēng", mp3: "nansheng" } },
+        { id: "k_di", front: "弟", py: "dì", vi: "em trai", boi: "tị", say: "弟", ctx: { han: "弟弟", py: "dìdi", mp3: "g_didi2" } }
+      ]
+    },
+    {
+      id: "vi10", track: "vi", bai: 2, title: "Chữ 8 nét: 妹 爸 学", minutes: 6,
+      summary: "Chữ ghép trên dưới và trái phải.",
+      blocks: [
+        { t: "writer", chars: ["妹", "爸", "学"] },
+        { t: "tip", html: "<b>妹</b> = 女 + 未 (trái phải). <b>爸</b> = 父 trên + 巴 dưới. <b>学</b>: phần trên 丷 + 冖, phần dưới là 子. Quy tắc \"trên trước, dưới sau\"." }
+      ],
+      cards: [
+        { id: "k_mei2", front: "妹", py: "mèi", vi: "em gái", boi: "mậy", say: "妹", ctx: { han: "妹妹", py: "mèimei", mp3: "g_meimei" } },
+        { id: "k_ba2", front: "爸", py: "bà", vi: "bố, ba", boi: "pạ", say: "爸", ctx: { han: "爸爸", py: "bàba", mp3: "g_baba" } },
+        { id: "k_xue", front: "学", py: "xué", vi: "học", boi: "xuế", say: "学", ctx: { han: "学生", py: "xuésheng", mp3: "xuesheng" } }
+      ]
+    },
+    {
+      id: "vi11", track: "vi", bai: 2, title: "Chữ 9 đến 10 nét: 很 语 难", minutes: 6,
+      summary: "Bộ 彳, bộ 讠 và 又.",
+      blocks: [
+        { t: "writer", chars: ["很", "语", "难"] },
+        { t: "tip", html: "<b>很</b> = 彳 + 艮, đứng trước tính từ: 很好, 很忙, 很难. <b>语</b> = 讠 (bộ ngôn, liên quan lời nói) + 吾. <b>难</b> = 又 + 隹." }
+      ],
+      cards: [
+        { id: "k_hen", front: "很", py: "hěn", vi: "rất", boi: "hẩn", say: "很", ctx: { han: "很好", py: "hěn hǎo", mp3: "henhao" } },
+        { id: "k_yu", front: "语", py: "yǔ", vi: "ngôn ngữ, tiếng", boi: "ǚ (ü, giọng hỏi)", say: "语", ctx: { han: "汉语", py: "hànyǔ", mp3: "hanyu" } },
+        { id: "k_nan2", front: "难", py: "nán", vi: "khó", boi: "nán", say: "难", ctx: { han: "很难", py: "hěn nán", mp3: "hennan" } }
+      ]
+    },
+    {
+      id: "vi12", track: "vi", bai: 2, title: "Chữ 哥 và bảng 20 chữ của phiếu", minutes: 6,
+      summary: "Chữ 哥 và bảng dịch toàn bộ chữ trong phiếu luyện viết.",
+      blocks: [
+        { t: "writer", chars: ["哥"] },
+        { t: "tip", html: "<b>哥</b> gồm hai chữ <b>可</b> chồng lên nhau. Viết 可 trên trước, 可 dưới sau." },
+        { t: "table", head: ["Chữ", "Pinyin", "Nghĩa", "Số nét"], rows: [["我", "wǒ", "tôi", "7"], ["你", "nǐ", "bạn", "7"], ["好", "hǎo", "tốt, khỏe", "6"], ["男", "nán", "nam", "7"], ["女", "nǚ", "nữ", "3"], ["忙", "máng", "bận", "6"], ["吗", "ma", "trợ từ hỏi (…không?)", "6"], ["很", "hěn", "rất", "9"], ["汉", "hàn", "Hán", "5"], ["语", "yǔ", "tiếng, ngôn ngữ", "9"], ["难", "nán", "khó", "10"], ["他", "tā", "anh ấy", "5"], ["她", "tā", "cô ấy", "6"], ["爸", "bà", "bố", "8"], ["妈", "mā", "mẹ", "6"], ["哥", "gē", "anh trai", "10"], ["弟", "dì", "em trai", "7"], ["妹", "mèi", "em gái", "8"], ["学", "xué", "học", "8"], ["天", "tiān", "trời, ngày", "4"]] },
+        { t: "tip", html: "Nhóm chữ gia đình: 爸 bố, 妈 mẹ, 哥 anh, 弟 em trai, 妹 em gái. Nhóm đại từ: 我 你 他 她. Mẫu câu: 你好吗？ 我很好。 汉语难吗？" }
+      ],
+      cards: [
+        { id: "k_ge", front: "哥", py: "gē", vi: "anh trai", boi: "cưa", say: "哥", ctx: { han: "哥哥", py: "gēge", mp3: "g_gege" } }
+      ]
     }
   ];
 
@@ -642,7 +720,7 @@ window.CONTENT = (function () {
   });
 
   /* Icon riêng cho từng bài */
-  var ICONS = {pa0:"🧩",pa1:"🎵",pa2:"🔀",pa3:"👄",pa4:"👅",pa5:"🗣️",pa6:"🅰️",pa7:"🔗",pa8:"🎶",pa9:"🐍",pa10:"🌀",pa11:"😁",pa12:"🪜",pa13:"👃",pa14:"🔔",pa15:"✅",vi1:"🖌️",vi2:"1️⃣",vi3:"🐴",vi4:"5️⃣",vi5:"🙆",vi6:"🧱",gt1:"👋",gt2:"🙏",gt3:"🙋",gt4:"💼",gt5:"👨‍👩‍👧‍👦",gt6:"🔢",gt7:"⏰",gt8:"🛒",gt9:"🏫"};
+  var ICONS = {pa0:"🧩",pa1:"🎵",pa2:"🔀",pa3:"👄",pa4:"👅",pa5:"🗣️",pa6:"🅰️",pa7:"🔗",pa8:"🎶",pa9:"🐍",pa10:"🌀",pa11:"😁",pa12:"🪜",pa13:"👃",pa14:"🔔",pa15:"✅",vi1:"🖌️",vi2:"1️⃣",vi3:"🐴",vi4:"5️⃣",vi5:"🙆",vi6:"🧱",gt1:"👋",gt2:"🙏",gt3:"🙋",gt4:"💼",gt5:"👨‍👩‍👧‍👦",gt6:"🔢",gt7:"⏰",gt8:"🛒",gt9:"🏫",vi7:"🌤️",vi8:"🙋",vi9:"👦",vi10:"👨‍👩‍👧",vi11:"🗣️",vi12:"📋"};
   steps.forEach(function (s) { s.icon = ICONS[s.id]; });
 
   /* Ngân hàng câu hỏi "Nghe và chọn thanh": thanh của chữ ĐẦU TIÊN */
@@ -654,7 +732,9 @@ window.CONTENT = (function () {
     { mp3: "yi1", tone: 1, han: "衣服", py: "yīfu" }, { mp3: "yi2", tone: 2, han: "移动", py: "yídòng" },
     { mp3: "yi3", tone: 3, han: "椅子", py: "yǐzi" }, { mp3: "yi4", tone: 4, han: "意思", py: "yìsi" },
     { mp3: "wu1", tone: 1, han: "乌龟", py: "wūguī" }, { mp3: "wu2", tone: 2, han: "无论", py: "wúlùn" },
-    { mp3: "wu3", tone: 3, han: "五个", py: "wǔ ge" }, { mp3: "wu4", tone: 4, han: "物品", py: "wùpǐn" }
+    { mp3: "wu3", tone: 3, han: "五个", py: "wǔ ge" }, { mp3: "wu4", tone: 4, han: "物品", py: "wùpǐn" },
+    { mp3: "jintian", tone: 1, han: "今天", py: "jīntiān" }, { mp3: "hanyu", tone: 4, han: "汉语", py: "hànyǔ" },
+    { mp3: "nansheng", tone: 2, han: "男生", py: "nánshēng" }, { mp3: "xuesheng", tone: 2, han: "学生", py: "xuésheng" }
   ];
 
   /* Thông tin từng chữ cho phần Viết chữ */
@@ -671,7 +751,23 @@ window.CONTENT = (function () {
     "白": { boi: "pái", py: "bái", vi: "trắng", n: 5, order: "phẩy → sổ → ngang gập → ngang → ngang đáy" },
     "好": { boi: "hảo", py: "hǎo", vi: "tốt, khỏe", n: 6, order: "viết 女 trước (3 nét), rồi 子 (3 nét)" },
     "你": { boi: "nỉ", py: "nǐ", vi: "bạn", n: 7, order: "bộ 亻 (phẩy, sổ), rồi 尔 (phẩy, ngang phẩy, sổ móc, phẩy, chấm)" },
-    "我": { boi: "ủa", py: "wǒ", vi: "tôi", n: 7, order: "phẩy → ngang → sổ móc → hất → mác móc → phẩy → chấm" }
+    "我": { boi: "ủa", py: "wǒ", vi: "tôi", n: 7, order: "phẩy → ngang → sổ móc → hất → mác móc → phẩy → chấm" },
+    "天": { boi: "thiên", py: "tiān", vi: "trời; ngày", n: 4, order: "ngang → ngang dài → phẩy → mác" },
+    "汉": { boi: "hạn", py: "hàn", vi: "Hán (người Hán, Trung Quốc)", n: 5, order: "氵 bên trái: chấm → chấm → hất; rồi 又: ngang phẩy → mác" },
+    "他": { boi: "tha", py: "tā", vi: "anh ấy, ông ấy", n: 5, order: "亻 bên trái: phẩy → sổ; rồi 也: ngang gập móc → sổ → sổ cong móc" },
+    "吗": { boi: "ma", py: "ma", vi: "trợ từ cuối câu hỏi (…không?)", n: 6, order: "口 trước: sổ → ngang gập sổ → ngang đáy; rồi 马: ngang gập → sổ gập móc → ngang" },
+    "忙": { boi: "máng", py: "máng", vi: "bận", n: 6, order: "忄 bên trái: chấm → chấm → sổ; rồi 亡: chấm → ngang → sổ cong móc" },
+    "妈": { boi: "ma", py: "mā", vi: "mẹ", n: 6, order: "女 trước: phẩy chấm → phẩy → ngang; rồi 马: ngang gập → sổ gập móc → ngang" },
+    "她": { boi: "tha", py: "tā", vi: "cô ấy, bà ấy", n: 6, order: "女 trước: phẩy chấm → phẩy → ngang; rồi 也: ngang gập móc → sổ → sổ cong móc" },
+    "男": { boi: "nán", py: "nán", vi: "nam, con trai", n: 7, order: "田 ở trên (5 nét) trước, rồi 力 ở dưới (ngang gập móc → phẩy)" },
+    "弟": { boi: "tị", py: "dì", vi: "em trai", n: 7, order: "trên xuống dưới: 丷 (chấm, phẩy) trước, rồi phần thân gồm các nét ngang gập; xem hoạt họa để theo đúng từng nét" },
+    "妹": { boi: "mậy", py: "mèi", vi: "em gái", n: 8, order: "女 trước (3 nét), rồi 未: ngang → ngang → sổ → phẩy → mác" },
+    "爸": { boi: "pạ", py: "bà", vi: "bố, ba", n: 8, order: "父 ở trên: phẩy → chấm → phẩy → mác; rồi 巴 ở dưới (4 nét)" },
+    "学": { boi: "xuế", py: "xué", vi: "học", n: 8, order: "丷 trên cùng (3 nét) → 冖: chấm → ngang gập móc → 子: ngang gập → sổ móc → ngang" },
+    "很": { boi: "hẩn", py: "hěn", vi: "rất", n: 9, order: "彳 bên trái: phẩy → phẩy → sổ; rồi 艮 bên phải" },
+    "语": { boi: "ǚ (ü, giọng hỏi)", py: "yǔ", vi: "ngôn ngữ, tiếng", n: 9, order: "讠 bên trái: chấm → ngang gập móc; rồi 吾: 五 trước, 口 sau" },
+    "难": { boi: "nán", py: "nán", vi: "khó", n: 10, order: "又 bên trái: ngang phẩy → mác; rồi 隹 bên phải" },
+    "哥": { boi: "cưa", py: "gē", vi: "anh trai", n: 10, order: "hai chữ 可 chồng lên nhau, 可 trên viết trước, 可 dưới viết sau" }
   };
 
   var tracks = {
@@ -680,5 +776,5 @@ window.CONTENT = (function () {
     gt: { name: "Giao tiếp", icon: "💬", desc: "Chào hỏi và các tình huống hằng ngày." }
   };
 
-  return { sessions: sessions, title: "tiếng Trung cơ bản", lessons: { 1: "Bài 1 – 你好 (Xin chào)", 9: "Chủ đề thường ngày (học thêm, ngoài bài của cô)" }, steps: steps, toneBank: toneBank, chars: chars, tracks: tracks };
+  return { sessions: sessions, title: "tiếng Trung cơ bản", lessons: { 1: "Bài 1 – 你好 (Xin chào)", 2: "Bài 2 – 汉语难吗？(Chữ trong phiếu luyện viết)", 9: "Chủ đề thường ngày (học thêm, ngoài bài của cô)" }, steps: steps, toneBank: toneBank, chars: chars, tracks: tracks };
 })();
