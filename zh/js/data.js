@@ -698,10 +698,10 @@ window.CONTENT = (function () {
       ]
     },
     {
-      id: "vi12", track: "vi", bai: 2, title: "Chữ 哥 và bảng 20 chữ của phiếu", minutes: 6,
-      summary: "Chữ 哥 và bảng dịch toàn bộ chữ trong phiếu luyện viết.",
+      id: "vi12", track: "vi", bai: 2, title: "Xem viết cả 20 chữ của phiếu", minutes: 6,
+      summary: "Hoạt họa viết cả 20 chữ của phiếu và bảng dịch.",
       blocks: [
-        { t: "writer", chars: ["哥"] },
+        { t: "writer", chars: ["我", "你", "好", "男", "女", "忙", "吗", "很", "汉", "语", "难", "他", "她", "爸", "妈", "哥", "弟", "妹", "学", "天"] },
         { t: "tip", html: "<b>哥</b> gồm hai chữ <b>可</b> chồng lên nhau. Viết 可 trên trước, 可 dưới sau." },
         { t: "table", head: ["Chữ", "Pinyin", "Nghĩa", "Số nét"], rows: [["我", "wǒ", "tôi", "7"], ["你", "nǐ", "bạn", "7"], ["好", "hǎo", "tốt, khỏe", "6"], ["男", "nán", "nam", "7"], ["女", "nǚ", "nữ", "3"], ["忙", "máng", "bận", "6"], ["吗", "ma", "trợ từ hỏi (…không?)", "6"], ["很", "hěn", "rất", "9"], ["汉", "hàn", "Hán", "5"], ["语", "yǔ", "tiếng, ngôn ngữ", "9"], ["难", "nán", "khó", "10"], ["他", "tā", "anh ấy", "5"], ["她", "tā", "cô ấy", "6"], ["爸", "bà", "bố", "8"], ["妈", "mā", "mẹ", "6"], ["哥", "gē", "anh trai", "10"], ["弟", "dì", "em trai", "7"], ["妹", "mèi", "em gái", "8"], ["学", "xué", "học", "8"], ["天", "tiān", "trời, ngày", "4"]] },
         { t: "tip", html: "Nhóm chữ gia đình: 爸 bố, 妈 mẹ, 哥 anh, 弟 em trai, 妹 em gái. Nhóm đại từ: 我 你 他 她. Mẫu câu: 你好吗？ 我很好。 汉语难吗？" }
